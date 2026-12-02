@@ -15,13 +15,14 @@ python -m pip install -r brain-ui/requirements.txt
 ./brain-ui/start.sh
 ```
 
-Open <http://127.0.0.1:8765>. On Linux, DejaVu fonts provide the main PDF typography. Install the optional distribution package `fonts-wqy-zenhei` for embedded Chinese, Japanese and Korean glyphs. Noto Thai and Noto Sans are included with their notices. Local report snapshots are stored under `~/.cache/neuroworkbench/reports`. Set `BRAIN_REPORT_DIR` to choose a different directory.
+Open <http://127.0.0.1:8765>. If that port is in use, run `./brain-ui/start.sh --port 8766` and open <http://127.0.0.1:8766>. On Linux, DejaVu fonts provide the main PDF typography. Install the optional distribution package `fonts-wqy-zenhei` for embedded Chinese, Japanese and Korean glyphs. Noto Thai and Noto Sans are included with their notices. Local report snapshots are stored under `~/.cache/neuroworkbench/reports`. Set `BRAIN_REPORT_DIR` to choose a different directory.
 
 ## Command line
 
+For guided entry, run `./digital-lab-rat interactive`. To look up a model and run a batch directly, use its displayed model ID.
+
 ```sh
-./digital-lab-rat interactive
-./digital-lab-rat list models depression
+./digital-lab-rat list models "major depressive"
 ./digital-lab-rat inputs major_depressive_disorder_model.py
 ./digital-lab-rat run --model major_depressive_disorder_model.py Bipolar-I-Disorder.py \
   --compound escitalopram sertraline --target sert --days 30 --ramp-days 14 \
@@ -29,7 +30,7 @@ Open <http://127.0.0.1:8765>. On Linux, DejaVu fonts provide the main PDF typogr
 ./digital-lab-rat run --help
 ```
 
-The example tests each compound independently on both models and includes the reference at matching times. To add a hypothetical combination, pass `--combine` and an explicit `--effect COMPOUND:INPUT=DELTA` for each compound using input keys returned by `inputs`. Unreported evidence, reported inactivity and measured affinity have distinct meanings. Timeline durations and coupling assumptions are displayed with the results.
+The example tests each compound independently on both models and saves the reference at matching times in `comparison.json`. With the default zero input changes, the hypothetical compound traces stay at the disorder baseline. Choose a fresh output filename for each batch or add `--overwrite` to replace an earlier file. To add a hypothetical combination, pass `--combine` and an explicit `--effect COMPOUND:INPUT=DELTA` for each compound using input keys returned by `inputs`. Unreported evidence, reported inactivity and measured affinity have distinct meanings. Timeline durations and coupling assumptions are displayed with the results.
 
 ## Data and reproduction
 
