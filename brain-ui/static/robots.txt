@@ -1,0 +1,8 @@
+# Contact dan@danbroz.com to arrange sharing under a different license.
+# SPDX-License-Identifier: GPL-3.0-only
+User-agent: *
+Allow: /
+Disallow: /api/download/
+Disallow: /api/run
+
+Sitemap: https://digitallabrat.com/sitemap.xml

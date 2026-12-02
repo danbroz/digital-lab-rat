@@ -1,0 +1,376 @@
+<!doctype html>
+<!-- Contact dan@danbroz.com to arrange sharing under a different license.
+     SPDX-License-Identifier: GPL-3.0-only -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#133f3b">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <title>Digital Lab Rat | Computational Mental Health Models</title>
+  <meta name="description" content="Explore computational mental health models in Digital Lab Rat, with biological chapters, cited research, interactive simulations, and downloadable reports.">
+  <meta name="keywords" content="computational neuroscience, mental health research, biological psychiatry, DSM-5-TR, disorder models, research simulations">
+  <meta name="author" content="Daniel Broz">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="canonical" href="https://digitallabrat.com/">
+  <link rel="alternate" hreflang="en" href="https://digitallabrat.com/">
+  <link rel="alternate" hreflang="x-default" href="https://digitallabrat.com/">
+  <link rel="alternate" type="application/ld+json" href="https://digitallabrat.com/static/structured-data.json" title="Digital Lab Rat structured data">
+  <meta property="og:title" content="Digital Lab Rat | Computational Mental Health Models">
+  <meta property="og:description" content="Explore computational mental health models in Digital Lab Rat, with biological chapters, cited research, interactive simulations, and downloadable reports.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Digital Lab Rat">
+  <meta property="og:url" content="https://digitallabrat.com/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://digitallabrat.com/static/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Digital Lab Rat lab-rat logo: computational mental health models, biological chapters, and cited research.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Digital Lab Rat | Computational Mental Health Models">
+  <meta name="twitter:description" content="Explore computational mental health models in Digital Lab Rat, with biological chapters, cited research, interactive simulations, and downloadable reports.">
+  <meta name="twitter:image" content="https://digitallabrat.com/static/social-preview.png">
+  <meta name="twitter:image:alt" content="Digital Lab Rat lab-rat logo: computational mental health models, biological chapters, and cited research.">
+  <meta name="twitter:site" content="@dan_broz">
+  <meta name="twitter:creator" content="@dan_broz">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://digitallabrat.com/#website",
+      "url": "https://digitallabrat.com/",
+      "name": "Digital Lab Rat",
+      "description": "Explore computational mental health models in Digital Lab Rat, with biological chapters, cited research, interactive simulations, and downloadable reports.",
+      "inLanguage": "en",
+      "creator": {
+        "@id": "https://digitallabrat.com/#author"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Computational neuroscience"
+        },
+        {
+          "@type": "Thing",
+          "name": "Mental health research"
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://digitallabrat.com/#application",
+      "name": "Digital Lab Rat",
+      "url": "https://digitallabrat.com/",
+      "description": "Explore computational mental health models in Digital Lab Rat, with biological chapters, cited research, interactive simulations, and downloadable reports.",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web browser",
+      "browserRequirements": "Requires JavaScript and a modern web browser.",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@id": "https://digitallabrat.com/#author"
+      },
+      "image": "https://digitallabrat.com/static/social-preview.png",
+      "featureList": [
+        "Computational disorder models grouped by DSM-5-TR chapter",
+        "Interactive normalized model inputs and results",
+        "Biological chapters and cited bibliographies",
+        "Source metadata search and provenance",
+        "Term definitions and downloadable simulation reports",
+        "Plain-text Python source code and reports containing full chapters and source snapshots"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://digitallabrat.com/#author",
+      "name": "Daniel Broz",
+      "url": "https://digitallabrat.com/",
+      "sameAs": [
+        "https://x.com/dan_broz",
+        "https://www.facebook.com/DanielBroz",
+        "https://www.instagram.com/danbroz",
+        "https://www.linkedin.com/in/DanielBroz",
+        "https://www.amazon.com/stores/Daniel-Broz/author/B0GWV24XLF/allbooks"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://digitallabrat.com/#questions",
+      "url": "https://digitallabrat.com/",
+      "isPartOf": {
+        "@id": "https://digitallabrat.com/#website"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Digital Lab Rat?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Digital Lab Rat is a research workspace for exploring computational models of mental health disorders alongside biological chapters and cited scientific sources."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do simulation scores mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Simulation scores are dimensionless outputs of the selected model's mathematical relationships. They have no established conversion to clinical measurements, diagnosis, or treatment decisions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are chapters and sources connected?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each chapter has a cited bibliography. Added disorder chapters also have a searchable collection of retrieved source metadata, with relevance labels and provenance. Retrieval collections and chapter citations are separate."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/model-comparison.css">
+  <link rel="stylesheet" href="/static/comparison-time.css">
+  <link rel="stylesheet" href="/static/comparison-study.css">
+  <script src="/static/term-help.js" defer></script>
+  <script src="/static/parameter-help.js" defer></script>
+  <script src="/static/disorder-report.js" defer></script>
+  <link rel="stylesheet" href="/static/home-time.css">
+  <script src="/static/course-figures.js" defer></script>
+  <script src="/static/home-time.js" defer></script>
+  <script src="/static/comparison-time.js" defer></script>
+  <script src="/static/comparison-study.js" defer></script>
+  <script src="/static/model-comparison.js" defer></script>
+  <link rel="stylesheet" href="/static/molecular.css">
+  <script src="/static/molecular.js" defer></script>
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar disorder-sidebar" aria-label="Disorder model library">
+      <a class="brand" href="/" aria-label="Digital Lab Rat home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 20 104 62" fill="none"><path d="M29 62C18 67 12 70 8 64C3 55 12 48 20 49" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M27 62C22 56 24 45 33 40C42 34 55 36 61 45L71 44Q79 43 87 50L92 53L84 59L73 60C65 71 43 72 27 62Z" fill="currentColor"/><circle cx="65" cy="39" r="10" fill="currentColor"/><circle cx="65" cy="39" r="5.5" fill="#133f3b" opacity=".3"/><circle cx="79" cy="50" r="2" fill="#133f3b"/><path d="M37 65l-3 5h10M64 64l-2 6h10M85 54l10-7M87 57l10 3" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="brand-name">Digital Lab Rat<span class="brand-subtitle">COMPUTATIONAL NEUROSCIENCE</span></span>
+      </a>
+      <button type="button" id="browse-disorders" aria-expanded="false" aria-controls="disorder-browser">Browse disorders <span aria-hidden="true">⌄</span></button>
+      <a href="/reference-brain" class="reference-workspace-link">Neurotypical reference brain <span aria-hidden="true">↗</span></a>
+      <div id="disorder-browser">
+      <div class="library-heading"><span>Disorder library</span><span id="model-count" class="sidebar-count">—</span></div>
+      <label class="search-field"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><input id="model-search" type="search" placeholder="Find a disorder or input" aria-label="Search disorders, chapters or input definitions" autocomplete="off"><kbd>/</kbd></label>
+      <nav id="model-list" class="model-list" aria-label="Select a disorder"><p class="library-loading">Loading model library…</p></nav>
+      </div>
+      <div class="sidebar-footer"><span class="local-indicator"><i></i>Research workspace</span><p>Models and companion chapters,<br>connected in one place.</p></div>
+    </aside>
+
+    <main class="workspace" id="main-content">
+      <div class="workspace-content">
+        <div id="load-error" class="error-message" role="alert" hidden></div>
+        <section class="model-intro" aria-labelledby="model-title">
+          <div class="intro-title-row"><div><h1 id="model-title" tabindex="-1">Explore disorder models</h1><p id="model-subtitle" class="intro-description">Select a disorder to explore its numerical model and the science behind it.</p></div><div class="model-number" aria-hidden="true"><svg viewBox="0 20 104 62" fill="none"><path d="M29 62C18 67 12 70 8 64C3 55 12 48 20 49" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M27 62C22 56 24 45 33 40C42 34 55 36 61 45L71 44Q79 43 87 50L92 53L84 59L73 60C65 71 43 72 27 62Z" fill="currentColor"/><circle cx="65" cy="39" r="10" fill="currentColor"/><circle cx="65" cy="39" r="5.5" fill="#f8f9f6" opacity=".3"/><circle cx="79" cy="50" r="2" fill="#f8f9f6"/><path d="M37 65l-3 5h10M64 64l-2 6h10M85 54l10-7M87 57l10 3" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+        </section>
+
+        <div class="library-report-open">
+          <button id="open-disorder-report" class="secondary-button" type="button" disabled>Open saved run</button>
+          <input id="disorder-report-file" type="file" accept=".json,application/json" hidden>
+          <span id="disorder-import-status" role="status"></span>
+          <div id="disorder-import-error" class="error-message" role="alert" hidden></div>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Disorder workspace"><button id="simulation-tab" class="tab active" role="tab" aria-selected="true" aria-controls="simulation-panel" type="button"><svg viewBox="0 0 20 20" aria-hidden="true" fill="none"><path d="M3 14V6m5 11V3m5 11V6m4 11V3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Simulation</button><button id="comparison-tab" class="tab" role="tab" aria-selected="false" aria-controls="comparison-panel" type="button" tabindex="-1"><svg viewBox="0 0 20 20" aria-hidden="true" fill="none"><path d="M3 15h14M5 12V7h3v5m3 0V3h3v9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Compare defaults</button><button id="molecular-tab" class="tab" role="tab" aria-selected="false" aria-controls="molecular-panel" type="button" tabindex="-1"><svg viewBox="0 0 20 20" aria-hidden="true" fill="none"><g stroke="currentColor" stroke-width="1.4"><circle cx="4" cy="11" r="2.2"/><circle cx="12" cy="4" r="2.2"/><circle cx="16" cy="14" r="2.2"/><path d="m6 9.4 4.2-3.8m3 0.5 2 5.6M6.2 11.6l7.5 1.8"/></g></svg>Molecular targets</button><button id="chapter-tab" class="tab" role="tab" aria-selected="false" aria-controls="chapter-panel" type="button" tabindex="-1"><svg viewBox="0 0 20 20" aria-hidden="true" fill="none"><path d="M3 3h5l2 2 2-2h5v13h-5l-2 1-2-1H3V3Zm7 2v12" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>Chapter & sources<span id="chapter-count" class="tab-count">…</span></button><button id="source-tab" class="tab" role="tab" aria-selected="false" aria-controls="source-panel" type="button" tabindex="-1"><svg viewBox="0 0 20 20" aria-hidden="true" fill="none"><path d="m6 5-4 5 4 5m8-10 4 5-4 5m-3-12L9 17" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Source Code</button></div>
+
+        <nav id="library-jumps" class="section-jumps" aria-label="Disorder workspace sections">
+          <a href="#home-time-title" data-tab="simulation">Time course</a><a href="#parameter-heading" data-tab="simulation">Inputs</a>
+          <a href="#results-heading" data-tab="simulation">Results</a>
+          <a class="downloads-jump" href="#result-downloads" data-tab="simulation">Downloads</a>
+          <a href="#chapter-title" data-tab="chapter" aria-label="Chapter and sources">Chapter</a>
+        </nav>
+        <section id="simulation-panel" role="tabpanel" aria-labelledby="simulation-tab">
+          <section id="home-time" class="panel home-time" aria-labelledby="home-time-title"><h2 id="home-time-title" tabindex="-1">Time course</h2><p>Loading the model trajectory…</p></section>
+          <div class="simulation-layout">
+            <section class="panel parameter-panel" aria-labelledby="parameter-heading">
+              <div class="panel-heading"><div><span class="section-index">01 / CONFIGURE</span><h2 id="parameter-heading" tabindex="-1">Model parameters</h2></div><button id="reset-button" class="text-button" type="button" disabled><svg viewBox="0 0 20 20" aria-hidden="true" fill="none"><path d="M4 8a6 6 0 1 1 0 5M4 8V3m0 5h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Reset</button></div>
+              <p class="panel-description">Edits on this page apply only to the selected disorder model.</p>
+              <label class="input-search-label" for="input-search">Find an input in this model</label>
+              <input id="input-search" class="input-search" type="search" placeholder="Search names and definitions" disabled>
+              <p id="input-search-status" role="status"></p>
+              <form id="parameter-form"><a id="compare-reference-model" class="context-reference-link" href="/reference-brain" hidden>Explore these inputs in the reference simulator ↗</a>
+              <button id="open-editor-time" type="button" class="context-reference-link" hidden>Explore editor inputs over time →</button>
+              <div id="parameter-controls" class="parameter-controls"><div class="skeleton-line"></div><div class="skeleton-line short"></div></div><div class="run-area"><button id="run-button" class="primary-button" type="submit" disabled><span id="run-button-label">Run simulation</span><svg id="run-arrow" aria-hidden="true" viewBox="0 0 20 20" fill="none"><path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="run-spinner" class="spinner" hidden></span></button><p id="run-help" class="run-help">Executes the selected numerical model.</p></div></form>
+              <div id="run-error" class="error-message run-error" role="alert" hidden></div>
+            </section>
+
+            <section class="panel results-panel" aria-labelledby="results-heading">
+              <div class="panel-heading"><div><span class="section-index">02 / EXPLORE</span><h2 id="results-heading" tabindex="-1">Simulation results</h2></div><span id="result-status" class="result-status">Ready to run</span></div>
+              <div id="results-empty" class="results-empty"><div class="empty-orbit" aria-hidden="true"><svg viewBox="0 0 100 100" fill="none"><path d="M10 55h18l10-25 13 46 11-34 9 13h19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="50" cy="50" r="42" stroke="currentColor" stroke-width="1" stroke-dasharray="3 5"/></svg></div><h3>A model, ready to explore.</h3><p>Set your inputs and run the simulation.<br>The numerical output will appear here.</p><div class="empty-steps"><span><i>1</i>Adjust inputs</span><span class="step-arrow">→</span><span><i>2</i>Run model</span><span class="step-arrow">→</span><span><i>3</i>Export results</span></div></div>
+              <div id="results-content" hidden></div>
+              <div id="result-downloads" tabindex="-1" class="download-bar" hidden><div><span class="download-label">Take your results with you</span><span class="download-description">Results, full chapter, and Python source</span></div><div class="download-actions"><a id="download-json" class="download-button" download>JSON</a><a id="download-txt" class="download-button" download>TXT <svg viewBox="0 0 16 16" aria-hidden="true" fill="none"><path d="M8 2v8m-3-3 3 3 3-3M3 10v4h10v-4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a id="download-md" class="download-button" download>MD <svg viewBox="0 0 16 16" aria-hidden="true" fill="none"><path d="M8 2v8m-3-3 3 3 3-3M3 10v4h10v-4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a id="download-pdf" class="download-button" download>PDF <svg viewBox="0 0 16 16" aria-hidden="true" fill="none"><path d="M8 2v8m-3-3 3 3 3-3M3 10v4h10v-4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div>
+            </section>
+          </div>
+          <section class="chapter-preview panel"><div class="chapter-preview-icon" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none"><path d="M5 5h7l2 2 2-2h7v18h-7l-2 1-2-1H5V5Zm9 2v17" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></div><div class="chapter-preview-text"><span class="section-index">THE SCIENCE BEHIND THE MODEL</span><h3 id="chapter-preview-title">Companion chapter & source references</h3><p id="chapter-preview-description">The matching chapter is loaded automatically when you select a disorder.</p></div><button id="open-chapter" class="secondary-button" type="button">Read chapter <span aria-hidden="true">↗</span></button></section>
+        </section>
+
+        <section id="comparison-panel" role="tabpanel" aria-labelledby="comparison-tab" hidden>
+          <div class="comparison-views" role="group" aria-label="Comparison view">
+            <button id="comparison-fixed-view" type="button" aria-pressed="true" aria-controls="comparison-snapshot">Default snapshot</button>
+            <button id="comparison-time-view" type="button" aria-pressed="false" aria-controls="comparison-time">Time course</button>
+          </div>
+          <div id="comparison-snapshot">
+          <nav id="comparison-jumps" class="section-jumps" aria-label="Comparison sections" hidden>
+            <a href="#comparison-outputs-title">Outputs</a>
+            <a href="#comparison-inputs-title">Inputs</a>
+            <a href="#comparison-report-downloads">Downloads</a>
+          </nav>
+          <article class="panel comparison-overview">
+            <h2 id="comparison-title" tabindex="-1">Model defaults vs. neurotypical reference</h2>
+            <p class="comparison-description">Compare two fixed input profiles using the same disorder model equations. Change is the model default minus the hypothetical neurotypical reference. The simulation editor has its own inputs.</p>
+            <div id="comparison-status" role="status" aria-live="polite"></div>
+            <div id="comparison-notice" hidden></div>
+            <div id="comparison-error" class="error-message" role="alert" hidden><span id="comparison-error-text"></span> <button id="comparison-retry" type="button">Retry comparison</button></div>
+            <div id="comparison-summary" hidden></div>
+          </article>
+          <div id="comparison-data" hidden>
+            <section class="panel comparison-tables" aria-labelledby="comparison-outputs-title">
+              <div class="comparison-heading"><h3 id="comparison-outputs-title" tabindex="-1">Model outputs</h3><label><input type="checkbox" id="comparison-changed"> Show changed outputs only</label></div>
+              <div id="comparison-outputs"></div>
+            </section>
+            <section class="panel comparison-tables" aria-labelledby="comparison-inputs-title">
+              <h3 id="comparison-inputs-title" tabindex="-1">Input profiles</h3>
+              <p class="comparison-description">Each row shows the effective inputs. The default column identifies values from the model signature, source example, or interface starting value.</p>
+              <div id="comparison-inputs"></div>
+            </section>
+          </div>
+          </div>
+          <section id="comparison-time" aria-label="Time course" hidden>
+            <fieldset class="time-source-mode"><legend>Time-course source</legend>
+              <label><input type="radio" name="time-source" id="time-mode-schedule" checked> Illustrative schedule</label>
+              <label><input type="radio" name="time-source" id="time-mode-study"> Published study</label>
+            </fieldset>
+            <div id="schedule-panel">
+            <nav id="time-jumps" class="section-jumps" aria-label="Time course sections" hidden>
+              <a href="#time-title">Controls</a><a href="#time-output-heading">Chart</a><a href="#time-all-heading">Outputs</a><a href="#time-downloads">Downloads</a>
+            </nav>
+            <article class="panel comparison-overview">
+              <h2 id="time-title" tabindex="-1">Time course</h2>
+              <p class="comparison-description">On day 0, both profiles use the hypothetical neurotypical settings. The scheduled inputs move linearly toward their targets, reach them on the transition day, then hold. The reference inputs stay fixed. Simulated days describe an illustrative input schedule with no fitted clinical rates.</p>
+              <p id="time-context" class="comparison-description"></p>
+              <form id="time-form">
+                <label for="time-target">Target inputs<select id="time-target"><option value="model_defaults">Model defaults</option><option value="editor_inputs">Current simulation editor inputs</option></select></label>
+                <label for="time-duration">Observation period (days)<input id="time-duration" type="number" required min="1" max="365" step="1" value="30"></label>
+                <label for="time-ramp">Days to reach target<input id="time-ramp" type="number" required min="1" max="365" step="1" value="14"></label>
+                <button type="submit" id="time-run" class="primary-button">Run time course</button>
+              </form>
+              <p id="time-status" role="status" aria-live="polite"></p>
+              <div id="time-error" class="error-message" role="alert" hidden></div>
+            </article>
+            <div id="time-result" hidden>
+              <section class="panel comparison-tables">
+                <h3 id="time-output-heading" tabindex="-1">Output over time</h3>
+                <p id="time-result-profile"></p>
+                <div id="time-output-name"><label for="time-output">Model output</label></div><select id="time-output"></select>
+                <div id="time-chart-legend"><span class="time-line-key">Scheduled profile</span><span class="time-line-key time-reference-key">Fixed reference</span></div>
+                <svg id="time-chart" role="img" aria-labelledby="time-chart-title time-chart-desc"></svg>
+                <div class="time-sample-picker"><label for="time-day">Inspect sample</label><select id="time-day"></select><span id="time-readout"></span></div>
+                <details id="time-values"><summary>Sampled values for this output</summary><div id="time-samples"></div></details>
+                <div id="time-downloads" tabindex="-1"></div>
+              </section>
+              <section class="panel comparison-tables">
+                <h3 id="time-all-heading" tabindex="-1">Outputs for the selected day</h3>
+                <div id="time-all-outputs"></div>
+              </section>
+              <section class="panel comparison-tables">
+                <h3>Target input profile</h3>
+                <p class="comparison-description">These settings are reached at the end of the transition, even when that day falls beyond the observation period.</p>
+                <div id="time-inputs"></div>
+              </section>
+            </div>
+            </div>
+            <section id="study-panel" aria-labelledby="study-title" hidden>
+              <nav id="study-jumps" class="section-jumps" aria-label="Published study sections" hidden>
+                <a href="#study-title">Study</a><a href="#study-observations">Data</a><a href="#study-model-title">Model</a><a href="#study-downloads">Downloads</a>
+              </nav>
+              <article class="panel comparison-overview">
+                <h2 id="study-title" tabindex="-1">Published study</h2>
+                <p class="comparison-description">Explore clinical observations at the follow-up times and in the units used by the publication.</p>
+                <p id="study-context"></p>
+                <div id="study-controls" hidden>
+                  <div id="study-picker-label" class="study-citation-host"><label for="study-select">Study or cohort</label><span id="study-citation"></span></div>
+                  <select id="study-select"></select>
+                  <div id="study-preview"></div>
+                  <button id="study-run" class="primary-button" type="button">Open study comparison</button>
+                </div>
+                <p id="study-status" role="status" aria-live="polite"></p>
+                <div id="study-error" class="error-message" role="alert" hidden><span id="study-error-text"></span> <button id="study-retry" class="secondary-button" type="button">Retry</button></div>
+              </article>
+              <div id="study-result" hidden>
+                <section class="panel comparison-tables">
+                  <h3 id="study-observations" tabindex="-1">Published observations</h3>
+                  <div class="study-citation-host"><h4 id="study-result-name"></h4><span id="study-result-citation"></span></div>
+                  <div id="study-metadata"></div>
+                  <div class="study-native-scale" id="study-y-label"></div>
+                  <svg id="study-chart" role="img" aria-labelledby="study-plot-title study-plot-description"></svg>
+                  <div class="study-native-scale" id="study-x-label"></div>
+                  <div id="study-points"></div>
+                  <p id="study-limitations"></p>
+                  <div id="study-downloads" tabindex="-1"></div>
+                </section>
+                <section class="panel comparison-tables">
+                  <h3 id="study-model-title" tabindex="-1">Model defaults vs. reference</h3>
+                  <p class="comparison-description">The disorder model evaluates its own equations at two fixed input profiles. Its outputs use the model’s numerical scales. The study observations above keep their published outcome scale.</p>
+                  <details id="study-projection" hidden>
+                    <summary>Model comparison at study visits</summary>
+                    <div class="study-citation-host"><h4>Study-weighted model illustration</h4><span id="study-projection-citation"></span></div>
+                    <p id="study-projection-method"></p>
+                    <label for="study-projection-output">Model output</label>
+                    <select id="study-projection-output"></select>
+                    <div id="study-projection-values"></div>
+                  </details>
+                  <div id="study-orientation"></div>
+                </section>
+              </div>
+            </section>
+          </section>
+        </section>
+        <section id="molecular-panel" class="molecular-panel panel" role="tabpanel" aria-labelledby="molecular-tab" hidden>
+          <h2>Molecular targets</h2>
+          <p>Loading molecular target evidence…</p>
+        </section>
+        <section id="chapter-panel" role="tabpanel" aria-labelledby="chapter-tab" hidden>
+          <div class="chapter-layout"><article class="panel chapter-article"><div class="chapter-article-header"><span class="section-index">COMPANION READING</span><h2 id="chapter-title" tabindex="-1">Chapter & sources</h2><a class="chapter-sources-jump" href="#chapter-sources">View chapter sources ↓</a></div><div id="chapter-loading" class="chapter-loading"><span class="spinner"></span> Loading companion chapter…</div><div id="chapter-error" class="error-message" role="alert" hidden></div><div id="chapter-body" class="markdown-body"></div></article><aside class="chapter-aside"><section class="panel chapter-outline"><span class="section-index">ON THIS PAGE</span><nav id="chapter-outline" aria-label="Chapter contents"></nav></section><section id="chapter-sources" class="panel sources-panel"><div class="sources-heading"><span class="section-index">REFERENCE LIBRARY</span><span id="sources-count" class="source-count">0</span></div><h2>Chapter sources</h2><p class="source-note">References reproduced from the companion chapter.</p><ol id="chapter-references" class="reference-list"></ol><p id="no-references" class="source-note" hidden>No separate source list was found in this chapter. Citations in the chapter remain available above.</p></section></aside></div>
+        </section>
+
+        <section id="source-panel" role="tabpanel" aria-labelledby="source-tab" hidden>
+          <article class="panel source-code-panel">
+            <div class="source-code-header"><span class="section-index">PYTHON MODEL SOURCE</span><h2 id="source-title">Source Code</h2><p id="source-status" class="source-note" role="status">Select a disorder to read its Python source.</p></div>
+            <p class="software-notice">Contact <a href="mailto:dan@danbroz.com">dan@danbroz.com</a> to arrange sharing under a different license. Digital Lab Rat software is licensed under <a href="/license">GPL-3.0-only</a>.</p>
+            <div id="source-loading" class="chapter-loading" hidden><span class="spinner"></span> Loading source code…</div>
+            <div id="source-error" class="error-message" role="alert" hidden></div>
+            <pre id="source-code-scroll" class="source-code-scroll" tabindex="0" aria-label="Python source code" hidden><code id="source-code"></code></pre>
+          </article>
+        </section>
+
+        <section class="about-workbench" aria-labelledby="about-title">
+          <span class="section-index">ABOUT THE WORKSPACE</span>
+          <h2 id="about-title">Computational mental health research in Digital Lab Rat</h2>
+          <p>Digital Lab Rat connects computational neuroscience models, biological chapters, and cited mental health research. Explore disorders grouped by DSM-5-TR chapter, adjust model parameters, read term definitions, and download simulation reports.</p>
+          <div class="workbench-questions">
+            <details><summary>What is Digital Lab Rat?</summary><p>Digital Lab Rat is a research workspace for exploring computational models of mental health disorders alongside biological chapters and cited scientific sources.</p></details>
+            <details><summary>What do simulation scores mean?</summary><p>Simulation scores are dimensionless outputs of the selected model's mathematical relationships. They have no established conversion to clinical measurements, diagnosis, or treatment decisions.</p></details>
+            <details><summary>How are chapters and sources connected?</summary><p>Each chapter has a cited bibliography. Added disorder chapters also have a searchable collection of retrieved source metadata, with relevance labels and provenance. Retrieval collections and chapter citations are separate.</p></details>
+          </div>
+          <p class="author-credit">Created by Daniel Broz. <a href="https://www.amazon.com/stores/Daniel-Broz/author/B0GWV24XLF/allbooks" rel="me">View Daniel Broz's books</a>.</p>
+          <nav class="author-links" aria-label="Daniel Broz profiles"><a href="https://x.com/dan_broz" rel="me">X</a><a href="https://www.facebook.com/DanielBroz" rel="me">Facebook</a><a href="https://www.instagram.com/danbroz" rel="me">Instagram</a><a href="https://www.linkedin.com/in/DanielBroz" rel="me">LinkedIn</a></nav>
+        </section>
+        <footer class="workspace-footer"><span class="footer-brand"><span class="footer-brand-mark" aria-hidden="true"><svg viewBox="0 20 104 62" fill="none"><path d="M29 62C18 67 12 70 8 64C3 55 12 48 20 49" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M27 62C22 56 24 45 33 40C42 34 55 36 61 45L71 44Q79 43 87 50L92 53L84 59L73 60C65 71 43 72 27 62Z" fill="currentColor"/><circle cx="65" cy="39" r="10" fill="currentColor"/><circle cx="65" cy="39" r="5.5" fill="#f8f9f6" opacity=".3"/><circle cx="79" cy="50" r="2" fill="#f8f9f6"/><path d="M37 65l-3 5h10M64 64l-2 6h10M85 54l10-7M87 57l10 3" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Digital Lab Rat</span><p>Computational disorder models · Biological Basis of Mental Health Disorders</p><a href="#main-content">Back to top ↑</a>
+          <p class="software-notice">Contact <a href="mailto:dan@danbroz.com">dan@danbroz.com</a> to arrange sharing under a different license. Digital Lab Rat software is licensed under <a href="/license">GPL-3.0-only</a>. <a href="https://github.com/danbroz/digital-lab-rat">Source repository</a>.</p>
+        </footer>
+      </div>
+    </main>
+  </div>
+  <div id="announcement" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

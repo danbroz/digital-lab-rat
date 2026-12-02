@@ -1,0 +1,1379 @@
+[
+  {
+    "id": "roberts-mci-dementia",
+    "model_ids": [
+      "mild_neurocognitive_disorder_model.py"
+    ],
+    "title": "MCI to dementia over five years",
+    "phase": "progression",
+    "population": "Community residents aged 70 or older with mild cognitive impairment in the Mayo Clinic Study of Aging.",
+    "outcome": "Cumulative incidence of dementia",
+    "time_origin": "First assessment with mild cognitive impairment",
+    "time_unit": "years",
+    "value_unit": "% developing dementia",
+    "points": [
+      {
+        "time": 1,
+        "value": 5.4
+      },
+      {
+        "time": 2,
+        "value": 16.1
+      },
+      {
+        "time": 3,
+        "value": 23.4
+      },
+      {
+        "time": 4,
+        "value": 31.1
+      },
+      {
+        "time": 5,
+        "value": 42.5
+      }
+    ],
+    "citation": "Roberts RO et al. (2014), Neurology. Higher risk of progression to dementia in mild cognitive impairment cases who revert to normal.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3929198/",
+    "locator": "Results, progression from MCI to dementia.",
+    "limitations": "These are cohort estimates of a transition to a different diagnosis. The cause of dementia varied."
+  },
+  {
+    "id": "roberts-mci-normal",
+    "model_ids": [
+      "mild_neurocognitive_disorder_model.py"
+    ],
+    "title": "First return to normal cognition",
+    "phase": "recovery",
+    "population": "Community residents aged 70 or older with mild cognitive impairment in the Mayo Clinic Study of Aging.",
+    "outcome": "Cumulative incidence of a first classification as cognitively normal",
+    "time_origin": "First assessment with mild cognitive impairment",
+    "time_unit": "years",
+    "value_unit": "% first classified as normal",
+    "points": [
+      {
+        "time": 1,
+        "value": 13.1
+      },
+      {
+        "time": 2,
+        "value": 32.9
+      },
+      {
+        "time": 3,
+        "value": 41.3
+      },
+      {
+        "time": 4,
+        "value": 50.5
+      }
+    ],
+    "citation": "Roberts RO et al. (2014), Neurology. Higher risk of progression to dementia in mild cognitive impairment cases who revert to normal.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3929198/",
+    "locator": "Results, reversion from MCI to cognitively normal.",
+    "limitations": "A participant could later meet criteria for impairment again. The cumulative estimate counts first reversions."
+  },
+  {
+    "id": "morin-insomnia-remission",
+    "model_ids": [
+      "insomnia_disorder_siibra_model.py"
+    ],
+    "title": "First remission of insomnia syndrome",
+    "phase": "recovery",
+    "population": "Adults with insomnia syndrome at baseline in a Canadian population-based cohort.",
+    "outcome": "Cumulative probability of first remission by annual survey",
+    "time_origin": "Baseline sleep assessment",
+    "time_unit": "years",
+    "value_unit": "% with first remission",
+    "points": [
+      {
+        "time": 1,
+        "value": 14
+      },
+      {
+        "time": 3,
+        "value": 27.6
+      },
+      {
+        "time": 5,
+        "value": 40.9
+      }
+    ],
+    "citation": "Morin CM et al. (2020), JAMA Network Open. Incidence, Persistence, and Remission Rates of Insomnia Over 5 Years.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33156345/",
+    "locator": "Results, remission of insomnia syndrome.",
+    "limitations": "First remission can be followed by recurrence. Self-report status was sampled annually."
+  },
+  {
+    "id": "chat-watchful-waiting",
+    "model_ids": [
+      "obstructive_sleep_apnea_hypopnea_model.py"
+    ],
+    "title": "Watchful waiting with supportive care in childhood OSA",
+    "phase": "recovery",
+    "population": "School-aged children with obstructive sleep apnea in the randomized CHAT trial.",
+    "outcome": "Children with normalized overnight polysomnography in the watchful waiting with supportive care group",
+    "time_origin": "Randomization",
+    "time_unit": "months",
+    "value_unit": "% with normalized sleep study",
+    "points": [
+      {
+        "time": 7,
+        "value": 46
+      }
+    ],
+    "citation": "Marcus CL et al. (2013), New England Journal of Medicine. A randomized trial of adenotonsillectomy for childhood sleep apnea.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23692173/",
+    "locator": "Results, normalization of polysomnographic findings at seven months.",
+    "limitations": "The physiological endpoint required an apnea–hypopnea index below 2 and an obstructive apnea index below 1. The trial excluded children with prolonged oxygen desaturation."
+  },
+  {
+    "id": "chat-early-surgery",
+    "model_ids": [
+      "obstructive_sleep_apnea_hypopnea_model.py"
+    ],
+    "title": "Early adenotonsillectomy in childhood OSA",
+    "phase": "recovery",
+    "population": "School-aged children with obstructive sleep apnea in the randomized CHAT trial.",
+    "outcome": "Children with normalized overnight polysomnography in the early adenotonsillectomy group",
+    "time_origin": "Randomization",
+    "time_unit": "months",
+    "value_unit": "% with normalized sleep study",
+    "points": [
+      {
+        "time": 7,
+        "value": 79
+      }
+    ],
+    "citation": "Marcus CL et al. (2013), New England Journal of Medicine. A randomized trial of adenotonsillectomy for childhood sleep apnea.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23692173/",
+    "locator": "Results, normalization of polysomnographic findings at seven months.",
+    "limitations": "The physiological endpoint required an apnea–hypopnea index below 2 and an obstructive apnea index below 1. The trial excluded children with prolonged oxygen desaturation."
+  },
+  {
+    "id": "costanzo-csa-response",
+    "model_ids": [
+      "Central-Sleep-Apnea.py"
+    ],
+    "title": "Apnea–hypopnea response to neurostimulation",
+    "phase": "recovery",
+    "population": "Adults with central sleep apnea assigned to active transvenous phrenic nerve stimulation in the remedē pivotal trial.",
+    "outcome": "Participants whose apnea–hypopnea index fell by at least half from baseline",
+    "time_origin": "Trial baseline",
+    "time_unit": "months",
+    "value_unit": "% with at least 50% AHI reduction",
+    "points": [
+      {
+        "time": 6,
+        "value": 51
+      }
+    ],
+    "citation": "Costanzo MR et al. (2016), The Lancet. Transvenous neurostimulation for central sleep apnoea: a randomised controlled trial.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27598679/",
+    "locator": "Abstract, Findings, primary efficacy endpoint.",
+    "limitations": "35 of 68 evaluable participants met the threshold, compared with 8 of 73 in the inactive group. This measures respiratory event reduction."
+  },
+  {
+    "id": "inoue-rls-severity",
+    "model_ids": [
+      "restless_legs_syndrome_siibra_model.py"
+    ],
+    "title": "Restless legs severity through week 52",
+    "phase": "recovery",
+    "population": "141 Japanese patients with primary restless legs syndrome enrolled in an open-label pramipexole study.",
+    "outcome": "Mean International Restless Legs Syndrome Study Group Rating Scale total",
+    "time_origin": "Start of treatment",
+    "time_unit": "weeks",
+    "value_unit": "IRLS points",
+    "points": [
+      {
+        "time": 0,
+        "value": 22.3
+      },
+      {
+        "time": 8,
+        "value": 11.1
+      },
+      {
+        "time": 52,
+        "value": 4.9
+      }
+    ],
+    "citation": "Inoue Y et al. (2010), Journal of the Neurological Sciences. Long-term open-label study of pramipexole in patients with primary restless legs syndrome.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20451927/",
+    "locator": "Abstract, IRLS total scores at baseline and weeks 8 and 52.",
+    "limitations": "Lower scores reflect milder symptoms. The long-term treatment cohort lacked a placebo comparison."
+  },
+  {
+    "id": "sletten-delayed-sleep",
+    "model_ids": [
+      "Circadian-Rhythm-Sleep-Wake-Disorder.py"
+    ],
+    "title": "Delayed sleep phase after four weeks",
+    "phase": "recovery",
+    "population": "People with delayed sleep-wake phase disorder and delayed endogenous melatonin onset, assigned melatonin plus scheduled bedtime.",
+    "outcome": "Clinician rating of much or very much improved",
+    "time_origin": "Start of the treatment period",
+    "time_unit": "weeks",
+    "value_unit": "% much or very much improved",
+    "points": [
+      {
+        "time": 4,
+        "value": 52.8
+      }
+    ],
+    "citation": "Sletten TL et al. (2018), PLOS Medicine. Efficacy of melatonin with behavioural sleep-wake scheduling for delayed sleep-wake phase disorder: A double-blind, randomised clinical trial.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29912983/",
+    "locator": "Results, clinician-rated global improvement at post-treatment.",
+    "limitations": "The corresponding placebo-plus-scheduling estimate was 24.0%. This sample represents the delayed-phase subtype."
+  },
+  {
+    "id": "thorpy-ih-global",
+    "model_ids": [
+      "hypersomnolence_disorder_model.py"
+    ],
+    "title": "Self-rated improvement during oxybate titration",
+    "phase": "recovery",
+    "population": "Adults with idiopathic hypersomnia in the modified intention-to-treat group of a lower-sodium oxybate trial.",
+    "outcome": "Patient rating of any improvement, including minimal improvement, compared with baseline",
+    "time_origin": "Open-label titration day 1",
+    "time_unit": "weeks",
+    "value_unit": "% reporting any improvement",
+    "points": [
+      {
+        "time": 1,
+        "value": 52.6
+      },
+      {
+        "time": 4,
+        "value": 87.0
+      },
+      {
+        "time": 8,
+        "value": 94.6
+      }
+    ],
+    "citation": "Thorpy MJ et al. (2022), Nature and Science of Sleep. Efficacy and Safety of Lower-Sodium Oxybate in an Open-Label Titration Period of a Phase 3 Clinical Study in Adults with Idiopathic Hypersomnia.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9618250/",
+    "locator": "Results, Patient Global Impression of Change; Figure 4.",
+    "limitations": "Participants in this analysis reached randomization after open-label titration. The outcome is perceived benefit in the idiopathic hypersomnia subgroup."
+  },
+  {
+    "id": "dauvilliers-narcolepsy",
+    "model_ids": [
+      "narcolepsy_model.py"
+    ],
+    "title": "Sleepiness during pitolisant treatment",
+    "phase": "recovery",
+    "population": "European adults with narcolepsy and an Epworth Sleepiness Scale score of at least 14 assigned to pitolisant.",
+    "outcome": "Mean within-group change in daytime sleepiness",
+    "time_origin": "Randomization",
+    "time_unit": "weeks",
+    "value_unit": "change in ESS points",
+    "points": [
+      {
+        "time": 8,
+        "value": -5.8
+      }
+    ],
+    "citation": "Dauvilliers Y et al. (2013), Lancet Neurology. Pitolisant versus placebo or modafinil in patients with narcolepsy: a double-blind, randomised trial.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24107292/",
+    "locator": "Abstract, Findings, change over eight weeks.",
+    "limitations": "Negative values indicate less sleepiness. The placebo group changed by −3.4 points."
+  },
+  {
+    "id": "piacentini-tic-severity",
+    "model_ids": [
+      "tourette_disorder_model.py",
+      "persistent_tic_disorder_model.py"
+    ],
+    "title": "Tic severity after behavioral intervention",
+    "phase": "recovery",
+    "population": "Children aged 9–17 with Tourette disorder or chronic tic disorder assigned to comprehensive behavioral intervention for tics.",
+    "outcome": "Mean Yale Global Tic Severity Scale total tic score",
+    "time_origin": "Baseline before behavioral treatment",
+    "time_unit": "weeks",
+    "value_unit": "YGTSS tic severity points",
+    "points": [
+      {
+        "time": 0,
+        "value": 24.7
+      },
+      {
+        "time": 10,
+        "value": 17.1
+      }
+    ],
+    "citation": "Piacentini J et al. (2010), JAMA. Behavior therapy for children with Tourette disorder: a randomized controlled trial.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20483969/",
+    "locator": "Abstract, Results, change in YGTSS score.",
+    "limitations": "The two diagnoses were pooled and most participants had Tourette disorder. Supportive therapy and education yielded mean scores of 24.6 and 21.1."
+  },
+  {
+    "id": "kim-provisional-tics",
+    "model_ids": [
+      "provisional_tic_disorder_model.py"
+    ],
+    "title": "Detectable tics one year after onset",
+    "phase": "progression",
+    "population": "Children recruited within months of their first tic. Of 43 enrolled, 39 completed follow-up.",
+    "outcome": "Examiner-detected tics at the one-year visit",
+    "time_origin": "First tic onset",
+    "time_unit": "months",
+    "value_unit": "% with detectable tics",
+    "points": [
+      {
+        "time": 12,
+        "value": 100
+      }
+    ],
+    "citation": "Kim S et al. (2019), Scientific Reports. Provisional Tic Disorder is not so transient.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30850688/",
+    "locator": "Results, persistence of tics at 12 months after tic onset.",
+    "limitations": "The 39 completers all had detectable tics, sometimes only on video. Detection does not measure worsening or impairment."
+  },
+  {
+    "id": "dawson-esdm-cognitive",
+    "model_ids": [
+      "Autism-Spectrum-Disorder.py"
+    ],
+    "title": "Developmental test gain with early intervention",
+    "phase": "recovery",
+    "population": "Toddlers aged 18–30 months with autism spectrum disorder assigned to the Early Start Denver Model.",
+    "outcome": "Mean change in Mullen early learning composite standard score",
+    "time_origin": "Baseline assessment",
+    "time_unit": "years",
+    "value_unit": "change in standard-score points",
+    "points": [
+      {
+        "time": 1,
+        "value": 15.4
+      },
+      {
+        "time": 2,
+        "value": 17.6
+      }
+    ],
+    "citation": "Dawson G et al. (2010), Pediatrics. Randomized, controlled trial of an intervention for toddlers with autism: the Early Start Denver Model.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19948568/",
+    "locator": "Table 2, MSEL early-learning composite, ESDM change scores at years 1 and 2.",
+    "limitations": "The community-services group gained 4.4 points at one year and 7.0 at two years. Developmental test gains measure skills and do not establish loss of diagnosis."
+  },
+  {
+    "id": "sibley-adhd-recovery",
+    "model_ids": [
+      "AttentionDeficitHyperactivityDisorderModel.py"
+    ],
+    "title": "Sustained recovery through the MTA follow-up",
+    "phase": "recovery",
+    "population": "Children initially diagnosed with combined-type ADHD in the Multimodal Treatment Study of ADHD, followed into young adulthood.",
+    "outcome": "Full remission at consecutive assessments sustained through the last assessment",
+    "time_origin": "MTA study baseline",
+    "time_unit": "years",
+    "value_unit": "% meeting sustained recovery criteria",
+    "points": [
+      {
+        "time": 16,
+        "value": 9.1
+      }
+    ],
+    "citation": "Sibley MH et al. (2022), American Journal of Psychiatry. Variable patterns of remission from ADHD in the Multimodal Treatment Study of ADHD.",
+    "url": "https://doi.org/10.1176/appi.ajp.2021.21010032",
+    "locator": "Abstract, Results; recovery definition in Methods.",
+    "limitations": "The estimate uses the full observed history. Participants with fluctuating symptoms could have had temporary remission.",
+    "event_weight": "remaining"
+  },
+  {
+    "id": "reilly-stuttering-recovery",
+    "model_ids": [
+      "Childhood-Onset-Fluency-Disorder-Stuttering.py"
+    ],
+    "title": "Recovery within one year of stuttering onset",
+    "phase": "recovery",
+    "population": "Children with preschool-onset stuttering in a prospective Australian community cohort.",
+    "outcome": "Recovered from stuttering within 12 months of onset",
+    "time_origin": "Stuttering onset",
+    "time_unit": "months",
+    "value_unit": "% recovered",
+    "points": [
+      {
+        "time": 12,
+        "value": 6.3
+      }
+    ],
+    "citation": "Reilly S et al. (2013), Pediatrics. Natural history of stuttering to 4 years of age: a prospective community-based study.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23979093/",
+    "locator": "Abstract, Results, 12-month recovery.",
+    "limitations": "Nine of 142 children recovered during this early follow-up. This estimate does not describe recovery later in childhood.",
+    "event_weight": "remaining"
+  },
+  {
+    "id": "mcleod-speech-sounds",
+    "model_ids": [
+      "speech_sound_disorder_model.py"
+    ],
+    "title": "Consonant accuracy after classroom software",
+    "phase": "recovery",
+    "population": "Preschool children with phonological speech sound disorders assigned to a computer-assisted speech intervention.",
+    "outcome": "Mean change in percentage of consonants produced correctly",
+    "time_origin": "Baseline assessment",
+    "time_unit": "weeks",
+    "value_unit": "percentage-point change in consonants correct",
+    "points": [
+      {
+        "time": 9,
+        "value": 6.15
+      }
+    ],
+    "citation": "McLeod S et al. (2017), Journal of Speech, Language, and Hearing Research. Cluster-randomized controlled trial evaluating the effectiveness of computer-assisted intervention delivered by educators for children with speech sound disorders.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28672376/",
+    "locator": "Abstract, Method and Results, primary outcome.",
+    "limitations": "The usual-classroom group also improved by 5.43 percentage points. These within-arm changes were comparable."
+  },
+  {
+    "id": "robinson-first-relapse",
+    "model_ids": [
+      "schizophrenia_siibra_scaffold.py",
+      "schizoaffective_disorder_siibra_scaffold.py"
+    ],
+    "title": "First relapse after initial response",
+    "phase": "recurrence",
+    "population": "First-episode schizophrenia or schizoaffective disorder patients who responded to initial treatment.",
+    "outcome": "Estimated cumulative first relapse following recovery",
+    "time_origin": "Initial recovery",
+    "time_unit": "years",
+    "value_unit": "% experiencing first relapse",
+    "points": [
+      {
+        "time": 1,
+        "value": 16.2
+      },
+      {
+        "time": 2,
+        "value": 53.7
+      },
+      {
+        "time": 3,
+        "value": 63.1
+      },
+      {
+        "time": 4,
+        "value": 74.7
+      },
+      {
+        "time": 5,
+        "value": 81.9
+      }
+    ],
+    "citation": "Robinson D et al. (1999), Archives of General Psychiatry. Predictors of relapse following response from a first episode of schizophrenia or schizoaffective disorder.",
+    "url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/204795",
+    "locator": "Table 1, First relapse, 104 patients initially at risk.",
+    "limitations": "Estimates pool both diagnoses and count everyone who had relapsed by each year. They do not establish who was symptomatic at the visit. Only four remained at risk at the end of year five.",
+    "event_weight": "affected"
+  },
+  {
+    "id": "robinson-psychosis-recovery",
+    "model_ids": [
+      "schizophrenia_siibra_scaffold.py",
+      "schizoaffective_disorder_siibra_scaffold.py"
+    ],
+    "title": "Sustained symptomatic and functional recovery",
+    "phase": "recovery",
+    "population": "Patients with first-episode schizophrenia or schizoaffective disorder who received algorithm-guided treatment.",
+    "outcome": "Cumulative proportion meeting combined symptomatic and functional recovery criteria for at least two years",
+    "time_origin": "Study entry for first-episode illness",
+    "time_unit": "years",
+    "value_unit": "% achieving sustained full recovery",
+    "points": [
+      {
+        "time": 5,
+        "value": 13.7
+      }
+    ],
+    "citation": "Robinson DG et al. (2004), American Journal of Psychiatry. Symptomatic and functional recovery from a first episode of schizophrenia or schizoaffective disorder.",
+    "url": "https://doi.org/10.1176/appi.ajp.161.3.473",
+    "locator": "Abstract, Results, five-year full recovery.",
+    "limitations": "Diagnoses were pooled. Recovery required adequate work and social function as well as remission. The estimate counts attainment during follow-up."
+  },
+  {
+    "id": "postuma-rbd-conversion",
+    "model_ids": [
+      "rapid_eye_movement_sleep_behavior_disorder_siibra_model.py"
+    ],
+    "title": "Parkinsonism or dementia after isolated REM sleep behavior disorder",
+    "phase": "progression",
+    "population": "1,280 patients with polysomnography-confirmed isolated REM sleep behavior disorder from specialist centers.",
+    "outcome": "Kaplan–Meier probability of a first overt neurodegenerative syndrome with parkinsonism or dementia",
+    "time_origin": "Baseline specialist evaluation",
+    "time_unit": "years",
+    "value_unit": "% with phenoconversion",
+    "points": [
+      {
+        "time": 2,
+        "value": 10.6
+      },
+      {
+        "time": 3,
+        "value": 17.9
+      },
+      {
+        "time": 5,
+        "value": 31.3
+      },
+      {
+        "time": 8,
+        "value": 51.4
+      },
+      {
+        "time": 10,
+        "value": 60.2
+      },
+      {
+        "time": 12,
+        "value": 73.5
+      }
+    ],
+    "citation": "Postuma RB et al. (2019), Brain. Risk and predictors of dementia and parkinsonism in idiopathic REM sleep behaviour disorder: a multicentre study.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6391615/",
+    "locator": "Results, Overall outcome; Figure 1.",
+    "limitations": "This is a transition to another clinical syndrome. The estimates come from sleep centers with differing follow-up protocols."
+  },
+  {
+    "id": "schmid-nightmare-distress",
+    "model_ids": [
+      "nightmare_disorder_siibra_model.py"
+    ],
+    "title": "Nightmare distress after imagery rescripting",
+    "phase": "recovery",
+    "population": "Outpatients with idiopathic nightmare disorder in the imagery-rescripting arm of a three-arm trial.",
+    "outcome": "Standardized within-group change in nightmare distress",
+    "time_origin": "Individual treatment session followed by home practice",
+    "time_unit": "weeks",
+    "value_unit": "Cohen’s d for distress change",
+    "points": [
+      {
+        "time": 4,
+        "value": -1.04
+      }
+    ],
+    "citation": "Schmid C et al. (2021), Psychotherapy and Psychosomatics. Imagery rescripting and imaginal exposure in nightmare disorder compared to positive imagery: a randomized controlled trial.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33477151/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "Negative scores indicate lower distress. All three active interventions improved and between-group differences were nonsignificant."
+  },
+  {
+    "id": "masa-hypoventilation",
+    "model_ids": [
+      "SleepRelatedHypoventilationModel.py"
+    ],
+    "title": "Daytime carbon dioxide after nocturnal ventilation",
+    "phase": "recovery",
+    "population": "Adults with obesity hypoventilation syndrome without severe obstructive sleep apnea, assigned to noninvasive ventilation.",
+    "outcome": "Mean change in awake arterial carbon dioxide pressure",
+    "time_origin": "Start of assigned treatment",
+    "time_unit": "months",
+    "value_unit": "change in PaCO₂ (mm Hg)",
+    "points": [
+      {
+        "time": 2,
+        "value": -6
+      }
+    ],
+    "citation": "Masa JF et al. (2016), Thorax. Non-invasive ventilation in obesity hypoventilation syndrome without severe obstructive sleep apnoea.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5036235/",
+    "locator": "Abstract, Methods and Results, primary endpoint.",
+    "limitations": "The control group receiving lifestyle modification changed by −2.8 mm Hg. This study represents obesity-related hypoventilation."
+  },
+  {
+    "id": "frank-sleepwalking",
+    "model_ids": [
+      "NonRapidEyeMovementSleepArousalDisordersModel.py"
+    ],
+    "title": "Sleepwalking after scheduled awakenings",
+    "phase": "recovery",
+    "population": "Three children with persistent sleepwalking in a multiple-baseline intervention study.",
+    "outcome": "Children with elimination of sleepwalking maintained at the follow-up",
+    "time_origin": "Completion of the intervention",
+    "time_unit": "months",
+    "value_unit": "children without sleepwalking (of 3)",
+    "points": [
+      {
+        "time": 3,
+        "value": 3
+      },
+      {
+        "time": 6,
+        "value": 3
+      }
+    ],
+    "citation": "Frank NC et al. (1997), Journal of Pediatric Psychology. The use of scheduled awakenings to eliminate childhood sleepwalking.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9212552/",
+    "locator": "Abstract, three cases and post-treatment follow-ups.",
+    "limitations": "This small pediatric series covers sleepwalking only. Counts describe the three participating children."
+  },
+  {
+    "id": "kerjean-dyslexia",
+    "model_ids": [
+      "SpecificLearningDisorderModel.py"
+    ],
+    "title": "Reading fluency during summer practice",
+    "phase": "recovery",
+    "population": "French-speaking children in grades 3–5 with dyslexia who practiced repeated reading with a parent.",
+    "outcome": "Change in standardized number of words read correctly in one minute on the EDA reading test",
+    "time_origin": "Start of six-week summer training",
+    "time_unit": "weeks",
+    "value_unit": "SD change in reading fluency",
+    "points": [
+      {
+        "time": 6,
+        "value": 0.17
+      }
+    ],
+    "citation": "Kerjean L, Bénard P and Peyre H (2023), L’Encéphale. Parent-implemented intervention for children in third to fifth grade with dyslexia.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36253171/",
+    "locator": "Abstract, secondary analysis of EDA word reading per minute.",
+    "limitations": "The other group changed by −0.24 SD. This was a secondary outcome in the reading subtype of specific learning disorder."
+  },
+  {
+    "id": "liu-gdd-development",
+    "model_ids": [
+      "GlobalDevelopmentalDelayModel.py"
+    ],
+    "title": "Developmental quotient during early education",
+    "phase": "recovery",
+    "population": "45 Chinese children with global developmental delay in the Portage early education treatment group.",
+    "outcome": "Mean Gesell developmental quotient",
+    "time_origin": "Baseline developmental evaluation",
+    "time_unit": "months",
+    "value_unit": "developmental quotient points",
+    "points": [
+      {
+        "time": 0,
+        "value": 54.6
+      },
+      {
+        "time": 6,
+        "value": 64.7
+      }
+    ],
+    "citation": "Liu X et al. (2018), Medicine. Effects of the portage early education program on Chinese children with global developmental delay.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30313024/",
+    "locator": "Abstract, baseline and six-month treatment-group developmental quotients.",
+    "limitations": "The program involved family and hospital staff. Changes in a developmental test do not establish resolution of developmental delay."
+  },
+  {
+    "id": "izadi-dcd-motor",
+    "model_ids": [
+      "developmental_coordination_disorder_model.py"
+    ],
+    "title": "Performance of child-selected motor goals",
+    "phase": "recovery",
+    "population": "Children with developmental coordination disorder in the subgroup without ADHD, receiving goal-oriented occupational therapy.",
+    "outcome": "Self-rated performance of motor goals on the Canadian Occupational Performance Measure",
+    "time_origin": "Pre-intervention motor assessment",
+    "time_unit": "weeks",
+    "value_unit": "COPM performance points",
+    "points": [
+      {
+        "time": 0,
+        "value": 2.7
+      },
+      {
+        "time": 10,
+        "value": 7.0
+      }
+    ],
+    "citation": "Izadi-Najafabadi S et al. (2022), Clinical Rehabilitation. Effectiveness of Cognitive Orientation to Occupational Performance intervention in improving motor skills of children with developmental coordination disorder: A randomized waitlist-control trial.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35466705/",
+    "locator": "Abstract, intervention schedule and Results for the DCD subgroup.",
+    "limitations": "The scale evaluates performance on each child’s selected activities. Treatment was once weekly over ten weeks."
+  },
+  {
+    "id": "vandyck-early-ad",
+    "model_ids": [
+      "alzheimers_disease_neurocognitive_disorder_model.py"
+    ],
+    "title": "Early Alzheimer disease over 18 months",
+    "phase": "progression",
+    "population": "Amyloid-positive adults aged 50–90 with MCI or mild dementia due to Alzheimer disease in the placebo arm of Clarity AD.",
+    "outcome": "Adjusted mean change in Clinical Dementia Rating–Sum of Boxes",
+    "time_origin": "Trial baseline",
+    "time_unit": "months",
+    "value_unit": "change in CDR-SB points",
+    "points": [
+      {
+        "time": 18,
+        "value": 1.66
+      }
+    ],
+    "citation": "van Dyck CH et al. (2023), New England Journal of Medicine. Lecanemab in early Alzheimer’s disease.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36449413/",
+    "locator": "Abstract, Results, primary outcome at month 18.",
+    "limitations": "Larger positive values indicate greater impairment. The lecanemab group changed by 1.21 points. The sample represents early, biomarker-confirmed disease."
+  },
+  {
+    "id": "emre-pdd-placebo",
+    "model_ids": [
+      "parkinsons_disease_neurocognitive_disorder_siibra_model.py"
+    ],
+    "title": "Cognitive change in Parkinson disease dementia",
+    "phase": "progression",
+    "population": "Patients with mild-to-moderate dementia developing at least two years after their Parkinson disease diagnosis, assigned placebo.",
+    "outcome": "Mean worsening on the cognitive subscale of the Alzheimer’s Disease Assessment Scale",
+    "time_origin": "Trial baseline",
+    "time_unit": "weeks",
+    "value_unit": "change in ADAS-cog points",
+    "points": [
+      {
+        "time": 24,
+        "value": 0.7
+      }
+    ],
+    "citation": "Emre M et al. (2004), New England Journal of Medicine. Rivastigmine for dementia associated with Parkinson’s disease.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15590953/",
+    "locator": "Abstract, Results, placebo-group change in ADAS-cog at week 24.",
+    "limitations": "A positive change indicates poorer cognition. The treated group improved by 2.1 points on average."
+  },
+  {
+    "id": "ikeda-dlb-cognition",
+    "model_ids": [
+      "LewyBodyDiseaseModel.py"
+    ],
+    "title": "Cognition during donepezil treatment",
+    "phase": "recovery",
+    "population": "Patients with probable dementia with Lewy bodies in the 10-mg donepezil arm of a Japanese phase III trial.",
+    "outcome": "Mean change in Mini-Mental State Examination score",
+    "time_origin": "Trial baseline",
+    "time_unit": "weeks",
+    "value_unit": "change in MMSE points",
+    "points": [
+      {
+        "time": 12,
+        "value": 2.2
+      }
+    ],
+    "citation": "Ikeda M et al. (2015), Alzheimer’s Research & Therapy. Donepezil for dementia with Lewy bodies: a randomized, placebo-controlled, confirmatory phase III trial.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25713599/",
+    "locator": "Results, change in MMSE at week 12.",
+    "limitations": "Higher scores indicate better test performance. Placebo rose 0.6 points. Superiority on both prespecified co-primary endpoints was not demonstrated."
+  },
+  {
+    "id": "anderl-straub-bvftd",
+    "model_ids": [
+      "major_or_mild_frontotemporal_neurocognitive_disorder_model.py"
+    ],
+    "title": "Behavioral-variant FTD at one year",
+    "phase": "progression",
+    "population": "Patients with behavioral-variant frontotemporal dementia in a German specialist cohort.",
+    "outcome": "Mean increase on the frontotemporal lobar degeneration Clinical Dementia Rating sum of boxes",
+    "time_origin": "Baseline clinical evaluation",
+    "time_unit": "months",
+    "value_unit": "change in FTLD-CDR sum-of-boxes points",
+    "points": [
+      {
+        "time": 12,
+        "value": 2.6
+      }
+    ],
+    "citation": "Anderl-Straub S et al. (2021), Alzheimer’s & Dementia: Diagnosis, Assessment & Disease Monitoring. Predicting disease progression in behavioral variant frontotemporal dementia.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35005196/",
+    "locator": "Methods, clinical assessment, cohort-specific increase over 12 months.",
+    "limitations": "A higher score means greater impairment. The cohort represents the behavioral variant; progression differed between participants."
+  },
+  {
+    "id": "kiely-delirium-persistence",
+    "model_ids": [
+      "delirium_model.py"
+    ],
+    "title": "Delirium among post-acute care survivors",
+    "phase": "recovery",
+    "population": "412 older patients admitted to post-acute care with delirium after hospitalization.",
+    "outcome": "Proportion of assessed survivors still meeting delirium criteria",
+    "time_origin": "Post-acute care baseline",
+    "time_unit": "weeks",
+    "value_unit": "% of survivors with delirium",
+    "points": [
+      {
+        "time": 0,
+        "value": 100
+      },
+      {
+        "time": 2,
+        "value": 67
+      },
+      {
+        "time": 4,
+        "value": 56
+      },
+      {
+        "time": 12,
+        "value": 40
+      },
+      {
+        "time": 26,
+        "value": 32
+      }
+    ],
+    "citation": "Kiely DK et al. (2009), Journal of the American Geriatrics Society. Persistent delirium predicts increased mortality.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2744464/",
+    "locator": "Results, prevalence at baseline and subsequent survivor assessments.",
+    "limitations": "The assessed denominator fell from 412 to 257. Death and missed visits affect interpretation of the declining percentages."
+  },
+  {
+    "id": "mitchell-advanced-dementia",
+    "model_ids": [
+      "major_neurocognitive_disorder_siibra_scaffold.py"
+    ],
+    "title": "Survival with advanced dementia in nursing homes",
+    "phase": "progression",
+    "population": "323 nursing home residents with advanced dementia followed in 22 facilities.",
+    "outcome": "Median survival after study entry",
+    "time_origin": "Enrollment with advanced dementia",
+    "time_unit": "days",
+    "value_unit": "time to death",
+    "points": [],
+    "citation": "Mitchell SL et al. (2009), New England Journal of Medicine. The clinical course of advanced dementia.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19828530/",
+    "locator": "Results, survival and clinical complications; Figure 1.",
+    "limitations": "The median applies to a cohort already living with advanced dementia. The individual’s date of onset was not the time origin.",
+    "windows": [
+      {
+        "label": "Adjusted median survival",
+        "start": 478,
+        "end": 478
+      }
+    ]
+  },
+  {
+    "id": "mcdermott-cjd-survival",
+    "model_ids": [
+      "prion_disease_neurocognitive_disorder_model.py"
+    ],
+    "title": "Sporadic CJD survival after age 80",
+    "phase": "progression",
+    "population": "UK surveillance cases of sporadic Creutzfeldt–Jakob disease with symptom onset after age 80.",
+    "outcome": "Median survival from disease onset in the older-onset subgroup",
+    "time_origin": "First symptom of sporadic CJD",
+    "time_unit": "months",
+    "value_unit": "time to death",
+    "points": [],
+    "citation": "McDermott EA et al. (2024), Age and Ageing. Sporadic Creutzfeldt-Jakob disease in adults over 80 years: a 10-year review of United Kingdom surveillance.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38706391/",
+    "locator": "Abstract, age-stratified Results; Results, survival.",
+    "limitations": "There were 123 older-onset cases. The corresponding median was 4.3 months for the younger comparison group. Only sporadic CJD was studied.",
+    "windows": [
+      {
+        "label": "Median survival after onset",
+        "start": 3.2,
+        "end": 3.2
+      }
+    ]
+  },
+  {
+    "id": "arciniegas-tbi-memory",
+    "model_ids": [
+      "traumatic_brain_injury_neurocognitive_disorder_model.py"
+    ],
+    "title": "Verbal memory response after brain injury",
+    "phase": "recovery",
+    "population": "Adults with persistent, functionally limiting verbal memory problems at least six months after traumatic brain injury, assigned to donepezil.",
+    "outcome": "Study-defined responders on verbal learning",
+    "time_origin": "Trial randomization",
+    "time_unit": "weeks",
+    "value_unit": "% meeting verbal memory response criterion",
+    "points": [
+      {
+        "time": 10,
+        "value": 42
+      }
+    ],
+    "citation": "Arciniegas DB et al. (2025), Journal of Neuropsychiatry and Clinical Neurosciences. Multicenter evaluation of memory remediation in traumatic brain injury with donepezil: a randomized controlled trial.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39628282/",
+    "locator": "Abstract, study duration and treatment-responder rates.",
+    "limitations": "The placebo response rate was 18%. This selected sample and endpoint describe persistent memory impairment after TBI."
+  },
+  {
+    "id": "black-vascular-dementia",
+    "model_ids": [
+      "vascular_neurocognitive_disorder_model.py"
+    ],
+    "title": "Cognitive score difference in vascular dementia",
+    "phase": "recovery",
+    "population": "Adults with probable or possible vascular dementia in the 5-mg donepezil and placebo arms of a multicenter trial.",
+    "outcome": "Between-group difference in mean ADAS-cog score change, donepezil minus placebo",
+    "time_origin": "Randomization",
+    "time_unit": "weeks",
+    "value_unit": "ADAS-cog points versus placebo",
+    "points": [
+      {
+        "time": 24,
+        "value": -1.9
+      }
+    ],
+    "citation": "Black S et al. (2003), Stroke. Efficacy and tolerability of donepezil in vascular dementia: positive results of a 24-week, multicenter, international, randomized, placebo-controlled clinical trial.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12970516/",
+    "locator": "Abstract, Results, 5-mg treatment effect at week 24.",
+    "limitations": "A negative treatment difference favors donepezil. This is a comparison between arms, not a within-person change."
+  },
+  {
+    "id": "hui-delusional-reclassification",
+    "model_ids": [
+      "delusional_disorder_siibra_scaffold.py"
+    ],
+    "title": "Reclassification after first-episode delusional disorder",
+    "phase": "progression",
+    "population": "71 Chinese adults with first-episode delusional disorder, assessed four years later.",
+    "outcome": "Participants whose follow-up diagnosis was schizophrenia",
+    "time_origin": "Baseline first-episode evaluation",
+    "time_unit": "years",
+    "value_unit": "% reclassified as schizophrenia",
+    "points": [
+      {
+        "time": 4,
+        "value": 35
+      }
+    ],
+    "citation": "Hui CLM et al. (2023), BMC Psychiatry. Functional and clinical outcomes of delusional disorder and schizophrenia patients after first episode psychosis: a 4-year follow-up study.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37723482/",
+    "locator": "Results, diagnostic stability; 25 of 71 at four years.",
+    "limitations": "A change in diagnosis can reflect accumulating clinical information; it does not measure change in symptom severity."
+  },
+  {
+    "id": "salvatore-brief-psychosis",
+    "model_ids": [
+      "Brief-Psychotic-Disorder.py"
+    ],
+    "title": "Brief psychotic disorder diagnostic stability",
+    "phase": "progression",
+    "population": "Patients hospitalized for a first psychotic episode with an initial DSM-IV diagnosis of brief psychotic disorder.",
+    "outcome": "Participants retaining their initial diagnostic classification",
+    "time_origin": "Baseline first-episode hospital assessment",
+    "time_unit": "months",
+    "value_unit": "% with unchanged diagnosis",
+    "points": [
+      {
+        "time": 24,
+        "value": 61.1
+      }
+    ],
+    "citation": "Salvatore P et al. (2009), Journal of Clinical Psychiatry. McLean-Harvard International First-Episode Project: two-year stability of DSM-IV diagnoses in 500 first-episode psychotic disorder patients.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19200422/",
+    "locator": "Abstract, Results; Figure, stability by initial DSM-IV diagnosis.",
+    "limitations": "Reclassification at follow-up can reflect new information. Retaining a diagnosis does not imply continued symptoms for 24 months."
+  },
+  {
+    "id": "salvatore-schizophreniform",
+    "model_ids": [
+      "schizophreniform_disorder_model.py"
+    ],
+    "title": "Schizophreniform disorder diagnostic stability",
+    "phase": "progression",
+    "population": "Patients hospitalized for a first psychotic episode with an initial DSM-IV diagnosis of schizophreniform disorder.",
+    "outcome": "Participants retaining their initial diagnostic classification",
+    "time_origin": "Baseline first-episode hospital assessment",
+    "time_unit": "months",
+    "value_unit": "% with unchanged diagnosis",
+    "points": [
+      {
+        "time": 24,
+        "value": 10.5
+      }
+    ],
+    "citation": "Salvatore P et al. (2009), Journal of Clinical Psychiatry. McLean-Harvard International First-Episode Project: two-year stability of DSM-IV diagnoses in 500 first-episode psychotic disorder patients.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19200422/",
+    "locator": "Abstract, Results; Figure, stability by initial DSM-IV diagnosis.",
+    "limitations": "Reclassification at follow-up can reflect new information. Retaining a diagnosis does not imply continued symptoms for 24 months."
+  },
+  {
+    "id": "mota-freitas-poststroke",
+    "model_ids": [
+      "psychotic_disorder_due_to_another_medical_condition_model.py"
+    ],
+    "title": "Poststroke psychosis at outpatient follow-up",
+    "phase": "recovery",
+    "population": "One older woman with psychosis following a stroke and no prior psychiatric history.",
+    "outcome": "Follow-up examination at which no psychotic symptoms were elicited",
+    "time_origin": "Hospital discharge after treatment",
+    "time_unit": "weeks",
+    "value_unit": "follow-up observation",
+    "points": [],
+    "citation": "Mota Freitas R et al. (2023), Neuropsychiatrie. Poststroke psychosis: a case report.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36151446/",
+    "locator": "Case presentation, outpatient visit three weeks after discharge.",
+    "limitations": "Symptoms had already improved in hospital. The visit date documents assessment, and the exact time of remission is unknown. One case gives no population estimate.",
+    "windows": [
+      {
+        "label": "Asymptomatic at follow-up examination",
+        "start": 3,
+        "end": 3
+      }
+    ]
+  },
+  {
+    "id": "julrode-social-communication",
+    "model_ids": [
+      "SocialPragmaticCommunicationDisorderModel.py"
+    ],
+    "title": "Social communication ratings before and after classroom VR",
+    "phase": "recovery",
+    "population": "Six Thai schoolchildren aged 7–12 with clinician-confirmed social communication disorder who completed a three-week virtual reality program.",
+    "outcome": "Mean caregiver Social Communication Questionnaire score in the social communication disorder subgroup",
+    "time_origin": "Pre-intervention assessment",
+    "time_unit": "weeks",
+    "value_unit": "SCQ points",
+    "points": [
+      {
+        "time": 0,
+        "value": 23.5
+      },
+      {
+        "time": 3,
+        "value": 23.0
+      }
+    ],
+    "citation": "Julrode P et al. (2026), Education Sciences. School-based immersive virtual reality learning to enhance pragmatic language and social communication in children with ASD and SCD.",
+    "url": "https://doi.org/10.3390/educsci16010141",
+    "locator": "Tables 1 and 3. Arithmetic means of the published scores for participants 1, 3, 4, 5, 10 and 11 (SCD).",
+    "limitations": "We calculated subgroup means from individual observations. The SCQ is a screening instrument. The study lacked a control group and the pooled change was nonsignificant."
+  },
+  {
+    "id": "smith-lock-grammar-cueing",
+    "model_ids": [
+      "LanguageDisorderModel.py"
+    ],
+    "title": "Expressive grammar response to structured cueing",
+    "phase": "recovery",
+    "population": "Five-year-olds with specific language impairment in the structured cueing arm of a cluster-randomized grammar intervention trial.",
+    "outcome": "Children with significant improvement in the individual grammar analysis",
+    "time_origin": "Start of the eight-week intervention",
+    "time_unit": "weeks",
+    "value_unit": "% with significant grammar improvement",
+    "points": [
+      {
+        "time": 8,
+        "value": 50
+      }
+    ],
+    "citation": "Smith-Lock KM et al. (2015), Language, Speech, and Hearing Services in Schools. The effectiveness of two grammar treatment procedures for children with SLI: a randomized clinical trial.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26110982/",
+    "locator": "Abstract, Results, individual analyses in the cueing group.",
+    "limitations": "The study used the historical term specific language impairment. Fourteen children received cueing; the recasting arm had a 12% response rate. This measure covers expressive grammar."
+  },
+  {
+    "id": "specht-motor-stereotypies",
+    "model_ids": [
+      "stereotypic_movement_disorder_model.py"
+    ],
+    "title": "Parent ratings of primary motor stereotypies",
+    "phase": "recovery",
+    "population": "Children with primary complex motor stereotypies whose parents completed follow-up after video-instructed behavioral training.",
+    "outcome": "Parent rating of much or very much improved on the global improvement scale",
+    "time_origin": "Receipt of the home training video",
+    "time_unit": "months",
+    "value_unit": "% rated much or very much improved",
+    "points": [
+      {
+        "time": 1,
+        "value": 6.8
+      },
+      {
+        "time": 2,
+        "value": 24.4
+      },
+      {
+        "time": 3,
+        "value": 37.8
+      }
+    ],
+    "citation": "Specht MW et al. (2017), Developmental Medicine & Child Neurology. Efficacy of parent-delivered behavioral therapy for primary complex motor stereotypies.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27259464/",
+    "locator": "Results, Secondary outcomes (PGI-I scores), by follow-up month.",
+    "limitations": "Parents provided 44, 45 and 37 ratings at these visits. This uncontrolled study covers primary stereotypies in otherwise typically developing children."
+  },
+  {
+    "id": "strydom-id-dementia",
+    "model_ids": [
+      "intellectual_developmental_disorder_model.py"
+    ],
+    "title": "New dementia in older adults with intellectual disability",
+    "phase": "progression",
+    "population": "Adults aged 60 or older with pre-existing intellectual disability, excluding Down syndrome, who were dementia-free at baseline and returned for reassessment.",
+    "outcome": "Participants diagnosed with dementia at follow-up",
+    "time_origin": "Dementia-free baseline assessment; time shown is the mean follow-up interval",
+    "time_unit": "years",
+    "value_unit": "% with incident dementia at follow-up",
+    "points": [
+      {
+        "time": 2.9,
+        "value": 15.7
+      }
+    ],
+    "citation": "Strydom A et al. (2013), Research in Developmental Disabilities. Incidence of dementia in older adults with intellectual disabilities.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23578903/",
+    "locator": "Abstract, mean reassessment interval and 21 of 134 interviewed survivors.",
+    "limitations": "This is an additional age-related diagnosis. The timing varied by participant, and 2.9 years is the cohort mean; this percentage is conditional on reassessment."
+  },
+  {
+    "id": "schifitto-hiv-cognition",
+    "model_ids": [
+      "major_or_mild_neurocognitive_disorder_due_to_hiv_infection_model.py"
+    ],
+    "title": "Cognitive performance during HIV trial follow-up",
+    "phase": "recovery",
+    "population": "Adults with HIV-1 and objectively impaired cognition assigned to placebo in ACTG A5090. Most trial participants had mild or moderate AIDS dementia complex.",
+    "outcome": "Median within-group change in neuropsychological composite score NPZ-6",
+    "time_origin": "Trial baseline",
+    "time_unit": "weeks",
+    "value_unit": "change in composite z-score",
+    "points": [
+      {
+        "time": 24,
+        "value": 0.28
+      }
+    ],
+    "citation": "Schifitto G et al. (2007), Neurology. A multicenter trial of selegiline transdermal system for HIV-associated cognitive impairment.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17652642/",
+    "locator": "Abstract, Results, 24-week placebo arm NPZ-6.",
+    "limitations": "Positive changes indicate better test performance. The randomized groups did not differ significantly. The trial used historical impairment criteria."
+  },
+  {
+    "id": "horta-barba-hd-mci",
+    "model_ids": [
+      "major_or_mild_neurocognitive_disorder_due_to_huntingtons_disease_siibra_model.py"
+    ],
+    "title": "Huntington disease with mild cognitive impairment",
+    "phase": "progression",
+    "population": "Participants with Huntington disease classified as having mild cognitive impairment at baseline.",
+    "outcome": "Adjusted group scores on the Parkinson’s Disease–Cognitive Rating Scale",
+    "time_origin": "Baseline cognitive assessment",
+    "time_unit": "months",
+    "value_unit": "PD-CRS points",
+    "points": [
+      {
+        "time": 0,
+        "value": 72.9
+      },
+      {
+        "time": 6,
+        "value": 72.3
+      },
+      {
+        "time": 12,
+        "value": 67.0
+      }
+    ],
+    "citation": "Horta-Barba A et al. (2023), Journal of Neurology. Measuring cognitive impairment and monitoring cognitive decline in Huntington’s disease: a comparison of assessment instruments.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37462754/",
+    "locator": "Table 2, covariate-adjusted mixed model, PD-CRS total, HD-MCI subgroup.",
+    "limitations": "Lower scores indicate poorer cognitive performance. These scores summarize a diagnostic subgroup and vary with covariate adjustment."
+  },
+  {
+    "id": "horta-barba-hd-dementia",
+    "model_ids": [
+      "major_or_mild_neurocognitive_disorder_due_to_huntingtons_disease_siibra_model.py"
+    ],
+    "title": "Huntington disease with dementia",
+    "phase": "progression",
+    "population": "Participants with Huntington disease classified as having dementia at baseline.",
+    "outcome": "Adjusted group scores on the Parkinson’s Disease–Cognitive Rating Scale",
+    "time_origin": "Baseline cognitive assessment",
+    "time_unit": "months",
+    "value_unit": "PD-CRS points",
+    "points": [
+      {
+        "time": 0,
+        "value": 46.8
+      },
+      {
+        "time": 6,
+        "value": 45.4
+      },
+      {
+        "time": 12,
+        "value": 41.8
+      }
+    ],
+    "citation": "Horta-Barba A et al. (2023), Journal of Neurology. Measuring cognitive impairment and monitoring cognitive decline in Huntington’s disease: a comparison of assessment instruments.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37462754/",
+    "locator": "Table 2, covariate-adjusted mixed model, PD-CRS total, HD-DEM subgroup.",
+    "limitations": "Lower scores indicate poorer cognitive performance. These scores summarize a diagnostic subgroup and vary with covariate adjustment."
+  },
+  {
+    "id": "fitzpatrick-mixed-dementia",
+    "model_ids": [
+      "multiple_etiologies_neurocognitive_disorder_siibra_scaffold.py"
+    ],
+    "title": "Survival after mixed Alzheimer and vascular dementia",
+    "phase": "progression",
+    "population": "People with incident mixed Alzheimer and vascular dementia identified in the Cardiovascular Health Study Cognition Study.",
+    "outcome": "Estimated median survival in the mixed-dementia subgroup",
+    "time_origin": "Estimated onset of dementia",
+    "time_unit": "years",
+    "value_unit": "time to death",
+    "points": [],
+    "citation": "Fitzpatrick AL et al. (2005), Journal of the Neurological Sciences. Survival following dementia onset: Alzheimer’s disease and vascular dementia.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15760618/",
+    "locator": "Abstract, adjusted accelerated life model for mixed dementia.",
+    "limitations": "This model-adjusted median covers combined Alzheimer and vascular pathology as classified in the study. Other combinations of causes can have different courses.",
+    "windows": [
+      {
+        "label": "Estimated median survival",
+        "start": 5.4,
+        "end": 5.4
+      }
+    ]
+  },
+  {
+    "id": "kambara-hydrocephalus",
+    "model_ids": [
+      "neurocognitive_disorder_due_to_another_medical_condition_model.py"
+    ],
+    "title": "Cognition after shunting for normal-pressure hydrocephalus",
+    "phase": "recovery",
+    "population": "48 adults with idiopathic normal-pressure hydrocephalus whose cognition was assessed before shunting and for two postoperative years.",
+    "outcome": "Mean Mini-Mental State Examination score",
+    "time_origin": "Preoperative evaluation",
+    "time_unit": "months",
+    "value_unit": "MMSE points",
+    "points": [
+      {
+        "time": 0,
+        "value": 22.4
+      },
+      {
+        "time": 3,
+        "value": 23.8
+      },
+      {
+        "time": 12,
+        "value": 23.7
+      },
+      {
+        "time": 24,
+        "value": 22.6
+      }
+    ],
+    "citation": "Kambara A et al. (2021), Frontiers in Aging Neuroscience. Long-term prognosis of cognitive function in patients with idiopathic normal pressure hydrocephalus after shunt surgery.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33551791/",
+    "locator": "Abstract, Results; cognitive scores across the four assessments.",
+    "limitations": "This condition-specific observational series enrolled shunted patients who could complete testing. It covers cognition in hydrocephalus and used no uniform DSM severity classification."
+  },
+  {
+    "id": "moussa-encephalitis-catatonia",
+    "model_ids": [
+      "Catatonic-Disorder-Due-to-Another-Medical-Condition.py"
+    ],
+    "title": "Communication after catatonia in autoimmune encephalitis",
+    "phase": "recovery",
+    "population": "One 16-year-old with confirmed anti-NMDA receptor encephalitis and malignant catatonia who received immunotherapy, benzodiazepines and electroconvulsive therapy.",
+    "outcome": "Follow-up visit with fluent verbal communication and return of baseline cognitive and motor function",
+    "time_origin": "Completion of the ECT course",
+    "time_unit": "weeks",
+    "value_unit": "follow-up milestone",
+    "points": [],
+    "citation": "Moussa T et al. (2019), Pediatric Rheumatology. Pediatric anti-NMDA receptor encephalitis with catatonia: treatment with electroconvulsive therapy.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30777097/",
+    "locator": "Case presentation, six-week post-ECT visit and abstract.",
+    "limitations": "This reports when recovery was documented for one patient. The exact day of recovery and the contribution of each treatment are unknown.",
+    "windows": [
+      {
+        "label": "Baseline function documented at follow-up",
+        "start": 6,
+        "end": 6
+      }
+    ]
+  },
+  {
+    "id": "sibley-adhd-visit-remission",
+    "model_ids": [
+      "AttentionDeficitHyperactivityDisorderModel.py"
+    ],
+    "title": "Full ADHD remission at each follow-up",
+    "phase": "recovery",
+    "population": "MTA participants initially diagnosed with childhood combined-type ADHD and assessed repeatedly through young adulthood.",
+    "outcome": "Proportion in full untreated remission at that assessment, using the study’s symptom and impairment criteria",
+    "time_origin": "MTA study baseline",
+    "time_unit": "years",
+    "value_unit": "% in full remission at visit",
+    "points": [
+      {
+        "time": 2,
+        "value": 1.4
+      },
+      {
+        "time": 3,
+        "value": 2.1
+      },
+      {
+        "time": 6,
+        "value": 3.3
+      },
+      {
+        "time": 8,
+        "value": 6.1
+      },
+      {
+        "time": 10,
+        "value": 18.5
+      },
+      {
+        "time": 12,
+        "value": 18.3
+      },
+      {
+        "time": 14,
+        "value": 18.3
+      },
+      {
+        "time": 16,
+        "value": 14.6
+      }
+    ],
+    "citation": "Sibley MH et al. (2022), American Journal of Psychiatry. Variable patterns of remission from ADHD in the Multimodal Treatment Study of ADHD.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34384227/",
+    "locator": "Table 2, Case classification at each assessment point, Step 3 full remission column.",
+    "limitations": "Percentages are transcribed as published. Individual participants could remit and recur. The remaining group includes both partial remission and persistent ADHD.",
+    "event_weight": "remaining"
+  },
+  {
+    "id": "robinson-second-relapse",
+    "model_ids": [
+      "schizophrenia_siibra_scaffold.py",
+      "schizoaffective_disorder_siibra_scaffold.py"
+    ],
+    "title": "Second relapse after recovery from the first relapse",
+    "phase": "recurrence",
+    "population": "63 people with first-episode schizophrenia or schizoaffective disorder who recovered after their first relapse.",
+    "outcome": "Estimated cumulative second relapse after recovery from the first relapse",
+    "time_origin": "Recovery from first relapse",
+    "time_unit": "years",
+    "value_unit": "% experiencing second relapse",
+    "points": [
+      {
+        "time": 1,
+        "value": 19.1
+      },
+      {
+        "time": 2,
+        "value": 48.7
+      },
+      {
+        "time": 3,
+        "value": 56.0
+      },
+      {
+        "time": 4,
+        "value": 56.0
+      },
+      {
+        "time": 5,
+        "value": 78.0
+      }
+    ],
+    "citation": "Robinson D et al. (1999), Archives of General Psychiatry. Predictors of relapse following response from a first episode of schizophrenia or schizoaffective disorder.",
+    "url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/204795",
+    "locator": "Table 1, Second relapse, 63 patients initially at risk.",
+    "limitations": "This is a selected subgroup who recovered after a previous relapse. The cumulative event rate includes people who later recovered. One participant remained at risk at the end of year five.",
+    "event_weight": "affected"
+  }
+]

@@ -1,0 +1,195 @@
+{
+  "pairs": {
+    "risperidone-d2": {
+      "studies": [
+        {
+          "id": "remington-2006-risperidone-25",
+          "title": "Risperidone · long-acting 25 mg study arm (PET)",
+          "pmid": "16513859",
+          "population": "Nine adults with schizophrenia or schizoaffective disorder completed the PET study. This arm included 2 participants. PET scans followed at least five consecutive injections given two weeks apart.",
+          "outcome": "Mean striatal dopamine D2 receptor occupancy estimated with [¹¹C]raclopride PET. The researchers calculated occupancy against age-adjusted binding measurements from a separate untreated comparison group.",
+          "time_origin": "Two scan windows in a 14-day injection interval during repeated treatment. Visit 1 was within three days after injection. Visit 2 was within five days before the next injection.",
+          "time_unit": "study visit",
+          "value_unit": "% D2 occupancy",
+          "points": [
+            {
+              "time": 1,
+              "visit": "Within 3 days after injection",
+              "value": 71,
+              "sd": 5.7
+            },
+            {
+              "time": 2,
+              "visit": "Within 5 days before next injection",
+              "value": 54,
+              "sd": 1.4
+            }
+          ],
+          "sources": [
+            {
+              "title": "Remington et al. (2006). A PET study evaluating dopamine D2 receptor occupancy for long-acting injectable risperidone. American Journal of Psychiatry.",
+              "url": "https://doi.org/10.1176/appi.ajp.163.3.396",
+              "locator": "Methods, scan windows. Results and Figure 1, mean postinjection and preinjection occupancy and standard deviations.",
+              "pmid": "16513859"
+            }
+          ],
+          "limitations": "Scan windows are shown in order. Within each arm the plotted observations are group means with between-person standard deviations. The injection study includes exposure to an active metabolite. The binding structure contains parent risperidone. The imaging endpoint cannot identify a calibrated change in a clinical symptom."
+        },
+        {
+          "id": "remington-2006-risperidone-50",
+          "title": "Risperidone · long-acting 50 mg study arm (PET)",
+          "pmid": "16513859",
+          "population": "Nine adults with schizophrenia or schizoaffective disorder completed the PET study. This arm included 5 participants. PET scans followed at least five consecutive injections given two weeks apart.",
+          "outcome": "Mean striatal dopamine D2 receptor occupancy estimated with [¹¹C]raclopride PET. The researchers calculated occupancy against age-adjusted binding measurements from a separate untreated comparison group.",
+          "time_origin": "Two scan windows in a 14-day injection interval during repeated treatment. Visit 1 was within three days after injection. Visit 2 was within five days before the next injection.",
+          "time_unit": "study visit",
+          "value_unit": "% D2 occupancy",
+          "points": [
+            {
+              "time": 1,
+              "visit": "Within 3 days after injection",
+              "value": 74.4,
+              "sd": 10.4
+            },
+            {
+              "time": 2,
+              "visit": "Within 5 days before next injection",
+              "value": 65.4,
+              "sd": 2.1
+            }
+          ],
+          "sources": [
+            {
+              "title": "Remington et al. (2006). A PET study evaluating dopamine D2 receptor occupancy for long-acting injectable risperidone. American Journal of Psychiatry.",
+              "url": "https://doi.org/10.1176/appi.ajp.163.3.396",
+              "locator": "Methods, scan windows. Results and Figure 1, mean postinjection and preinjection occupancy and standard deviations.",
+              "pmid": "16513859"
+            }
+          ],
+          "limitations": "Scan windows are shown in order. Within each arm the plotted observations are group means with between-person standard deviations. The injection study includes exposure to an active metabolite. The binding structure contains parent risperidone. The imaging endpoint cannot identify a calibrated change in a clinical symptom."
+        },
+        {
+          "id": "remington-2006-risperidone-75",
+          "title": "Risperidone · long-acting 75 mg study arm (PET)",
+          "pmid": "16513859",
+          "population": "Nine adults with schizophrenia or schizoaffective disorder completed the PET study. This arm included 2 participants. PET scans followed at least five consecutive injections given two weeks apart.",
+          "outcome": "Mean striatal dopamine D2 receptor occupancy estimated with [¹¹C]raclopride PET. The researchers calculated occupancy against age-adjusted binding measurements from a separate untreated comparison group.",
+          "time_origin": "Two scan windows in a 14-day injection interval during repeated treatment. Visit 1 was within three days after injection. Visit 2 was within five days before the next injection.",
+          "time_unit": "study visit",
+          "value_unit": "% D2 occupancy",
+          "points": [
+            {
+              "time": 1,
+              "visit": "Within 3 days after injection",
+              "value": 81.5,
+              "sd": 5
+            },
+            {
+              "time": 2,
+              "visit": "Within 5 days before next injection",
+              "value": 75,
+              "sd": 5.7
+            }
+          ],
+          "sources": [
+            {
+              "title": "Remington et al. (2006). A PET study evaluating dopamine D2 receptor occupancy for long-acting injectable risperidone. American Journal of Psychiatry.",
+              "url": "https://doi.org/10.1176/appi.ajp.163.3.396",
+              "locator": "Methods, scan windows. Results and Figure 1, mean postinjection and preinjection occupancy and standard deviations.",
+              "pmid": "16513859"
+            }
+          ],
+          "limitations": "Scan windows are shown in order. Within each arm the plotted observations are group means with between-person standard deviations. The injection study includes exposure to an active metabolite. The binding structure contains parent risperidone. The imaging endpoint cannot identify a calibrated change in a clinical symptom."
+        }
+      ]
+    }
+  },
+  "models": {
+    "schizophrenia_siibra_scaffold.py": {
+      "node": "dopamine_salience_dysregulation",
+      "pairs": [
+        "risperidone-d2"
+      ],
+      "rationale": "The model links striatal dopamine to salience. The imaging cohort included patients with schizophrenia. Occupancy and the model’s salience score have different units; their coupling is experimental.",
+      "sources": [
+        {
+          "title": "Remington et al. (2006). A PET study evaluating dopamine D2 receptor occupancy for long-acting injectable risperidone. American Journal of Psychiatry.",
+          "url": "https://doi.org/10.1176/appi.ajp.163.3.396",
+          "locator": "Methods, scan windows. Results and Figure 1, mean postinjection and preinjection occupancy and standard deviations.",
+          "pmid": "16513859"
+        }
+      ]
+    },
+    "schizoaffective_disorder_siibra_scaffold.py": {
+      "node": "dopamine_serotonin_interplay",
+      "pairs": [
+        "risperidone-d2"
+      ],
+      "rationale": "The imaging study included schizoaffective disorder. The available pathway combines dopamine and serotonin influences; perturbing it describes a sensitivity of that combined score. A D2-specific clinical effect cannot be isolated from this model.",
+      "sources": [
+        {
+          "title": "Remington et al. (2006). A PET study evaluating dopamine D2 receptor occupancy for long-acting injectable risperidone. American Journal of Psychiatry.",
+          "url": "https://doi.org/10.1176/appi.ajp.163.3.396",
+          "locator": "Methods, scan windows. Results and Figure 1, mean postinjection and preinjection occupancy and standard deviations.",
+          "pmid": "16513859"
+        }
+      ]
+    },
+    "tourette_disorder_model.py": {
+      "node": "dopaminergic_motor_habit_hyperdrive",
+      "pairs": [
+        "risperidone-d2"
+      ],
+      "rationale": "A placebo-controlled Tourette trial studied risperidone. The model exposes a dopaminergic motor pathway. Occupancy for this illustration comes from a separate psychosis cohort.",
+      "sources": [
+        {
+          "title": "Scahill et al. (2003). A placebo-controlled trial of risperidone in Tourette syndrome.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12682319/",
+          "locator": "Methods and Results; clinical trial of tics. The trial supplies disorder context."
+        }
+      ]
+    },
+    "Childhood-Onset-Fluency-Disorder-Stuttering.py": {
+      "node": "dopaminergic_timing_dysregulation",
+      "pairs": [
+        "risperidone-d2"
+      ],
+      "rationale": "The model contains a dopaminergic timing pathway. A small developmental stuttering trial enrolled adults. The PET observations come from a separate adult psychosis cohort; the sources do not establish pediatric occupancy or response.",
+      "sources": [
+        {
+          "title": "Maguire et al. (2000). Risperidone for the treatment of stuttering.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10917410/",
+          "locator": "Methods; double-blind study of adults with developmental stuttering."
+        }
+      ]
+    },
+    "schizotypal_personality_disorder_siibra_scaffold.py": {
+      "node": "dopamine_salience_dysregulation",
+      "pairs": [
+        "risperidone-d2"
+      ],
+      "rationale": "A small placebo-controlled schizotypal personality disorder trial studied risperidone. The model exposes a dopaminergic salience pathway. The displayed occupancy data come from a separate psychosis cohort.",
+      "sources": [
+        {
+          "title": "Koenigsberg et al. (2003). Risperidone in the treatment of schizotypal personality disorder.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12823075/",
+          "locator": "Methods and Results; clinical study in 25 patients."
+        }
+      ]
+    },
+    "PosttraumaticStressDisorderModel.py": {
+      "node": "dopaminergic_reward_dysregulation",
+      "pairs": [
+        "risperidone-d2"
+      ],
+      "rationale": "The model exposes a dopaminergic reward pathway. In the cited trial adjunctive risperidone did not significantly improve overall PTSD symptoms compared with placebo. The occupancy data come from a separate psychosis cohort. Adjusting this coupling is a hypothetical experiment.",
+      "sources": [
+        {
+          "title": "Krystal et al. (2011). Adjunctive risperidone treatment for antidepressant-resistant symptoms of chronic military service-related PTSD.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21813427/",
+          "locator": "Results and Conclusions; placebo-controlled trial with a negative primary PTSD outcome."
+        }
+      ]
+    }
+  }
+}

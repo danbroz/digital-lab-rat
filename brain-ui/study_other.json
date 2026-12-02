@@ -1,0 +1,1271 @@
+[
+  {
+    "id": "nesarc-nicotine-remission",
+    "model_ids": [
+      "tobacco_use_disorder_model.py"
+    ],
+    "title": "Nicotine dependence remission at one and ten years",
+    "phase": "recovery",
+    "population": "6,937 U.S. adults reporting lifetime DSM-IV nicotine dependence in the NESARC household survey.",
+    "outcome": "Cumulative probability of dependence remission",
+    "time_origin": "Reported age at onset of dependence",
+    "time_unit": "years",
+    "value_unit": "% remitted",
+    "points": [
+      {
+        "time": 1,
+        "value": 3
+      },
+      {
+        "time": 10,
+        "value": 18.4
+      }
+    ],
+    "citation": "Lopez-Quintero C et al. (2011). Probability and predictors of remission from life-time nicotine, alcohol, cannabis or cocaine dependence: results from the National Epidemiologic Survey on Alcohol and Related Conditions. Addiction (Abingdon, England).",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3227547/",
+    "locator": "Results, cumulative lifetime probability of substance dependence remission, Figure 1.",
+    "limitations": "Estimates use retrospective reports of ages at onset and remission and historical DSM-IV dependence criteria.",
+    "event_weight": "remaining"
+  },
+  {
+    "id": "nesarc-nicotine-onset",
+    "model_ids": [
+      "tobacco_use_disorder_model.py"
+    ],
+    "title": "Dependence within ten years of first nicotine use",
+    "phase": "progression",
+    "population": "15,918 U.S. survey respondents who reported ever using nicotine and completed both NESARC waves.",
+    "outcome": "Cumulative probability of meeting DSM-IV dependence criteria",
+    "time_origin": "Reported first substance use",
+    "time_unit": "years",
+    "value_unit": "% developing dependence",
+    "points": [
+      {
+        "time": 10,
+        "value": 15.6
+      }
+    ],
+    "citation": "Lopez-Quintero C et al. (2011). Probability and predictors of transition from first use to dependence on nicotine, alcohol, cannabis, and cocaine: results of the National Epidemiologic Survey on Alcohol and Related Conditions (NESARC). Drug and alcohol dependence.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3069146/",
+    "locator": "Results §3.3 and Discussion, ten-year estimates.",
+    "limitations": "Retrospective survey estimates depend on recalled ages and historical diagnostic criteria. This landmark describes the ever-use cohort.",
+    "event_weight": "affected"
+  },
+  {
+    "id": "nesarc-alcohol-remission",
+    "model_ids": [
+      "AlcoholUseDisorderModel.py"
+    ],
+    "title": "Alcohol dependence remission at one and ten years",
+    "phase": "recovery",
+    "population": "4,781 U.S. adults reporting lifetime DSM-IV alcohol dependence in the NESARC household survey.",
+    "outcome": "Cumulative probability of dependence remission",
+    "time_origin": "Reported age at onset of dependence",
+    "time_unit": "years",
+    "value_unit": "% remitted",
+    "points": [
+      {
+        "time": 1,
+        "value": 3
+      },
+      {
+        "time": 10,
+        "value": 37.4
+      }
+    ],
+    "citation": "Lopez-Quintero C et al. (2011). Probability and predictors of remission from life-time nicotine, alcohol, cannabis or cocaine dependence: results from the National Epidemiologic Survey on Alcohol and Related Conditions. Addiction (Abingdon, England).",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3227547/",
+    "locator": "Results, cumulative lifetime probability of substance dependence remission, Figure 1.",
+    "limitations": "Estimates use retrospective reports of ages at onset and remission and historical DSM-IV dependence criteria.",
+    "event_weight": "remaining"
+  },
+  {
+    "id": "nesarc-alcohol-onset",
+    "model_ids": [
+      "AlcoholUseDisorderModel.py"
+    ],
+    "title": "Dependence within ten years of first alcohol use",
+    "phase": "progression",
+    "population": "28,907 U.S. survey respondents who reported ever using alcohol and completed both NESARC waves.",
+    "outcome": "Cumulative probability of meeting DSM-IV dependence criteria",
+    "time_origin": "Reported first substance use",
+    "time_unit": "years",
+    "value_unit": "% developing dependence",
+    "points": [
+      {
+        "time": 10,
+        "value": 11
+      }
+    ],
+    "citation": "Lopez-Quintero C et al. (2011). Probability and predictors of transition from first use to dependence on nicotine, alcohol, cannabis, and cocaine: results of the National Epidemiologic Survey on Alcohol and Related Conditions (NESARC). Drug and alcohol dependence.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3069146/",
+    "locator": "Results §3.3 and Discussion, ten-year estimates.",
+    "limitations": "Retrospective survey estimates depend on recalled ages and historical diagnostic criteria. This landmark describes the ever-use cohort.",
+    "event_weight": "affected"
+  },
+  {
+    "id": "nesarc-cannabis-remission",
+    "model_ids": [
+      "Cannabis-Use-Disorder.py"
+    ],
+    "title": "Cannabis dependence remission at one and ten years",
+    "phase": "recovery",
+    "population": "530 U.S. adults reporting lifetime DSM-IV cannabis dependence in the NESARC household survey.",
+    "outcome": "Cumulative probability of dependence remission",
+    "time_origin": "Reported age at onset of dependence",
+    "time_unit": "years",
+    "value_unit": "% remitted",
+    "points": [
+      {
+        "time": 1,
+        "value": 4.7
+      },
+      {
+        "time": 10,
+        "value": 66.2
+      }
+    ],
+    "citation": "Lopez-Quintero C et al. (2011). Probability and predictors of remission from life-time nicotine, alcohol, cannabis or cocaine dependence: results from the National Epidemiologic Survey on Alcohol and Related Conditions. Addiction (Abingdon, England).",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3227547/",
+    "locator": "Results, cumulative lifetime probability of substance dependence remission, Figure 1.",
+    "limitations": "Estimates use retrospective reports of ages at onset and remission and historical DSM-IV dependence criteria.",
+    "event_weight": "remaining"
+  },
+  {
+    "id": "nesarc-cannabis-onset",
+    "model_ids": [
+      "Cannabis-Use-Disorder.py"
+    ],
+    "title": "Dependence within ten years of first cannabis use",
+    "phase": "progression",
+    "population": "7,389 U.S. survey respondents who reported ever using cannabis and completed both NESARC waves.",
+    "outcome": "Cumulative probability of meeting DSM-IV dependence criteria",
+    "time_origin": "Reported first substance use",
+    "time_unit": "years",
+    "value_unit": "% developing dependence",
+    "points": [
+      {
+        "time": 10,
+        "value": 5.9
+      }
+    ],
+    "citation": "Lopez-Quintero C et al. (2011). Probability and predictors of transition from first use to dependence on nicotine, alcohol, cannabis, and cocaine: results of the National Epidemiologic Survey on Alcohol and Related Conditions (NESARC). Drug and alcohol dependence.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3069146/",
+    "locator": "Results §3.3 and Discussion, ten-year estimates.",
+    "limitations": "Retrospective survey estimates depend on recalled ages and historical diagnostic criteria. This landmark describes the ever-use cohort.",
+    "event_weight": "affected"
+  },
+  {
+    "id": "nesarc-cocaine-remission",
+    "model_ids": [
+      "stimulant_use_disorder_siibra_model.py"
+    ],
+    "title": "Cocaine dependence remission at one and ten years",
+    "phase": "recovery",
+    "population": "408 U.S. adults reporting lifetime DSM-IV cocaine dependence in the NESARC household survey.",
+    "outcome": "Cumulative probability of dependence remission",
+    "time_origin": "Reported age at onset of dependence",
+    "time_unit": "years",
+    "value_unit": "% remitted",
+    "points": [
+      {
+        "time": 1,
+        "value": 8.6
+      },
+      {
+        "time": 10,
+        "value": 75.8
+      }
+    ],
+    "citation": "Lopez-Quintero C et al. (2011). Probability and predictors of remission from life-time nicotine, alcohol, cannabis or cocaine dependence: results from the National Epidemiologic Survey on Alcohol and Related Conditions. Addiction (Abingdon, England).",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3227547/",
+    "locator": "Results, cumulative lifetime probability of substance dependence remission, Figure 1.",
+    "limitations": "Estimates use retrospective reports of ages at onset and remission and historical DSM-IV dependence criteria. The cocaine cohort represents one stimulant subtype.",
+    "event_weight": "remaining"
+  },
+  {
+    "id": "nesarc-cocaine-onset",
+    "model_ids": [
+      "stimulant_use_disorder_siibra_model.py"
+    ],
+    "title": "Dependence within ten years of first cocaine use",
+    "phase": "progression",
+    "population": "2,259 U.S. survey respondents who reported ever using cocaine and completed both NESARC waves.",
+    "outcome": "Cumulative probability of meeting DSM-IV dependence criteria",
+    "time_origin": "Reported first substance use",
+    "time_unit": "years",
+    "value_unit": "% developing dependence",
+    "points": [
+      {
+        "time": 10,
+        "value": 14.8
+      }
+    ],
+    "citation": "Lopez-Quintero C et al. (2011). Probability and predictors of transition from first use to dependence on nicotine, alcohol, cannabis, and cocaine: results of the National Epidemiologic Survey on Alcohol and Related Conditions (NESARC). Drug and alcohol dependence.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3069146/",
+    "locator": "Results §3.3 and Discussion, ten-year estimates.",
+    "limitations": "Retrospective survey estimates depend on recalled ages and historical diagnostic criteria. This landmark describes the ever-use cohort. The cocaine cohort represents one stimulant subtype.",
+    "event_weight": "affected"
+  },
+  {
+    "id": "budney-cannabis-abstinence",
+    "model_ids": [
+      "Cannabis-Withdrawal.py"
+    ],
+    "title": "Cannabis withdrawal after cessation",
+    "phase": "recovery",
+    "population": "18 heavy cannabis users in a 50-day outpatient study with 12 former users as a comparison group.",
+    "outcome": "Timing of typical withdrawal symptoms",
+    "time_origin": "Start of 45 days of abstinence after five days of usual use",
+    "time_unit": "days",
+    "value_unit": "reported timing",
+    "points": [],
+    "citation": "Budney AJ et al. (2003). The time course and significance of cannabis withdrawal. Journal of abnormal psychology.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12943018/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "Symptoms varied. Duration describes the length of an effect. An exact symptom score or individual recovery date was not reported.",
+    "windows": [
+      {
+        "label": "Typical onset after cessation",
+        "start": 1,
+        "end": 3
+      },
+      {
+        "label": "Peak effects after cessation",
+        "start": 2,
+        "end": 6
+      },
+      {
+        "label": "Duration of most effects",
+        "start": 4,
+        "end": 14
+      }
+    ]
+  },
+  {
+    "id": "foy-alcohol-withdrawal",
+    "model_ids": [
+      "Alcohol-Withdrawal.py"
+    ],
+    "title": "Onset and resolution during hospital admission",
+    "phase": "recovery",
+    "population": "539 episodes of alcohol withdrawal observed in a general hospital.",
+    "outcome": "Median onset and resolution of the observed withdrawal reaction",
+    "time_origin": "Hospital arrival",
+    "time_unit": "hours",
+    "value_unit": "reported timing",
+    "points": [],
+    "citation": "Foy A et al. (1997). The course of alcohol withdrawal in a general hospital. QJM : monthly journal of the Association of Physicians.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9307759/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "These two medians describe hospitalized patients with different courses and complications. Time since the last drink can differ from time since admission.",
+    "windows": [
+      {
+        "label": "Median time to onset",
+        "start": 5,
+        "end": 5
+      },
+      {
+        "label": "Median time to resolution",
+        "start": 22,
+        "end": 22
+      }
+    ]
+  },
+  {
+    "id": "griffiths-caffeine-withdrawal",
+    "model_ids": [
+      "CaffeineWithdrawalModel.py"
+    ],
+    "title": "Caffeine withdrawal during placebo substitution",
+    "phase": "recovery",
+    "population": "Seven volunteers in a blinded placebo substitution study. Four showed a withdrawal syndrome in the 12-day substitution phase.",
+    "outcome": "Timing of peak symptoms in the four participants with a syndrome in phase one",
+    "time_origin": "First substitution of placebo for daily caffeine",
+    "time_unit": "days",
+    "value_unit": "reported timing",
+    "points": [],
+    "citation": "Griffiths RR et al. (1990). Low-dose caffeine physical dependence in humans. The Journal of pharmacology and experimental therapeutics.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2262896/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "Three participants showed no withdrawal in this phase. Symptoms in responders declined toward their prior levels over approximately one week.",
+    "windows": [
+      {
+        "label": "Withdrawal symptom peak in phase-one responders",
+        "start": 1,
+        "end": 2
+      }
+    ]
+  },
+  {
+    "id": "mcgregor-methamphetamine-withdrawal",
+    "model_ids": [
+      "stimulant_withdrawal_siibra_model.py"
+    ],
+    "title": "Methamphetamine withdrawal in early abstinence",
+    "phase": "recovery",
+    "population": "21 inpatients undergoing treatment for methamphetamine dependence in Thailand and nine comparison participants.",
+    "outcome": "Peak withdrawal severity and duration of the acute phase",
+    "time_origin": "Last methamphetamine use",
+    "time_unit": "days",
+    "value_unit": "reported timing",
+    "points": [],
+    "citation": "McGregor C et al. (2005). The nature, time course and severity of methamphetamine withdrawal. Addiction (Abingdon, England).",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16128721/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "This small methamphetamine-specific cohort was followed for three weeks. The authors observed a subsequent low-symptom phase for at least two weeks.",
+    "windows": [
+      {
+        "label": "Initial peak after last use",
+        "start": 0,
+        "end": 1
+      },
+      {
+        "label": "Reported length of acute phase",
+        "start": 7,
+        "end": 10
+      }
+    ]
+  },
+  {
+    "id": "hughes-tobacco-withdrawal",
+    "model_ids": [
+      "TobaccoWithdrawalModel.py"
+    ],
+    "title": "Withdrawal symptoms after stopping smoking",
+    "phase": "recovery",
+    "population": "Smokers who quit without assistance and remained abstinent for 30 days.",
+    "outcome": "Return of selected withdrawal signs and symptoms to precessation levels",
+    "time_origin": "Smoking cessation",
+    "time_unit": "days",
+    "value_unit": "assessment landmark",
+    "points": [],
+    "citation": "Hughes JR (1992). Tobacco withdrawal in self-quitters. Journal of consulting and clinical psychology.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1401384/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "This upper bound applies to the studied symptoms such as irritability and restlessness. Hunger and weight gain persisted. The study selected people who remained abstinent.",
+    "windows": [
+      {
+        "label": "Assessment by which selected symptoms returned to precessation levels",
+        "start": 30,
+        "end": 30
+      }
+    ]
+  },
+  {
+    "id": "weiss-prescription-opioid",
+    "model_ids": [
+      "opioid_use_disorder_siibra_model.py"
+    ],
+    "title": "Opioid-use outcome during treatment and after taper",
+    "phase": "recovery",
+    "population": "360 outpatients with prescription opioid dependence in phase two of a ten-site U.S. trial.",
+    "outcome": "Participants meeting the urine-confirmed study definition of minimal or no opioid use",
+    "time_origin": "Start of extended buprenorphine–naloxone treatment in phase two",
+    "time_unit": "weeks",
+    "value_unit": "% meeting the opioid-use outcome",
+    "points": [
+      {
+        "time": 12,
+        "value": 49.2
+      },
+      {
+        "time": 24,
+        "value": 8.6
+      }
+    ],
+    "citation": "Weiss RD et al. (2011). Adjunctive counseling during brief and extended buprenorphine-naloxone treatment for prescription opioid dependence: a 2-phase randomized controlled trial. Archives of general psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22065255/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "These two endpoints span treatment, a four-week taper and eight additional weeks of follow-up. They describe the study protocol and its recruited population."
+  },
+  {
+    "id": "dowling-gambling-individual",
+    "model_ids": [
+      "GamblingDisorderModel.py"
+    ],
+    "title": "Gambling diagnosis six months after individual therapy",
+    "phase": "recovery",
+    "population": "Women with electronic gaming machine gambling problems in the individual therapy arm of a 56-participant randomized study.",
+    "outcome": "Participants who no longer met pathological gambling diagnostic criteria",
+    "time_origin": "End of the 12-session treatment program",
+    "time_unit": "months",
+    "value_unit": "% below the diagnostic threshold",
+    "points": [
+      {
+        "time": 6,
+        "value": 92
+      }
+    ],
+    "citation": "Dowling N et al. (2007). A comparison of individual and group cognitive-behavioural treatment for female pathological gambling. Behaviour research and therapy.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17196159/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "Single follow-up value in a treatment-specific female cohort with an older diagnostic definition.",
+    "event_weight": "remaining"
+  },
+  {
+    "id": "dowling-gambling-group",
+    "model_ids": [
+      "GamblingDisorderModel.py"
+    ],
+    "title": "Gambling diagnosis six months after group therapy",
+    "phase": "recovery",
+    "population": "Women with electronic gaming machine gambling problems in the group therapy arm of a 56-participant randomized study.",
+    "outcome": "Participants who no longer met pathological gambling diagnostic criteria",
+    "time_origin": "End of the 12-session treatment program",
+    "time_unit": "months",
+    "value_unit": "% below the diagnostic threshold",
+    "points": [
+      {
+        "time": 6,
+        "value": 60
+      }
+    ],
+    "citation": "Dowling N et al. (2007). A comparison of individual and group cognitive-behavioural treatment for female pathological gambling. Behaviour research and therapy.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17196159/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "Single follow-up value in a treatment-specific female cohort with an older diagnostic definition.",
+    "event_weight": "remaining"
+  },
+  {
+    "id": "borowitz-encopresis",
+    "model_ids": [
+      "encopresis_model.py"
+    ],
+    "title": "Enhanced toilet training at twelve months",
+    "phase": "recovery",
+    "population": "Children with chronic fecal soiling assigned to the enhanced toilet training arm of an 87-child trial.",
+    "outcome": "Participants meeting the authors’ cure criterion for fecal soiling",
+    "time_origin": "Start of treatment",
+    "time_unit": "months",
+    "value_unit": "% meeting study cure criterion",
+    "points": [
+      {
+        "time": 12,
+        "value": 48
+      }
+    ],
+    "citation": "Borowitz SM et al. (2002). Treatment of childhood encopresis: a randomized trial comparing three treatment protocols. Journal of pediatric gastroenterology and nutrition.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11930093/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "This is a treatment-arm endpoint. Cure rates were similar across arms, and the definition concerned soiling frequency."
+  },
+  {
+    "id": "onol-enuresis-alarm",
+    "model_ids": [
+      "enuresis_model.py"
+    ],
+    "title": "Wet-night response after an enuresis alarm",
+    "phase": "recovery",
+    "population": "Children with primary monosymptomatic nocturnal enuresis in the alarm arm of a 142-child trial who completed six months of therapy.",
+    "outcome": "More than a 90% reduction in monthly wet nights",
+    "time_origin": "Start of the alarm protocol",
+    "time_unit": "months",
+    "value_unit": "% achieving the response threshold",
+    "points": [
+      {
+        "time": 6,
+        "value": 61.8
+      },
+      {
+        "time": 12,
+        "value": 75
+      }
+    ],
+    "citation": "Önol FF et al. (2015). Comparison of long-term efficacy of desmopressin lyophilisate and enuretic alarm for monosymptomatic enuresis and assessment of predictive factors for success: a randomized prospective trial. The Journal of urology.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25158273/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "Completer estimates are sensitive to dropout. The authors reported 46.2% alarm success at twelve months when everyone randomized was included."
+  },
+  {
+    "id": "gelauff-functional-weakness",
+    "model_ids": [
+      "functional_neurological_symptom_disorder_siibra_model.py"
+    ],
+    "title": "Functional limb weakness at long-term follow-up",
+    "phase": "recovery",
+    "population": "76 follow-up participants with functional limb weakness from an original cohort of 107.",
+    "outcome": "Self-reported complete remission of limb weakness",
+    "time_origin": "Baseline assessment in the original cohort",
+    "time_unit": "years",
+    "value_unit": "% reporting complete remission of weakness",
+    "points": [
+      {
+        "time": 14,
+        "value": 20
+      }
+    ],
+    "citation": "Gelauff JM et al. (2019). The prognosis of functional limb weakness: a 14-year case-control study. Brain : a journal of neurology.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31167232/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "Fourteen years was the average follow-up. This endpoint concerns limb weakness specifically and cannot describe every functional neurological presentation."
+  },
+  {
+    "id": "travison-males-progression",
+    "model_ids": [
+      "ErectileDisorderModel.py"
+    ],
+    "title": "Erectile dysfunction severity worsened at follow-up",
+    "phase": "progression",
+    "population": "617 MALES participants in a multinational convenience sample, with at least mild self-reported erectile dysfunction.",
+    "outcome": "Participants reporting that erectile dysfunction severity worsened",
+    "time_origin": "Baseline MALES survey in 2001",
+    "time_unit": "years",
+    "value_unit": "% with worsened severity",
+    "points": [
+      {
+        "time": 3,
+        "value": 28
+      }
+    ],
+    "citation": "Travison TG et al. (2011). The natural progression and regression of erectile dysfunction: follow-up results from the MMAS and MALES studies. The journal of sexual medicine.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21569212/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "Follow-up was approximately three years. Severity came from a single self-report item, and some participants used treatment. Improvement includes partial improvement."
+  },
+  {
+    "id": "travison-males-recovery",
+    "model_ids": [
+      "ErectileDisorderModel.py"
+    ],
+    "title": "Erectile dysfunction severity improved at follow-up",
+    "phase": "recovery",
+    "population": "617 MALES participants in a multinational convenience sample, with at least mild self-reported erectile dysfunction.",
+    "outcome": "Participants reporting that erectile dysfunction severity improved",
+    "time_origin": "Baseline MALES survey in 2001",
+    "time_unit": "years",
+    "value_unit": "% with improved severity",
+    "points": [
+      {
+        "time": 3,
+        "value": 25
+      }
+    ],
+    "citation": "Travison TG et al. (2011). The natural progression and regression of erectile dysfunction: follow-up results from the MMAS and MALES studies. The journal of sexual medicine.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21569212/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "Follow-up was approximately three years. Severity came from a single self-report item, and some participants used treatment. Improvement includes partial improvement."
+  },
+  {
+    "id": "behm-somatic-course",
+    "model_ids": [
+      "somatic_symptom_disorder_model.py"
+    ],
+    "title": "Somatic symptom disorder at four years",
+    "phase": "recovery",
+    "population": "112 of 360 psychosomatic outpatients reassessed after four years.",
+    "outcome": "Baseline diagnosis followed by absence of diagnosis, among all reassessed outpatients",
+    "time_origin": "Baseline diagnostic interview",
+    "time_unit": "years",
+    "value_unit": "% of all reassessed patients",
+    "points": [
+      {
+        "time": 4,
+        "value": 21.4
+      }
+    ],
+    "citation": "Behm AC et al. (2021). Persistence rate of DSM-5 somatic symptom disorder: 4-year follow-up in patients from a psychosomatic outpatient clinic. Comprehensive psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34311179/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "The denominator includes participants without the baseline diagnosis. Twenty-four of 112 made this transition, and loss to follow-up was substantial."
+  },
+  {
+    "id": "vaginismus-group-therapy",
+    "model_ids": [
+      "GenitoPelvicPainPenetrationDisorderModel.py"
+    ],
+    "title": "Intercourse outcome after group therapy for lifelong vaginismus",
+    "phase": "recovery",
+    "population": "Women with lifelong vaginismus assigned to group cognitive-behavioral therapy.",
+    "outcome": "Participants reporting successful intercourse",
+    "time_origin": "End of the therapy program",
+    "time_unit": "months",
+    "value_unit": "% reporting successful intercourse",
+    "points": [
+      {
+        "time": 12,
+        "value": 21
+      }
+    ],
+    "citation": "van Lankveld JJ et al. (2006). Cognitive-behavioral therapy for women with lifelong vaginismus: a randomized waiting-list controlled trial of efficacy. Journal of consulting and clinical psychology.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16551154/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "This is a specific functional outcome in the lifelong vaginismus subgroup. Broader pain and quality-of-life outcomes require their own measures."
+  },
+  {
+    "id": "lahey-conduct-follow-up",
+    "model_ids": [
+      "Conduct-Disorder.py"
+    ],
+    "title": "Conduct disorder across annual interviews",
+    "phase": "recurrence",
+    "population": "65 clinic-referred boys meeting conduct disorder criteria at the first interview.",
+    "outcome": "Met conduct disorder criteria again at least once during the three annual interviews",
+    "time_origin": "First diagnostic interview",
+    "time_unit": "years",
+    "value_unit": "% meeting criteria again during follow-up",
+    "points": [
+      {
+        "time": 3,
+        "value": 88
+      }
+    ],
+    "citation": "Lahey BB et al. (1995). Four-year longitudinal study of conduct disorder in boys: patterns and predictors of persistence. Journal of abnormal psychology.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7897057/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "This cumulative measure includes persistence as well as return of symptoms. Continuous diagnosis or prior remission was not required."
+  },
+  {
+    "id": "pryor-ejaculation-placebo",
+    "model_ids": [
+      "PrematureEjaculationModel.py"
+    ],
+    "title": "Measured ejaculation latency in the trial placebo arm",
+    "phase": "recovery",
+    "population": "870 men randomized to placebo in two trials of men with moderate-to-severe premature ejaculation in stable heterosexual relationships.",
+    "outcome": "Mean intravaginal ejaculatory latency time",
+    "time_origin": "Baseline before study treatment",
+    "time_unit": "weeks",
+    "value_unit": "minutes",
+    "points": [
+      {
+        "time": 0,
+        "value": 0.9
+      },
+      {
+        "time": 12,
+        "value": 1.75
+      }
+    ],
+    "citation": "Pryor JL et al. (2006). Efficacy and tolerability of dapoxetine in treatment of premature ejaculation: an integrated analysis of two double-blind, randomised controlled trials. Lancet (London, England).",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16962882/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "The endpoint is the week-twelve or final visit. Follow-up timing varied for early completers, and the stopwatch measure describes one specific aspect of function."
+  },
+  {
+    "id": "keenan-preschool-odd",
+    "model_ids": [
+      "oppositional_defiant_disorder_siibra_model.py"
+    ],
+    "title": "Oppositional defiant disorder across preschool follow-up",
+    "phase": "progression",
+    "population": "Children aged three to five with DSM-IV oppositional defiant disorder at their first assessment in a study recruiting from psychiatry and pediatric clinics.",
+    "outcome": "Met diagnostic criteria at each annual assessment among children with baseline ODD",
+    "time_origin": "Preschool baseline assessment",
+    "time_unit": "months",
+    "value_unit": "% meeting criteria",
+    "points": [
+      {
+        "time": 12,
+        "value": 72
+      },
+      {
+        "time": 24,
+        "value": 66.3
+      },
+      {
+        "time": 36,
+        "value": 51.7
+      }
+    ],
+    "citation": "Keenan K et al. (2011). Predictive validity of DSM-IV oppositional defiant and conduct disorders in clinically referred preschoolers. Journal of child psychology and psychiatry, and allied disciplines.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3005994/",
+    "locator": "Results, stability of ODD and CD diagnoses.",
+    "limitations": "These are proportions at each visit. A child could move across the diagnostic threshold between visits."
+  },
+  {
+    "id": "coccaro-intermittent-explosive",
+    "model_ids": [
+      "intermittent_explosive_disorder_model.py"
+    ],
+    "title": "Observed timing of reduced aggression during treatment",
+    "phase": "recovery",
+    "population": "100 people with intermittent explosive disorder by research criteria and current impulsive aggression were enrolled in a placebo-controlled trial.",
+    "outcome": "Earliest reported study assessment showing reduced aggression and irritability with fluoxetine",
+    "time_origin": "Start of randomized treatment",
+    "time_unit": "weeks",
+    "value_unit": "reported timing",
+    "points": [],
+    "citation": "Coccaro EF et al. (2009). A double-blind, randomized, placebo-controlled trial of fluoxetine in patients with intermittent explosive disorder. The Journal of clinical psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19389333/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "This result concerns group-level changes on the study scales. The authors did not assign a personal recovery date.",
+    "windows": [
+      {
+        "label": "Difference in aggression and irritability evident by this assessment",
+        "start": 2,
+        "end": 2
+      }
+    ]
+  },
+  {
+    "id": "spindle-cannabis-acute",
+    "model_ids": [
+      "Cannabis-Intoxication.py"
+    ],
+    "title": "Acute cannabis effects in infrequent users",
+    "phase": "recovery",
+    "population": "17 adults who used cannabis infrequently in a controlled crossover study.",
+    "outcome": "Duration landmark for selected subjective, cognitive and psychomotor effects",
+    "time_origin": "Controlled inhalation session",
+    "time_unit": "hours",
+    "value_unit": "reported timing",
+    "points": [],
+    "citation": "Spindle TR et al. (2018). Acute Effects of Smoked and Vaporized Cannabis in Healthy Adults Who Infrequently Use Cannabis: A Crossover Trial. JAMA network open.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30646391/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "Some effects persisted for up to six hours on average. The endpoint varies by task and condition and cannot establish individual fitness for an activity.",
+    "windows": [
+      {
+        "label": "Upper duration reported for selected average effects",
+        "start": 6,
+        "end": 6
+      }
+    ]
+  },
+  {
+    "id": "rickels-benzodiazepine-withdrawal",
+    "model_ids": [
+      "SedativeHypnoticAnxiolyticWithdrawalModel.py"
+    ],
+    "title": "Peak symptoms by benzodiazepine half-life",
+    "phase": "progression",
+    "population": "57 participants dependent on benzodiazepines after more than a year of daily therapeutic use.",
+    "outcome": "Timing of peak withdrawal symptom severity in two drug half-life groups",
+    "time_origin": "Abrupt discontinuation under the study protocol",
+    "time_unit": "days",
+    "value_unit": "reported timing",
+    "points": [],
+    "citation": "Rickels K et al. (1990). Long-term therapeutic use of benzodiazepines. I. Effects of abrupt discontinuation. Archives of general psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2222129/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "These historical observations concern benzodiazepines and the study protocol. Severity and timing depend on the exposure and the patient.",
+    "windows": [
+      {
+        "label": "Peak in the short half-life group",
+        "start": 2,
+        "end": 2
+      },
+      {
+        "label": "Peak in the long half-life group",
+        "start": 4,
+        "end": 7
+      }
+    ]
+  },
+  {
+    "id": "ley-acute-subjective-effects",
+    "model_ids": [
+      "other_hallucinogen_intoxication_model.py"
+    ],
+    "title": "Duration of subjective effects in a controlled crossover study",
+    "phase": "recovery",
+    "population": "32 healthy participants in a randomized crossover study comparing three substances with placebo.",
+    "outcome": "Mean duration of acute subjective effects in the studied conditions",
+    "time_origin": "Start of the study session",
+    "time_unit": "hours",
+    "value_unit": "reported timing",
+    "points": [],
+    "citation": "Ley L et al. (2023). Comparative acute effects of mescaline, lysergic acid diethylamide, and psilocybin in a randomized, double-blind, placebo-controlled cross-over study in healthy participants. Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37231080/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "The volunteers and controlled conditions differ from a clinical intoxication cohort. Each mean refers to a specific study condition and outcome.",
+    "windows": [
+      {
+        "label": "Mean duration in the psilocybin condition",
+        "start": 4.9,
+        "end": 4.9
+      },
+      {
+        "label": "Mean duration in the LSD condition",
+        "start": 8.2,
+        "end": 8.2
+      },
+      {
+        "label": "Mean duration in the longer-duration mescaline condition",
+        "start": 11.1,
+        "end": 11.1
+      }
+    ]
+  },
+  {
+    "id": "dietze-opioid-breathing",
+    "model_ids": [
+      "opioid_intoxication_model.py"
+    ],
+    "title": "Respiratory recovery after overdose treatment",
+    "phase": "recovery",
+    "population": "People receiving overdose treatment in a randomized trial at a supervised injecting facility.",
+    "outcome": "Median time to a respiratory rate of at least ten breaths per minute",
+    "time_origin": "Administration of the study naloxone formulation",
+    "time_unit": "minutes",
+    "value_unit": "reported timing",
+    "points": [],
+    "citation": "Dietze P et al. (2019). Effect of Intranasal vs Intramuscular Naloxone on Opioid Overdose: A Randomized Clinical Trial. JAMA network open.",
+    "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2755306",
+    "locator": "Results, secondary outcomes, time to respiratory recovery.",
+    "limitations": "The formulations and setting are specific to this trial. A respiratory-rate threshold is one monitored outcome during emergency treatment.",
+    "windows": [
+      {
+        "label": "Median time in the intramuscular study arm",
+        "start": 8,
+        "end": 8
+      },
+      {
+        "label": "Median time in the intranasal study arm",
+        "start": 17,
+        "end": 17
+      }
+    ]
+  },
+  {
+    "id": "tompkins-morphine-withdrawal",
+    "model_ids": [
+      "opioid_withdrawal_model.py"
+    ],
+    "title": "Peak of self-reported withdrawal after morphine",
+    "phase": "progression",
+    "population": "Men with opioid dependence in a residential crossover study. Seven of twelve participants completed the protocol.",
+    "outcome": "Day with the highest mean peak Subjective Opiate Withdrawal Scale rating in the morphine condition",
+    "time_origin": "Final day of study morphine maintenance",
+    "time_unit": "days",
+    "value_unit": "reported timing",
+    "points": [],
+    "citation": "Tompkins DA et al. (2014). A double blind, within subject comparison of spontaneous opioid withdrawal from buprenorphine versus morphine. The Journal of pharmacology and experimental therapeutics.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3912547/",
+    "locator": "Results, opioid withdrawal, Figure 2B.",
+    "limitations": "This small, controlled study involved one maintenance and withdrawal protocol. Some participants left early during the morphine condition.",
+    "windows": [
+      {
+        "label": "Highest mean peak subjective withdrawal rating",
+        "start": 2,
+        "end": 2
+      }
+    ]
+  },
+  {
+    "id": "brotto-distress-followup",
+    "model_ids": [
+      "FemaleSexualInterestArousalDisorderModel.py"
+    ],
+    "title": "Sex-related distress following mindfulness-based therapy",
+    "phase": "recovery",
+    "population": "Participants in the mindfulness-based cognitive therapy arm of a randomized study of women with sexual interest/arousal disorder.",
+    "outcome": "Mean Female Sexual Distress Scale–Revised score, range 0–52. Higher scores indicate greater distress.",
+    "time_origin": "Posttreatment assessment following group therapy",
+    "time_unit": "months",
+    "value_unit": "FSDS-R points",
+    "points": [
+      {
+        "time": 0,
+        "value": 22.88
+      },
+      {
+        "time": 6,
+        "value": 23.02
+      },
+      {
+        "time": 12,
+        "value": 18.92
+      }
+    ],
+    "citation": "Brotto LA et al. (2021). A randomized trial comparing group mindfulness-based cognitive therapy with group supportive sex education and therapy for the treatment of female sexual interest/arousal disorder. Journal of consulting and clinical psychology.",
+    "url": "https://med-fom-brotto.sites.olt.ubc.ca/files/2021/08/Brotto-et-al.-2021-DESIRE-JCCP.pdf",
+    "locator": "Table 4, sexual distress, MBCT row, posttreatment and follow-up columns.",
+    "limitations": "Only available respondents contributed at each assessment. This series starts after therapy. The pretreatment mean was 32.97."
+  },
+  {
+    "id": "nolan-dysphoria-score",
+    "model_ids": [
+      "gender_dysphoria_siibra_scaffold.py"
+    ],
+    "title": "Change in self-reported gender dysphoria over three months",
+    "phase": "recovery",
+    "population": "31 transgender and gender-diverse adults in the immediate-treatment group of an Australian trial enrolling adults who sought testosterone.",
+    "outcome": "Mean Gender Preoccupation and Stability Questionnaire score. Higher scores indicate more dysphoria on this scale.",
+    "time_origin": "Baseline at randomization",
+    "time_unit": "months",
+    "value_unit": "GPSQ points",
+    "points": [
+      {
+        "time": 0,
+        "value": 46.2
+      },
+      {
+        "time": 3,
+        "value": 38.0
+      }
+    ],
+    "citation": "Nolan BJ et al. (2023). Early Access to Testosterone Therapy in Transgender and Gender-Diverse Adults Seeking Masculinization: A Randomized Clinical Trial. JAMA network open.",
+    "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2809058",
+    "locator": "Table 2, GPSQ, immediate-treatment arm.",
+    "limitations": "This open-label study measured participants’ experience of dysphoria in this specific care setting. Gender identity is separate from this distress measure."
+  },
+  {
+    "id": "grant-kleptomania",
+    "model_ids": [
+      "kleptomania_siibra_model.py"
+    ],
+    "title": "Clinical improvement at the end of an open-label trial",
+    "phase": "recovery",
+    "population": "Ten adults with DSM-IV kleptomania enrolled in a small naltrexone study.",
+    "outcome": "Rated much or very much improved on the Clinical Global Impressions scale at study end",
+    "time_origin": "Entry into the 12-week study",
+    "time_unit": "weeks",
+    "value_unit": "% rated much or very much improved",
+    "points": [
+      {
+        "time": 12,
+        "value": 90
+      }
+    ],
+    "citation": "Grant JE et al. (2002). An open-label study of naltrexone in the treatment of kleptomania. The Journal of clinical psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12000210/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "Nine of ten participants reached this threshold. The trial had an open-label treatment phase and no concurrent control for this estimate."
+  },
+  {
+    "id": "ogel-inhalant-persistence",
+    "model_ids": [
+      "inhalant_use_disorder_model.py"
+    ],
+    "title": "Reported inhalant use at one-year follow-up",
+    "phase": "recovery",
+    "population": "Male adolescents in the brief CBT and education arm of a Turkish trial enrolling 62 patients with volatile substance dependence.",
+    "outcome": "Continued volatile substance misuse during the three months before follow-up",
+    "time_origin": "End of treatment",
+    "time_unit": "years",
+    "value_unit": "% reporting continued use",
+    "points": [
+      {
+        "time": 1,
+        "value": 38.2
+      }
+    ],
+    "citation": "Ögel K et al. (2011). Cognitive behavioral therapy-based brief intervention for volatile substance misusers during adolescence: a follow-up study. Substance use & misuse.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21609157/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "This is a three-month use measure at the one-year visit. The study compared two specific interventions in one treatment population."
+  },
+  {
+    "id": "gorelick-pcp-abstinence",
+    "model_ids": [
+      "PhencyclidineUseDisorderModel.py"
+    ],
+    "title": "One-year abstinence in an outpatient cohort",
+    "phase": "recovery",
+    "population": "People entering an outpatient program for phencyclidine use who described psychological dependence.",
+    "outcome": "Documented abstinence for at least one year during the program’s follow-up",
+    "time_origin": "Beginning of the documented abstinence interval",
+    "time_unit": "years",
+    "value_unit": "% of original cohort with this milestone",
+    "points": [
+      {
+        "time": 1,
+        "value": 11
+      }
+    ],
+    "citation": "Gorelick DA et al. (1989). Outpatient treatment of PCP abusers. The American journal of drug and alcohol abuse.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2596441/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "This landmark describes the length of abstinence achieved, not a uniform visit one year after admission. Many participants dropped out or transferred to another program."
+  },
+  {
+    "id": "lerner-hppd-cases",
+    "model_ids": [
+      "HallucinogenPersistingPerceptionDisorderModel.py"
+    ],
+    "title": "Persistent visual symptoms in two follow-up cases",
+    "phase": "recovery",
+    "population": "Two outpatients with LSD-associated hallucinogen persisting perception disorder in a case report.",
+    "outcome": "Improved but residual mild symptoms reported over follow-up",
+    "time_origin": "End of the reported clonazepam treatment",
+    "time_unit": "months",
+    "value_unit": "reported follow-up interval",
+    "points": [],
+    "citation": "Lerner AG et al. (2001). LSD-induced Hallucinogen Persisting Perception Disorder treated with clonazepam: two case reports. The Israel journal of psychiatry and related sciences.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11475916/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "Only two cases were described. This observation gives no population rate, standardized symptom score or general treatment effect.",
+    "windows": [
+      {
+        "label": "Period during which both cases reported mild residual symptoms",
+        "start": 0,
+        "end": 6
+      }
+    ]
+  },
+  {
+    "id": "tyrer-health-anxiety",
+    "model_ids": [
+      "illness_anxiety_disorder_model.py"
+    ],
+    "title": "Health anxiety after cognitive-behavioral therapy",
+    "phase": "recovery",
+    "population": "Medical outpatients meeting hypochondriasis criteria who received adapted cognitive-behavioral therapy in the CHAMP trial.",
+    "outcome": "Proportion reaching the study’s normal range on the Health Anxiety Inventory",
+    "time_origin": "Randomization at baseline",
+    "time_unit": "years",
+    "value_unit": "% meeting study HAI threshold",
+    "points": [
+      {
+        "time": 1,
+        "value": 13.9
+      }
+    ],
+    "citation": "Tyrer P et al. (2014). Clinical and cost-effectiveness of cognitive behaviour therapy for health anxiety in medical patients: a multicentre randomised controlled trial. Lancet (London, England).",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24139977/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "The older hypochondriasis diagnosis overlaps with more than one current diagnosis. The endpoint is a symptom score threshold in the treated group."
+  },
+  {
+    "id": "mental-status-ethanol",
+    "model_ids": [
+      "alcohol_intoxication_siibra_model.py"
+    ],
+    "title": "Time to normalization of mental status in the emergency department",
+    "phase": "recovery",
+    "population": "71 patients with uncomplicated ethanol intoxication whose mental status normalized during observation.",
+    "outcome": "Mean time until the study mental status score returned to normal",
+    "time_origin": "Emergency department arrival",
+    "time_unit": "hours",
+    "value_unit": "reported timing",
+    "points": [],
+    "citation": "Todd K et al. (1992). Prospective analysis of mental status progression in ethanol-intoxicated patients. The American journal of emergency medicine.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1616511/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "The cohort excludes other identified causes and 18 patients whose scores had not normalized at disposition. There was wide variation among the 71 included patients.",
+    "windows": [
+      {
+        "label": "Mean time in the subgroup whose scores normalized during observation",
+        "start": 3.2,
+        "end": 3.2
+      }
+    ]
+  },
+  {
+    "id": "benzodiazepine-consciousness",
+    "model_ids": [
+      "sedative_hypnotic_or_anxiolytic_intoxication_siibra_model.py"
+    ],
+    "title": "Early change in consciousness during monitored treatment",
+    "phase": "recovery",
+    "population": "Intensive care patients in the active-treatment arm of a historical trial of 52 people with suspected pure or mixed benzodiazepine poisoning.",
+    "outcome": "Mean change from baseline in modified Glasgow Coma Scale score following flumazenil",
+    "time_origin": "Administration of assigned study treatment",
+    "time_unit": "minutes",
+    "value_unit": "change in modified GCS points",
+    "points": [
+      {
+        "time": 5,
+        "value": 7.4
+      }
+    ],
+    "citation": "Höjer J et al. (1988). The effect of flumazenil (Ro 15-1788) in the management of self-induced benzodiazepine poisoning. A double-blind controlled study. Acta medica Scandinavica.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3142220/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "This modified scale ran from 4 to 20. The result is an early treatment-specific change in consciousness, and mixed poisonings were included."
+  },
+  {
+    "id": "methamphetamine-psychosis-intoxication",
+    "model_ids": [
+      "stimulant_intoxication_model.py"
+    ],
+    "title": "Psychotic symptoms during acute methamphetamine intoxication",
+    "phase": "recovery",
+    "population": "205 emergency presentations with psychotic features in 171 people presenting after recent methamphetamine use.",
+    "outcome": "Reported time window for resolution of psychotic symptoms in the majority of presentations",
+    "time_origin": "Emergency presentation",
+    "time_unit": "hours",
+    "value_unit": "reported timing",
+    "points": [],
+    "citation": "Humphreys M et al. (2024). Psychosis in acute methamphetamine intoxication is usually self-limiting and can be managed in the emergency department: A retrospective series. Emergency medicine Australasia : EMA.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37460167/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "Many patients received sedation. The paper reports overall resolution during care and describes most symptoms as resolving within a day. It does not give a separate percentage at exactly 24 hours.",
+    "windows": [
+      {
+        "label": "Reported resolution window for most presentations",
+        "start": 0,
+        "end": 24
+      }
+    ]
+  },
+  {
+    "id": "landgren-composite",
+    "model_ids": [
+      "pedophilic_disorder_siibra_model.py"
+    ],
+    "title": "Composite risk-factor scale in a help-seeking clinical cohort",
+    "phase": "recovery",
+    "population": "Adult men seeking help for diagnosed pedophilic disorder in the active-treatment group of a Swedish randomized study.",
+    "outcome": "Mean composite score across five prespecified risk-factor domains",
+    "time_origin": "Study baseline before treatment",
+    "time_unit": "weeks",
+    "value_unit": "composite scale points (0–15)",
+    "points": [
+      {
+        "time": 0,
+        "value": 7.4
+      },
+      {
+        "time": 2,
+        "value": 4.4
+      }
+    ],
+    "citation": "Landgren V et al. (2020). Effect of Gonadotropin-Releasing Hormone Antagonist on Risk of Committing Child Sexual Abuse in Men With Pedophilic Disorder: A Randomized Clinical Trial. JAMA psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32347899/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "The study measured a scale over two weeks. It did not measure actual offenses or establish personal risk or diagnostic remission."
+  },
+  {
+    "id": "primary-anejaculation-therapy",
+    "model_ids": [
+      "DelayedEjaculationModel.py"
+    ],
+    "title": "Response after fifteen treatment cycles in primary intravaginal anejaculation",
+    "phase": "recovery",
+    "population": "30 participants with primary intravaginal anejaculation and anxiety symptoms assigned to the sex therapy arm of a 90-participant trial.",
+    "outcome": "Study-defined total effectiveness rate in the sex therapy arm",
+    "time_origin": "Start of treatment",
+    "time_unit": "treatment cycles",
+    "value_unit": "% meeting the trial response definition",
+    "points": [
+      {
+        "time": 15,
+        "value": 46.67
+      }
+    ],
+    "citation": "Gao QQ et al. (2024). [Sexual therapy combined with physical methods for the treatment of primary intravaginal anejaculation]. Zhonghua nan ke xue = National journal of andrology.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39177344/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "The source reports a specific anejaculation subgroup and a protocol-defined response. The paper reports timing in treatment cycles without a calendar-day conversion."
+  },
+  {
+    "id": "caffeine-case-serum-potassium",
+    "model_ids": [
+      "CaffeineIntoxicationModel.py"
+    ],
+    "title": "Serum potassium during hospital care for caffeine intoxication",
+    "phase": "recovery",
+    "population": "One adult receiving hospital treatment for severe caffeine intoxication in Japan.",
+    "outcome": "Measured serum potassium concentration",
+    "time_origin": "Hospital admission, with the first hospital day labeled day one",
+    "time_unit": "days",
+    "value_unit": "mmol/L",
+    "points": [
+      {
+        "time": 1,
+        "value": 2.9
+      },
+      {
+        "time": 2,
+        "value": 3.5
+      }
+    ],
+    "citation": "Adachi K et al. (2021). Pharmacokinetics of caffeine self-administered in overdose in a Japanese patient admitted to hospital. Journal of pharmaceutical health care and sciences.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8489039/",
+    "locator": "Abstract, case presentation and Table 1.",
+    "limitations": "A single treated case with concomitant exposures. Potassium replacement was part of care, and this laboratory measure does not establish a general recovery curve."
+  },
+  {
+    "id": "toluene-acid-base-recovery",
+    "model_ids": [
+      "inhalant_intoxication_siibra_scaffold.py"
+    ],
+    "title": "Correction of two metabolic abnormalities during toluene intoxication care",
+    "phase": "recovery",
+    "population": "Single-center prospective series of 20 emergency patients with clinical and metabolic abnormalities associated with toluene inhalation.",
+    "outcome": "Mean time to resolution of both acidemia and low serum potassium",
+    "time_origin": "Emergency hospitalization",
+    "time_unit": "hours",
+    "value_unit": "reported timing",
+    "points": [],
+    "citation": "Camara-Lemarroy CR et al. (2015). Acute toluene intoxication--clinical presentation, management and prognosis: a prospective observational study. BMC emergency medicine.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4539858/",
+    "locator": "Results, treatment and hospital course.",
+    "limitations": "The authors reported a standard deviation of 20 hours. The metabolic endpoint concerns this hospitalized exposure subgroup. Three patients in the cohort died.",
+    "windows": [
+      {
+        "label": "Mean time to resolution of both electrolyte and acid–base abnormalities",
+        "start": 41.72,
+        "end": 41.72
+      }
+    ]
+  },
+  {
+    "id": "situational-orgasm-followup",
+    "model_ids": [
+      "female_orgasmic_disorder_model.py"
+    ],
+    "title": "Follow-up of treatment for situational orgasmic dysfunction",
+    "phase": "recovery",
+    "population": "Six women aged 22–29 in a laboratory treatment study of situational orgasmic dysfunction.",
+    "outcome": "Follow-up assessments gave partial support for treatment effects extending beyond the study setting",
+    "time_origin": "Completion of the laboratory intervention",
+    "time_unit": "months",
+    "value_unit": "reported follow-up interval",
+    "points": [],
+    "citation": "Reisinger JJ (1978). Effects of erotic stimulation and masturbatory training upon situational orgasmic dysfunction. Journal of sex & marital therapy.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/569213/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "The original follow-up is qualitative. It gives neither an exact response proportion nor a score for each month. The sample was small and restricted to situational symptoms.",
+    "windows": [
+      {
+        "label": "Follow-up window for the reported partial generalization of response",
+        "start": 6,
+        "end": 12
+      }
+    ]
+  },
+  {
+    "id": "benzodiazepine-abstinence-pilot",
+    "model_ids": [
+      "sedative_hypnotic_or_anxiolytic_use_disorder_model.py"
+    ],
+    "title": "Abstinence after monitored treatment for benzodiazepine dependence",
+    "phase": "recovery",
+    "population": "Adults receiving monitored inpatient treatment in an open-label pilot for benzodiazepine dependence.",
+    "outcome": "Reported abstinence confirmed by self-report and urine testing",
+    "time_origin": "Completion of the inpatient treatment protocol",
+    "time_unit": "months",
+    "value_unit": "% with confirmed abstinence",
+    "points": [
+      {
+        "time": 3,
+        "value": 52
+      }
+    ],
+    "citation": "Visser DA et al. (2026). Clinical Outcomes of a 3-day Benzodiazepine Detoxification Protocol With Continuous Subcutaneous Flumazenil Infusion: An Open-label Pilot Study. Journal of addiction medicine.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42788833/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "Sixteen participants had confirmed abstinence. This single-arm treatment study measured benzodiazepine use at follow-up rather than remission across the entire sedative class."
+  },
+  {
+    "id": "pyromania-case-cognition",
+    "model_ids": [
+      "pyromania_model.py"
+    ],
+    "title": "Cognitive screening at admission and five months in a single case",
+    "phase": "recovery",
+    "population": "One hospitalized adult with DSM-IV pyromania undergoing psychiatric treatment.",
+    "outcome": "Mini-Mental State Examination total score",
+    "time_origin": "Baseline psychiatric assessment",
+    "time_unit": "months",
+    "value_unit": "MMSE points (0–30)",
+    "points": [
+      {
+        "time": 0,
+        "value": 18
+      },
+      {
+        "time": 5,
+        "value": 29
+      }
+    ],
+    "citation": "Parks RW et al. (2005). Response of pyromania to biological treatment in a homeless person. Neuropsychiatric disease and treatment.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2416759/",
+    "locator": "Results, neuropsychological assessment; Table 1.",
+    "limitations": "This report measured cognition in one individual with a complex presentation. The score is not a pyromania severity scale or an estimate of recurrence."
+  }
+]

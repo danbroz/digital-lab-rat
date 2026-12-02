@@ -1,0 +1,913 @@
+{
+  "id": "risperidone-d2",
+  "compound": "Risperidone",
+  "target": "Human dopamine D2 receptor (D2)",
+  "pdb_id": "6CM4",
+  "method": "Rigid-protein, flexible-ligand redocking within the experimentally identified binding site.",
+  "structure": {
+    "chain": "A",
+    "ligand_id": "8NU",
+    "residue": 2001,
+    "resolution_angstrom": 2.87,
+    "atoms": [
+      {
+        "name": "C01",
+        "element": "C",
+        "xyz": [
+          5.798,
+          4.52,
+          -12.898
+        ]
+      },
+      {
+        "name": "C02",
+        "element": "C",
+        "xyz": [
+          7.144,
+          4.033,
+          -13.365
+        ]
+      },
+      {
+        "name": "C03",
+        "element": "C",
+        "xyz": [
+          8.262,
+          4.6,
+          -12.909
+        ]
+      },
+      {
+        "name": "C04",
+        "element": "C",
+        "xyz": [
+          8.206,
+          5.746,
+          -11.897
+        ]
+      },
+      {
+        "name": "C05",
+        "element": "C",
+        "xyz": [
+          8.798,
+          5.236,
+          -10.556
+        ]
+      },
+      {
+        "name": "C07",
+        "element": "C",
+        "xyz": [
+          9.857,
+          7.323,
+          -9.903
+        ]
+      },
+      {
+        "name": "C08",
+        "element": "C",
+        "xyz": [
+          10.085,
+          8.347,
+          -8.777
+        ]
+      },
+      {
+        "name": "C09",
+        "element": "C",
+        "xyz": [
+          10.598,
+          7.582,
+          -7.553
+        ]
+      },
+      {
+        "name": "C10",
+        "element": "C",
+        "xyz": [
+          9.569,
+          6.528,
+          -7.12
+        ]
+      },
+      {
+        "name": "C11",
+        "element": "C",
+        "xyz": [
+          9.363,
+          5.565,
+          -8.28
+        ]
+      },
+      {
+        "name": "C12",
+        "element": "C",
+        "xyz": [
+          10.978,
+          8.513,
+          -6.434
+        ]
+      },
+      {
+        "name": "C15",
+        "element": "C",
+        "xyz": [
+          11.604,
+          9.387,
+          -4.561
+        ]
+      },
+      {
+        "name": "C16",
+        "element": "C",
+        "xyz": [
+          11.346,
+          8.184,
+          -5.148
+        ]
+      },
+      {
+        "name": "C17",
+        "element": "C",
+        "xyz": [
+          11.48,
+          6.976,
+          -4.482
+        ]
+      },
+      {
+        "name": "C18",
+        "element": "C",
+        "xyz": [
+          11.893,
+          7.042,
+          -3.152
+        ]
+      },
+      {
+        "name": "C19",
+        "element": "C",
+        "xyz": [
+          12.158,
+          8.271,
+          -2.538
+        ]
+      },
+      {
+        "name": "C21",
+        "element": "C",
+        "xyz": [
+          12.017,
+          9.471,
+          -3.239
+        ]
+      },
+      {
+        "name": "C22",
+        "element": "C",
+        "xyz": [
+          9.544,
+          4.089,
+          -13.391
+        ]
+      },
+      {
+        "name": "C25",
+        "element": "C",
+        "xyz": [
+          10.828,
+          2.55,
+          -14.812
+        ]
+      },
+      {
+        "name": "C26",
+        "element": "C",
+        "xyz": [
+          10.659,
+          1.689,
+          -16.072
+        ]
+      },
+      {
+        "name": "C27",
+        "element": "C",
+        "xyz": [
+          9.633,
+          0.613,
+          -15.771
+        ]
+      },
+      {
+        "name": "C28",
+        "element": "C",
+        "xyz": [
+          8.257,
+          1.284,
+          -15.641
+        ]
+      },
+      {
+        "name": "C29",
+        "element": "C",
+        "xyz": [
+          8.311,
+          2.465,
+          -14.703
+        ]
+      },
+      {
+        "name": "F20",
+        "element": "F",
+        "xyz": [
+          12.555,
+          8.29,
+          -1.257
+        ]
+      },
+      {
+        "name": "N06",
+        "element": "N",
+        "xyz": [
+          8.882,
+          6.272,
+          -9.486
+        ]
+      },
+      {
+        "name": "N13",
+        "element": "N",
+        "xyz": [
+          11.047,
+          9.842,
+          -6.521
+        ]
+      },
+      {
+        "name": "N24",
+        "element": "N",
+        "xyz": [
+          9.552,
+          3.033,
+          -14.306
+        ]
+      },
+      {
+        "name": "N30",
+        "element": "N",
+        "xyz": [
+          7.209,
+          2.946,
+          -14.27
+        ]
+      },
+      {
+        "name": "O14",
+        "element": "O",
+        "xyz": [
+          11.404,
+          10.328,
+          -5.431
+        ]
+      },
+      {
+        "name": "O23",
+        "element": "O",
+        "xyz": [
+          10.714,
+          4.653,
+          -12.983
+        ]
+      }
+    ],
+    "bonds": [
+      [
+        28,
+        11,
+        1.5
+      ],
+      [
+        28,
+        25,
+        1.5
+      ],
+      [
+        16,
+        11,
+        1.5
+      ],
+      [
+        16,
+        15,
+        1.5
+      ],
+      [
+        11,
+        12,
+        1.5
+      ],
+      [
+        25,
+        10,
+        1.5
+      ],
+      [
+        23,
+        15,
+        1.0
+      ],
+      [
+        15,
+        14,
+        1.5
+      ],
+      [
+        10,
+        12,
+        1.5
+      ],
+      [
+        10,
+        7,
+        1.0
+      ],
+      [
+        12,
+        13,
+        1.5
+      ],
+      [
+        8,
+        7,
+        1.0
+      ],
+      [
+        8,
+        9,
+        1.0
+      ],
+      [
+        14,
+        13,
+        1.5
+      ],
+      [
+        7,
+        6,
+        1.0
+      ],
+      [
+        9,
+        24,
+        1.0
+      ],
+      [
+        6,
+        5,
+        1.0
+      ],
+      [
+        29,
+        17,
+        2.0
+      ],
+      [
+        24,
+        5,
+        1.0
+      ],
+      [
+        24,
+        4,
+        1.0
+      ],
+      [
+        4,
+        3,
+        1.0
+      ],
+      [
+        3,
+        2,
+        1.0
+      ],
+      [
+        17,
+        2,
+        1.5
+      ],
+      [
+        17,
+        26,
+        1.5
+      ],
+      [
+        18,
+        26,
+        1.0
+      ],
+      [
+        18,
+        19,
+        1.0
+      ],
+      [
+        2,
+        1,
+        1.5
+      ],
+      [
+        26,
+        22,
+        1.5
+      ],
+      [
+        19,
+        20,
+        1.0
+      ],
+      [
+        1,
+        27,
+        1.5
+      ],
+      [
+        1,
+        0,
+        1.0
+      ],
+      [
+        22,
+        27,
+        1.5
+      ],
+      [
+        22,
+        21,
+        1.0
+      ],
+      [
+        20,
+        21,
+        1.0
+      ]
+    ],
+    "pocket": [
+      {
+        "name": "ASP 114",
+        "atom": "OD2",
+        "xyz": [
+          6.981,
+          8.161,
+          -9.214
+        ],
+        "distance_angstrom": 2.694
+      },
+      {
+        "name": "PHE 389",
+        "atom": "CZ",
+        "xyz": [
+          12.508,
+          4.16,
+          -10.263
+        ],
+        "distance_angstrom": 3.295
+      },
+      {
+        "name": "ALA 122",
+        "atom": "CB",
+        "xyz": [
+          12.746,
+          9.905,
+          1.621
+        ],
+        "distance_angstrom": 3.306
+      },
+      {
+        "name": "SER 197",
+        "atom": "CB",
+        "xyz": [
+          13.401,
+          12.668,
+          -4.191
+        ],
+        "distance_angstrom": 3.317
+      },
+      {
+        "name": "CYS 118",
+        "atom": "O",
+        "xyz": [
+          9.435,
+          9.249,
+          -0.578
+        ],
+        "distance_angstrom": 3.334
+      },
+      {
+        "name": "TRP 386",
+        "atom": "CH2",
+        "xyz": [
+          9.343,
+          3.684,
+          -5.34
+        ],
+        "distance_angstrom": 3.363
+      },
+      {
+        "name": "TYR 416",
+        "atom": "OH",
+        "xyz": [
+          5.781,
+          4.974,
+          -8.906
+        ],
+        "distance_angstrom": 3.411
+      },
+      {
+        "name": "PHE 382",
+        "atom": "CZ",
+        "xyz": [
+          11.9,
+          5.797,
+          1.021
+        ],
+        "distance_angstrom": 3.44
+      },
+      {
+        "name": "TRP 100",
+        "atom": "CZ2",
+        "xyz": [
+          6.198,
+          5.125,
+          -16.811
+        ],
+        "distance_angstrom": 3.497
+      },
+      {
+        "name": "PHE 390",
+        "atom": "CZ",
+        "xyz": [
+          14.735,
+          6.685,
+          -5.884
+        ],
+        "distance_angstrom": 3.556
+      },
+      {
+        "name": "THR 412",
+        "atom": "CG2",
+        "xyz": [
+          8.491,
+          1.578,
+          -10.436
+        ],
+        "distance_angstrom": 3.673
+      },
+      {
+        "name": "PHE 198",
+        "atom": "CD1",
+        "xyz": [
+          15.889,
+          6.822,
+          -1.986
+        ],
+        "distance_angstrom": 3.715
+      },
+      {
+        "name": "THR 119",
+        "atom": "OG1",
+        "xyz": [
+          10.268,
+          13.009,
+          -3.105
+        ],
+        "distance_angstrom": 3.727
+      },
+      {
+        "name": "PHE 110",
+        "atom": "CZ",
+        "xyz": [
+          2.96,
+          6.833,
+          -12.116
+        ],
+        "distance_angstrom": 3.744
+      },
+      {
+        "name": "TYR 408",
+        "atom": "CE1",
+        "xyz": [
+          14.287,
+          1.434,
+          -13.904
+        ],
+        "distance_angstrom": 3.746
+      },
+      {
+        "name": "VAL 115",
+        "atom": "CG2",
+        "xyz": [
+          9.043,
+          12.156,
+          -8.778
+        ],
+        "distance_angstrom": 3.803
+      },
+      {
+        "name": "SER 193",
+        "atom": "CB",
+        "xyz": [
+          13.58,
+          11.897,
+          -8.83
+        ],
+        "distance_angstrom": 3.996
+      },
+      {
+        "name": "SER 409",
+        "atom": "OG",
+        "xyz": [
+          8.493,
+          -3.239,
+          -15.967
+        ],
+        "distance_angstrom": 4.022
+      },
+      {
+        "name": "LEU 94",
+        "atom": "CD2",
+        "xyz": [
+          3.366,
+          3.277,
+          -15.931
+        ],
+        "distance_angstrom": 4.082
+      },
+      {
+        "name": "VAL 91",
+        "atom": "CG2",
+        "xyz": [
+          2.295,
+          3.427,
+          -10.395
+        ],
+        "distance_angstrom": 4.442
+      },
+      {
+        "name": "PHE 189",
+        "atom": "CZ",
+        "xyz": [
+          10.745,
+          11.486,
+          -11.874
+        ],
+        "distance_angstrom": 4.459
+      },
+      {
+        "name": "ILE 184",
+        "atom": "CD1",
+        "xyz": [
+          8.861,
+          8.383,
+          -15.456
+        ],
+        "distance_angstrom": 4.478
+      },
+      {
+        "name": "HIS 393",
+        "atom": "NE2",
+        "xyz": [
+          15.282,
+          5.762,
+          -11.872
+        ],
+        "distance_angstrom": 4.83
+      }
+    ]
+  },
+  "docking": {
+    "engine": "AutoDock Vina v1.2.7",
+    "score_kcal_mol": -12.274,
+    "rmsd_angstrom": 2.158,
+    "predicted_xyz": [
+      [
+        11.968,
+        5.684,
+        -13.434
+      ],
+      [
+        10.823,
+        4.752,
+        -13.742
+      ],
+      [
+        9.571,
+        4.928,
+        -13.284
+      ],
+      [
+        9.043,
+        6.073,
+        -12.461
+      ],
+      [
+        8.506,
+        5.592,
+        -11.104
+      ],
+      [
+        9.244,
+        5.543,
+        -8.673
+      ],
+      [
+        9.576,
+        6.464,
+        -7.51
+      ],
+      [
+        10.813,
+        7.331,
+        -7.799
+      ],
+      [
+        10.655,
+        8.087,
+        -9.129
+      ],
+      [
+        10.315,
+        7.153,
+        -10.278
+      ],
+      [
+        11.09,
+        8.276,
+        -6.669
+      ],
+      [
+        11.55,
+        9.23,
+        -4.734
+      ],
+      [
+        11.388,
+        7.981,
+        -5.313
+      ],
+      [
+        11.541,
+        6.836,
+        -4.509
+      ],
+      [
+        11.85,
+        7.017,
+        -3.153
+      ],
+      [
+        12.002,
+        8.297,
+        -2.62
+      ],
+      [
+        11.856,
+        9.445,
+        -3.395
+      ],
+      [
+        8.55,
+        3.907,
+        -13.661
+      ],
+      [
+        8.066,
+        1.857,
+        -14.929
+      ],
+      [
+        8.651,
+        0.461,
+        -14.738
+      ],
+      [
+        10.117,
+        0.359,
+        -15.166
+      ],
+      [
+        10.666,
+        1.656,
+        -15.751
+      ],
+      [
+        10.3,
+        2.823,
+        -14.862
+      ],
+      [
+        12.298,
+        8.426,
+        -1.321
+      ],
+      [
+        9.072,
+        6.365,
+        -9.923
+      ],
+      [
+        11.074,
+        9.597,
+        -6.893
+      ],
+      [
+        8.988,
+        2.88,
+        -14.456
+      ],
+      [
+        11.194,
+        3.694,
+        -14.532
+      ],
+      [
+        11.363,
+        10.191,
+        -5.677
+      ],
+      [
+        7.405,
+        4.027,
+        -13.224
+      ]
+    ],
+    "settings": {
+      "seed": 42107,
+      "cpu": 1,
+      "exhaustiveness": 12,
+      "num_modes": 9,
+      "box_size_angstrom": [
+        22,
+        22,
+        22
+      ],
+      "box_center_angstrom": [
+        9.925,
+        5.846,
+        -9.582
+      ],
+      "energy_range_kcal_mol": 4,
+      "scoring": "vina",
+      "rank": 1,
+      "ligand_formal_charge": 1,
+      "ligand_start": "RDKit ETKDGv3, MMFF94 relaxation",
+      "rdkit": "2025.09.4",
+      "meeko": "0.8.0"
+    },
+    "pose_count": 9,
+    "limitations": "The comparison uses the top-scoring pose and the minimum heavy-atom RMSD over stereochemistry-preserving atom symmetries in the fixed experimental frame. Poses are never fitted onto each other. The known site fixes the search box. The score ranks calculated poses within this protocol and has no calibration to clinical response or measured affinity."
+  },
+  "sources": [
+    {
+      "title": "RCSB PDB 6CM4 · experimental risperidone–D2 complex",
+      "url": "https://www.rcsb.org/structure/6CM4",
+      "locator": "X-ray coordinates, author chain A, ligand 8NU at residue 2001."
+    },
+    {
+      "title": "Wang et al. (2018). Structure of the D2 dopamine receptor bound to the atypical antipsychotic drug risperidone. Nature.",
+      "url": "https://doi.org/10.1038/nature25758",
+      "locator": "Primary structural study and experimental methods."
+    },
+    {
+      "title": "wwPDB Chemical Component Dictionary · 8NU",
+      "url": "https://www.rcsb.org/ligand/8NU",
+      "locator": "Heavy atom names, bond orders, ideal geometry and deposited stereochemistry."
+    },
+    {
+      "title": "Eberhardt et al. (2021). AutoDock Vina 1.2.0: New Docking Methods, Expanded Force Field, and Python Bindings.",
+      "url": "https://doi.org/10.1021/acs.jcim.1c00203",
+      "locator": "Docking algorithm and empirical scoring function."
+    }
+  ],
+  "limitations": "The experimental chain contains a T4 lysozyme fusion. Only the two DBREF segments mapped to human DRD2 were retained. The protein was held fixed. Water, ions, lipids and other nonprotein components were omitted. Incomplete protein residues that Meeko could not prepare were omitted; every observed residue within 5 Å of the ligand was retained. The ligand was prepared with a protonated basic amine. The experiment tests recovery of a deposited binding pose in a known pocket.",
+  "replay_files": [
+    "prepare.py",
+    "replay.py",
+    "inputs/6CM4-atoms.json",
+    "inputs/6CM4-config.txt",
+    "inputs/6CM4-receptor.pdbqt",
+    "inputs/6CM4-ligand.pdbqt"
+  ],
+  "input_sha256": {
+    "inputs/6CM4-atoms.json": "492412042417bb1bb17654a974daddf7612f1663cc2bb5d0b40b2b5a1c2a92a6",
+    "inputs/6CM4-config.txt": "8c333e0d2323027182946c2f8f39377045be0ba80fb98f9e10e66bfedcb0871b",
+    "inputs/6CM4-receptor.pdbqt": "1a1d41a977e880b124fc49ca24c5da72d22c7001c290da35a3a54cc5d0eb4a22",
+    "inputs/6CM4-ligand.pdbqt": "8dedd15cd504e9538eb8ebe41ba53009c5d37a441c5924077222ea1d2e9cf244"
+  },
+  "deposition_sha256": {
+    "6CM4.pdb": "2bc7ece5bb43ba5bd4fb0076db428ed343f061eccc11133205554f0c8119fc72",
+    "8NU.cif": "0ac293757af68fa83e1e24a751324875419aa572a474e72a15fdc18351508ec0"
+  },
+  "replay_command": "python replay.py 6CM4 --output result.json"
+}

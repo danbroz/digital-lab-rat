@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Contact dan@danbroz.com to arrange sharing under a different license.
+# SPDX-License-Identifier: GPL-3.0-only
+set -euo pipefail
+script="$(realpath "${BASH_SOURCE[0]}")"
+root="$(dirname "$script")"
+if [[ -n "${NEUROWORKBENCH_PYTHON:-}" ]]; then
+  python_bin="$NEUROWORKBENCH_PYTHON"
+elif [[ -x "$root/tmp/brain-ui-cloudrun/venv/bin/python" ]]; then
+  python_bin="$root/tmp/brain-ui-cloudrun/venv/bin/python"
+else
+  python_bin=python3
+fi
+exec "$python_bin" "$root/brain-ui/cli.py" "$@"

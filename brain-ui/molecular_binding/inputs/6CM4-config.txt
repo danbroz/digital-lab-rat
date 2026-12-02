@@ -1,0 +1,11 @@
+center_x = 9.925
+center_y = 5.846
+center_z = -9.582
+size_x = 22
+size_y = 22
+size_z = 22
+exhaustiveness = 12
+seed = 42107
+cpu = 1
+num_modes = 9
+energy_range = 4

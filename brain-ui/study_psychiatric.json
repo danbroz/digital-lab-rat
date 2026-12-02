@@ -1,0 +1,2044 @@
+[
+  {
+    "id": "nemesis-major-depressive-episode",
+    "model_ids": [
+      "major_depressive_disorder_model.py"
+    ],
+    "title": "NEMESIS · episode recovery",
+    "phase": "recovery",
+    "population": "Dutch community adults with a newly occurring major depressive episode.",
+    "outcome": "Percentage recovered from the index major depressive episode.",
+    "time_origin": "Onset of the index episode",
+    "time_unit": "months",
+    "value_unit": "% recovered",
+    "points": [
+      {
+        "time": 3,
+        "value": 50
+      },
+      {
+        "time": 6,
+        "value": 63
+      },
+      {
+        "time": 12,
+        "value": 76
+      }
+    ],
+    "citation": "Spijker J et al. (2002). Duration of major depressive episodes in the general population: results from The Netherlands Mental Health Survey and Incidence Study (NEMESIS). The British journal of psychiatry : the journal of mental science.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12204924/",
+    "locator": "Abstract, Results, and episode-duration survival analysis.",
+    "limitations": "Episode dates were recalled in a life-chart interview. These estimates describe episode resolution in this community cohort.",
+    "event_weight": "remaining"
+  },
+  {
+    "id": "klein-dysthymia-recovery",
+    "model_ids": [
+      "persistent_depressive_disorder_siibra_model.py"
+    ],
+    "title": "Early-onset dysthymia · recovery",
+    "phase": "recovery",
+    "population": "97 adults with early-onset dysthymia recruited from outpatient clinics for a ten-year study.",
+    "outcome": "Kaplan–Meier estimate of recovery from dysthymia.",
+    "time_origin": "Study intake",
+    "time_unit": "years",
+    "value_unit": "% recovered",
+    "points": [
+      {
+        "time": 10,
+        "value": 73.9
+      }
+    ],
+    "citation": "Klein DN et al. (2006). Ten-year prospective follow-up study of the naturalistic course of dysthymic disorder and double depression. The American journal of psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16648329/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "The historic diagnosis captures one presentation of persistent depressive disorder. Participants received usual care.",
+    "event_weight": "remaining"
+  },
+  {
+    "id": "tohen-mania-recovery",
+    "model_ids": [
+      "Bipolar-I-Disorder.py"
+    ],
+    "title": "First hospitalization for mania · recovery",
+    "phase": "recovery",
+    "population": "166 people hospitalized for the first time with a manic or mixed bipolar episode.",
+    "outcome": "Proportion attaining syndromal recovery from the initial manic or mixed episode.",
+    "time_origin": "First hospitalization for the index episode",
+    "time_unit": "years",
+    "value_unit": "% recovered",
+    "points": [
+      {
+        "time": 2,
+        "value": 97.6
+      }
+    ],
+    "citation": "Tohen M et al. (2003). The McLean-Harvard First-Episode Mania Study: prediction of recovery and first recurrence. The American journal of psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14638578/",
+    "locator": "Full text, Results, Syndromal Recovery (162 of 166 by two years).",
+    "limitations": "Syndromal recovery measures episode criteria. Functional and symptomatic recovery were separate outcomes.",
+    "event_weight": "remaining"
+  },
+  {
+    "id": "tohen-mania-new-episode",
+    "model_ids": [
+      "Bipolar-I-Disorder.py"
+    ],
+    "title": "First mania · new mood episode",
+    "phase": "recurrence",
+    "population": "154 participants in the new-episode analysis of the 166-person McLean–Harvard first-hospitalization cohort.",
+    "outcome": "A new episode of mania or depression occurred in 62 of 154 participants (40%). The authors counted direct switches before recovery separately.",
+    "time_origin": "Study intake at first hospitalization, as reported in the Discussion",
+    "time_unit": "years",
+    "value_unit": "% with a new episode",
+    "points": [
+      {
+        "time": 2,
+        "value": 40
+      }
+    ],
+    "citation": "Tohen M et al. (2003). The McLean-Harvard First-Episode Mania Study: prediction of recovery and first recurrence. The American journal of psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14638578/",
+    "locator": "Discussion, paragraph beginning “New episodes”, and Abstract, Results.",
+    "limitations": "The Discussion measures two years from study intake, while the abstract measures two years from syndromal recovery. The single reported percentage cannot resolve the discrepancy or establish individual time to recurrence."
+  },
+  {
+    "id": "young-bipolar-ii-active",
+    "model_ids": [
+      "Bipolar-II-Disorder.py"
+    ],
+    "title": "Bipolar II depression · quetiapine 300 mg/day",
+    "phase": "recovery",
+    "population": "Bipolar II depression subgroup, quetiapine 300 mg/day arm (n = 283) pooled across four double-blind studies.",
+    "outcome": "Mean change from baseline in Montgomery–Åsberg Depression Rating Scale (MADRS) total score. A negative change indicates fewer depressive symptoms.",
+    "time_origin": "Trial baseline",
+    "time_unit": "weeks",
+    "value_unit": "MADRS change (points)",
+    "points": [
+      {
+        "time": 8,
+        "value": -15.58
+      }
+    ],
+    "citation": "Young AH et al. (2013). Quetiapine monotherapy in bipolar II depression: combined data from four large, randomized studies. International journal of bipolar disorders.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25505677/",
+    "locator": "Abstract, Results and Discussion, week-eight mean changes.",
+    "limitations": "Pooled treatment-arm symptom change measures the depressive phase only."
+  },
+  {
+    "id": "young-bipolar-ii-placebo",
+    "model_ids": [
+      "Bipolar-II-Disorder.py"
+    ],
+    "title": "Bipolar II depression · placebo",
+    "phase": "recovery",
+    "population": "Bipolar II depression subgroup, placebo arm (n = 204) pooled across four double-blind studies.",
+    "outcome": "Mean change from baseline in Montgomery–Åsberg Depression Rating Scale (MADRS) total score. A negative change indicates fewer depressive symptoms.",
+    "time_origin": "Trial baseline",
+    "time_unit": "weeks",
+    "value_unit": "MADRS change (points)",
+    "points": [
+      {
+        "time": 8,
+        "value": -11.61
+      }
+    ],
+    "citation": "Young AH et al. (2013). Quetiapine monotherapy in bipolar II depression: combined data from four large, randomized studies. International journal of bipolar disorders.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25505677/",
+    "locator": "Abstract, Results and Discussion, week-eight mean changes.",
+    "limitations": "Pooled treatment-arm symptom change measures the depressive phase only."
+  },
+  {
+    "id": "harp-gad-recovery",
+    "model_ids": [
+      "generalized_anxiety_disorder_siibra_model.py"
+    ],
+    "title": "HARP · recovery at 12 years",
+    "phase": "recovery",
+    "population": "New England anxiety-clinic cohort with generalized anxiety disorder at intake (n = 179).",
+    "outcome": "Kaplan–Meier probability of recovering from the episode present at intake.",
+    "time_origin": "Study intake during the index episode",
+    "time_unit": "years",
+    "value_unit": "cumulative probability",
+    "points": [
+      {
+        "time": 12,
+        "value": 0.58
+      }
+    ],
+    "citation": "Bruce SE et al. (2005). Influence of psychiatric comorbidity on recovery and recurrence in generalized anxiety disorder, social phobia, and panic disorder: a 12-year prospective study. American Journal of Psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15930067/",
+    "locator": "Results, Recovery, Figure 1.",
+    "limitations": "Treatment-seeking adults recruited in 1989–1991. Diagnoses could overlap; care was naturalistic."
+  },
+  {
+    "id": "harp-gad-recurrence",
+    "model_ids": [
+      "generalized_anxiety_disorder_siibra_model.py"
+    ],
+    "title": "HARP · recurrence at 12 years",
+    "phase": "recurrence",
+    "population": "New England anxiety-clinic cohort with generalized anxiety disorder at intake (n = 179). The recurrence analysis includes only those observed to recover.",
+    "outcome": "Kaplan–Meier probability of a subsequent episode among those who recovered.",
+    "time_origin": "Prospectively observed recovery from the intake episode",
+    "time_unit": "years",
+    "value_unit": "cumulative probability",
+    "points": [
+      {
+        "time": 12,
+        "value": 0.45
+      }
+    ],
+    "citation": "Bruce SE et al. (2005). Influence of psychiatric comorbidity on recovery and recurrence in generalized anxiety disorder, social phobia, and panic disorder: a 12-year prospective study. American Journal of Psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15930067/",
+    "locator": "Results, Recurrence, Figure 2.",
+    "limitations": "Treatment-seeking adults recruited in 1989–1991. Diagnoses could overlap; care was naturalistic."
+  },
+  {
+    "id": "harp-social-recovery",
+    "model_ids": [
+      "social_anxiety_disorder_model.py"
+    ],
+    "title": "HARP · recovery at 12 years",
+    "phase": "recovery",
+    "population": "New England anxiety-clinic cohort with social phobia at intake (n = 176).",
+    "outcome": "Kaplan–Meier probability of recovering from the episode present at intake.",
+    "time_origin": "Study intake during the index episode",
+    "time_unit": "years",
+    "value_unit": "cumulative probability",
+    "points": [
+      {
+        "time": 12,
+        "value": 0.37
+      }
+    ],
+    "citation": "Bruce SE et al. (2005). Influence of psychiatric comorbidity on recovery and recurrence in generalized anxiety disorder, social phobia, and panic disorder: a 12-year prospective study. American Journal of Psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15930067/",
+    "locator": "Results, Recovery, Figure 1.",
+    "limitations": "Treatment-seeking adults recruited in 1989–1991. Diagnoses could overlap; care was naturalistic."
+  },
+  {
+    "id": "harp-social-recurrence",
+    "model_ids": [
+      "social_anxiety_disorder_model.py"
+    ],
+    "title": "HARP · recurrence at 12 years",
+    "phase": "recurrence",
+    "population": "New England anxiety-clinic cohort with social phobia at intake (n = 176). The recurrence analysis includes only those observed to recover.",
+    "outcome": "Kaplan–Meier probability of a subsequent episode among those who recovered.",
+    "time_origin": "Prospectively observed recovery from the intake episode",
+    "time_unit": "years",
+    "value_unit": "cumulative probability",
+    "points": [
+      {
+        "time": 12,
+        "value": 0.39
+      }
+    ],
+    "citation": "Bruce SE et al. (2005). Influence of psychiatric comorbidity on recovery and recurrence in generalized anxiety disorder, social phobia, and panic disorder: a 12-year prospective study. American Journal of Psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15930067/",
+    "locator": "Results, Recurrence, Figure 2.",
+    "limitations": "Treatment-seeking adults recruited in 1989–1991. Diagnoses could overlap; care was naturalistic."
+  },
+  {
+    "id": "harp-panic-recovery",
+    "model_ids": [
+      "panic_disorder_model.py"
+    ],
+    "title": "HARP · recovery at 12 years",
+    "phase": "recovery",
+    "population": "New England anxiety-clinic cohort with panic disorder without agoraphobia at intake (n = 82).",
+    "outcome": "Kaplan–Meier probability of recovering from the episode present at intake.",
+    "time_origin": "Study intake during the index episode",
+    "time_unit": "years",
+    "value_unit": "cumulative probability",
+    "points": [
+      {
+        "time": 12,
+        "value": 0.82
+      }
+    ],
+    "citation": "Bruce SE et al. (2005). Influence of psychiatric comorbidity on recovery and recurrence in generalized anxiety disorder, social phobia, and panic disorder: a 12-year prospective study. American Journal of Psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15930067/",
+    "locator": "Results, Recovery, Figure 1.",
+    "limitations": "Treatment-seeking adults recruited in 1989–1991. Diagnoses could overlap; care was naturalistic."
+  },
+  {
+    "id": "harp-panic-recurrence",
+    "model_ids": [
+      "panic_disorder_model.py"
+    ],
+    "title": "HARP · recurrence at 12 years",
+    "phase": "recurrence",
+    "population": "New England anxiety-clinic cohort with panic disorder without agoraphobia at intake (n = 82). The recurrence analysis includes only those observed to recover.",
+    "outcome": "Kaplan–Meier probability of a subsequent episode among those who recovered.",
+    "time_origin": "Prospectively observed recovery from the intake episode",
+    "time_unit": "years",
+    "value_unit": "cumulative probability",
+    "points": [
+      {
+        "time": 12,
+        "value": 0.56
+      }
+    ],
+    "citation": "Bruce SE et al. (2005). Influence of psychiatric comorbidity on recovery and recurrence in generalized anxiety disorder, social phobia, and panic disorder: a 12-year prospective study. American Journal of Psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15930067/",
+    "locator": "Results, Recurrence, Figure 2.",
+    "limitations": "Treatment-seeking adults recruited in 1989–1991. Diagnoses could overlap; care was naturalistic."
+  },
+  {
+    "id": "marcks-ocd-recovery",
+    "model_ids": [
+      "obsessive_compulsive_disorder_model.py"
+    ],
+    "title": "HARP · OCD remission",
+    "phase": "recovery",
+    "population": "113 adults with OCD and a history of another anxiety disorder.",
+    "outcome": "Kaplan–Meier probability of OCD remission.",
+    "time_origin": "Study intake",
+    "time_unit": "years",
+    "value_unit": "cumulative probability",
+    "points": [
+      {
+        "time": 1,
+        "value": 0.16
+      },
+      {
+        "time": 5,
+        "value": 0.25
+      },
+      {
+        "time": 10,
+        "value": 0.31
+      },
+      {
+        "time": 15,
+        "value": 0.42
+      }
+    ],
+    "citation": "Marcks BA et al. (2011). Longitudinal course of obsessive-compulsive disorder in patients with anxiety disorders: a 15-year prospective follow-up study. Comprehensive psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21349511/",
+    "locator": "Abstract, Results, survival estimates.",
+    "limitations": "The cohort was recruited through anxiety clinics. Timing was assessed by follow-up interviews."
+  },
+  {
+    "id": "marcks-ocd-recurrence",
+    "model_ids": [
+      "obsessive_compulsive_disorder_model.py"
+    ],
+    "title": "HARP · OCD recurrence",
+    "phase": "recurrence",
+    "population": "113 adults with OCD and a history of another anxiety disorder. Recurrence was assessed in the subset with observed remission.",
+    "outcome": "Kaplan–Meier probability of a recurrent episode of OCD.",
+    "time_origin": "OCD remission",
+    "time_unit": "years",
+    "value_unit": "cumulative probability",
+    "points": [
+      {
+        "time": 1,
+        "value": 0.07
+      },
+      {
+        "time": 3,
+        "value": 0.15
+      },
+      {
+        "time": 5,
+        "value": 0.25
+      },
+      {
+        "time": 15,
+        "value": 0.25
+      }
+    ],
+    "citation": "Marcks BA et al. (2011). Longitudinal course of obsessive-compulsive disorder in patients with anxiety disorders: a 15-year prospective follow-up study. Comprehensive psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21349511/",
+    "locator": "Abstract, Results, survival estimates.",
+    "limitations": "The cohort was recruited through anxiety clinics. Timing was assessed by follow-up interviews."
+  },
+  {
+    "id": "phillips-bdd-remission",
+    "model_ids": [
+      "Body-Dysmorphic-Disorder.py"
+    ],
+    "title": "BDD · full remission",
+    "phase": "recovery",
+    "population": "166 adolescents and adults with current body dysmorphic disorder at intake.",
+    "outcome": "Cumulative probability of eight weeks with no or minimal BDD symptoms.",
+    "time_origin": "Study intake",
+    "time_unit": "years",
+    "value_unit": "cumulative probability",
+    "points": [
+      {
+        "time": 4,
+        "value": 0.2
+      }
+    ],
+    "citation": "Phillips KA et al. (2013). A 4-year prospective observational follow-up study of course and predictors of course in body dysmorphic disorder. Psychological medicine.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23171833/",
+    "locator": "Abstract, Method and Results.",
+    "limitations": "Most participants received mental health treatment during observation."
+  },
+  {
+    "id": "eddy-an-recovery",
+    "model_ids": [
+      "Anorexia-Nervosa.py"
+    ],
+    "title": "Massachusetts cohort · long-term recovery",
+    "phase": "recovery",
+    "population": "121 surviving female participants with anorexia nervosa at enrollment in the Massachusetts General Hospital study.",
+    "outcome": "Recovery required 52 consecutive weeks with both eating-disorder psychiatric status ratings at 2 or below.",
+    "time_origin": "Study enrollment (nominal follow-up visits)",
+    "time_unit": "years",
+    "value_unit": "% recovered",
+    "points": [
+      {
+        "time": 9,
+        "value": 31.4
+      },
+      {
+        "time": 22,
+        "value": 62.8
+      }
+    ],
+    "citation": "Eddy KT et al. (2017). Recovery From Anorexia Nervosa and Bulimia Nervosa at 22-Year Follow-Up. The Journal of clinical psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28002660/",
+    "locator": "Abstract, Results; Tables 1 and 3; Wave 1 and Wave 2 methods.",
+    "limitations": "The first point counts recovery by year 9. The second measures recovery during the past year at reinterview (20–25 years; mean 22.1). Missing long-term outcomes were imputed."
+  },
+  {
+    "id": "eddy-bn-recovery",
+    "model_ids": [
+      "Bulimia-Nervosa.py"
+    ],
+    "title": "Massachusetts cohort · long-term recovery",
+    "phase": "recovery",
+    "population": "107 surviving female participants with bulimia nervosa at enrollment in the Massachusetts General Hospital study.",
+    "outcome": "Recovery required 52 consecutive weeks with both eating-disorder psychiatric status ratings at 2 or below.",
+    "time_origin": "Study enrollment (nominal follow-up visits)",
+    "time_unit": "years",
+    "value_unit": "% recovered",
+    "points": [
+      {
+        "time": 9,
+        "value": 68.2
+      },
+      {
+        "time": 22,
+        "value": 68.2
+      }
+    ],
+    "citation": "Eddy KT et al. (2017). Recovery From Anorexia Nervosa and Bulimia Nervosa at 22-Year Follow-Up. The Journal of clinical psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28002660/",
+    "locator": "Abstract, Results; Tables 1 and 3; Wave 1 and Wave 2 methods.",
+    "limitations": "The first point counts recovery by year 9. The second measures recovery during the past year at reinterview (20–25 years; mean 22.1). Missing long-term outcomes were imputed."
+  },
+  {
+    "id": "javaras-bed-remission",
+    "model_ids": [
+      "Binge-Eating-Disorder.py"
+    ],
+    "title": "Community cohort · absence of binge-eating disorder",
+    "phase": "recovery",
+    "population": "Adults with full DSM-IV binge-eating disorder in a family study (156 eligible; 137 with follow-up data).",
+    "outcome": "Percentage of assessed participants with neither full nor subthreshold binge-eating disorder at each visit.",
+    "time_origin": "Baseline diagnostic interview",
+    "time_unit": "years",
+    "value_unit": "% with no BED",
+    "points": [
+      {
+        "time": 2.5,
+        "value": 15.3
+      },
+      {
+        "time": 5,
+        "value": 21.7
+      }
+    ],
+    "citation": "Javaras KN et al. (2024). The natural course of binge-eating disorder: findings from a prospective, community-based study of adults. Psychological medicine.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38803271/",
+    "locator": "Abstract, Methods and Results, no-BED group.",
+    "limitations": "Visit-specific proportions use available respondents. Recruitment favored people with higher body mass index; criteria were DSM-IV."
+  },
+  {
+    "id": "kambanis-arfid-remission",
+    "model_ids": [
+      "AvoidantRestrictiveFoodIntakeDisorderModel.py"
+    ],
+    "title": "Youth cohort · remission at follow-up",
+    "phase": "recovery",
+    "population": "88 participants aged 9–23 with full ARFID at baseline, from a cohort of 100 with full or subthreshold ARFID.",
+    "outcome": "Percentage of the initial full-diagnosis group in remission at each visit.",
+    "time_origin": "Baseline ARFID assessment",
+    "time_unit": "years",
+    "value_unit": "% in remission",
+    "points": [
+      {
+        "time": 1,
+        "value": 23
+      },
+      {
+        "time": 2,
+        "value": 23
+      }
+    ],
+    "citation": "Kambanis PE et al. (2025). Prospective 2-Year Course and Predictors of Outcome in Avoidant/Restrictive Food Intake Disorder. Journal of the American Academy of Child and Adolescent Psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38718975/",
+    "locator": "Table 2, Remission, overall sample under baseline ARFID (n = 88).",
+    "limitations": "These are visit statuses. Missing observations remain in the reported denominator; subthreshold illness is a separate category."
+  },
+  {
+    "id": "kambanis-subthreshold-arfid-onset",
+    "model_ids": [
+      "AvoidantRestrictiveFoodIntakeDisorderModel.py"
+    ],
+    "title": "Subthreshold ARFID · full diagnosis at follow-up",
+    "phase": "progression",
+    "population": "12 participants with subthreshold ARFID at baseline in the same youth cohort.",
+    "outcome": "Percentage of this baseline subgroup meeting full ARFID criteria at the visit.",
+    "time_origin": "Baseline subthreshold ARFID assessment",
+    "time_unit": "years",
+    "value_unit": "% with full ARFID",
+    "points": [
+      {
+        "time": 1,
+        "value": 25
+      },
+      {
+        "time": 2,
+        "value": 33
+      }
+    ],
+    "citation": "Kambanis PE et al. (2025). Prospective 2-Year Course and Predictors of Outcome in Avoidant/Restrictive Food Intake Disorder. Journal of the American Academy of Child and Adolescent Psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38718975/",
+    "locator": "Table 2, Transition to full ARFID, overall sample under baseline subthreshold ARFID.",
+    "limitations": "Very small subgroup with some missing follow-up. These are percentages at each visit, and the same people may appear twice."
+  },
+  {
+    "id": "grant-excoriation-active",
+    "model_ids": [
+      "ExcoriationSkinPickingDisorderModel.py"
+    ],
+    "title": "Skin-picking severity · N-acetylcysteine",
+    "phase": "recovery",
+    "population": "Adults with excoriation disorder randomized to N-acetylcysteine (n = 35).",
+    "outcome": "Mean total on the modified Yale–Brown scale for neurotic excoriation. Lower scores indicate fewer skin-picking symptoms.",
+    "time_origin": "Randomized trial baseline",
+    "time_unit": "weeks",
+    "value_unit": "NE-YBOCS points",
+    "points": [
+      {
+        "time": 0,
+        "value": 18.9
+      },
+      {
+        "time": 12,
+        "value": 11.5
+      }
+    ],
+    "citation": "Grant JE et al. (2016). N-Acetylcysteine in the Treatment of Excoriation Disorder: A Randomized Clinical Trial. JAMA psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27007062/",
+    "locator": "Abstract, Results (baseline and 12 weeks).",
+    "limitations": "Arm means in a small 12-week trial. Completion differed between arms."
+  },
+  {
+    "id": "grant-excoriation-placebo",
+    "model_ids": [
+      "ExcoriationSkinPickingDisorderModel.py"
+    ],
+    "title": "Skin-picking severity · placebo",
+    "phase": "recovery",
+    "population": "Adults with excoriation disorder randomized to placebo (n = 31).",
+    "outcome": "Mean total on the modified Yale–Brown scale for neurotic excoriation. Lower scores indicate fewer skin-picking symptoms.",
+    "time_origin": "Randomized trial baseline",
+    "time_unit": "weeks",
+    "value_unit": "NE-YBOCS points",
+    "points": [
+      {
+        "time": 0,
+        "value": 17.9
+      },
+      {
+        "time": 12,
+        "value": 14.1
+      }
+    ],
+    "citation": "Grant JE et al. (2016). N-Acetylcysteine in the Treatment of Excoriation Disorder: A Randomized Clinical Trial. JAMA psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27007062/",
+    "locator": "Abstract, Results (baseline and 12 weeks).",
+    "limitations": "Arm means in a small 12-week trial. Completion differed between arms."
+  },
+  {
+    "id": "bloch-hair-pulling-active",
+    "model_ids": [
+      "trichotillomania_siibra_scaffold.py"
+    ],
+    "title": "Pediatric hair-pulling severity · N-acetylcysteine",
+    "phase": "recovery",
+    "population": "Ages 8–17 with trichotillomania, randomized to add-on N-acetylcysteine (n = 20).",
+    "outcome": "Mean Massachusetts General Hospital Hairpulling Scale total. Lower scores indicate less severe hair pulling.",
+    "time_origin": "Randomized trial baseline",
+    "time_unit": "weeks",
+    "value_unit": "MGH-HPS points",
+    "points": [
+      {
+        "time": 0,
+        "value": 13.15
+      },
+      {
+        "time": 12,
+        "value": 10.7
+      }
+    ],
+    "citation": "Bloch MH et al. (2013). N-Acetylcysteine in the treatment of pediatric trichotillomania: a randomized, double-blind, placebo-controlled add-on trial. Journal of the American Academy of Child and Adolescent Psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23452680/",
+    "locator": "Table 2, MGH-HPS Total, Baseline and Endpoint.",
+    "limitations": "Baseline severity differed between arms. The authors found no significant treatment-by-time difference."
+  },
+  {
+    "id": "bloch-hair-pulling-placebo",
+    "model_ids": [
+      "trichotillomania_siibra_scaffold.py"
+    ],
+    "title": "Pediatric hair-pulling severity · placebo",
+    "phase": "recovery",
+    "population": "Ages 8–17 with trichotillomania, randomized to add-on placebo (n = 19).",
+    "outcome": "Mean Massachusetts General Hospital Hairpulling Scale total. Lower scores indicate less severe hair pulling.",
+    "time_origin": "Randomized trial baseline",
+    "time_unit": "weeks",
+    "value_unit": "MGH-HPS points",
+    "points": [
+      {
+        "time": 0,
+        "value": 16.58
+      },
+      {
+        "time": 12,
+        "value": 13.53
+      }
+    ],
+    "citation": "Bloch MH et al. (2013). N-Acetylcysteine in the treatment of pediatric trichotillomania: a randomized, double-blind, placebo-controlled add-on trial. Journal of the American Academy of Child and Adolescent Psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23452680/",
+    "locator": "Table 2, MGH-HPS Total, Baseline and Endpoint.",
+    "limitations": "Baseline severity differed between arms. The authors found no significant treatment-by-time difference."
+  },
+  {
+    "id": "bryant-acute-stress-cbt",
+    "model_ids": [
+      "Acute-Stress-Disorder.py"
+    ],
+    "title": "Subsequent PTSD · cognitive behavioral therapy",
+    "phase": "progression",
+    "population": "Civilian trauma survivors with acute stress disorder allocated to cognitive behavioral therapy in a 24-participant trial.",
+    "outcome": "Percentage meeting PTSD criteria six months after trauma among participants with initial acute stress disorder.",
+    "time_origin": "Traumatic event",
+    "time_unit": "months",
+    "value_unit": "% meeting PTSD criteria",
+    "points": [
+      {
+        "time": 6,
+        "value": 17
+      }
+    ],
+    "citation": "Bryant RA et al. (1998). Treatment of acute stress disorder: a comparison of cognitive-behavioral therapy and supportive counseling. Journal of consulting and clinical psychology.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9803707/",
+    "locator": "Abstract, six-month posttrauma result.",
+    "limitations": "Small treatment trial. This endpoint concerns a subsequent PTSD diagnosis after the acute stress period."
+  },
+  {
+    "id": "bryant-acute-stress-counseling",
+    "model_ids": [
+      "Acute-Stress-Disorder.py"
+    ],
+    "title": "Subsequent PTSD · supportive counseling",
+    "phase": "progression",
+    "population": "Civilian trauma survivors with acute stress disorder allocated to supportive counseling in a 24-participant trial.",
+    "outcome": "Percentage meeting PTSD criteria six months after trauma among participants with initial acute stress disorder.",
+    "time_origin": "Traumatic event",
+    "time_unit": "months",
+    "value_unit": "% meeting PTSD criteria",
+    "points": [
+      {
+        "time": 6,
+        "value": 67
+      }
+    ],
+    "citation": "Bryant RA et al. (1998). Treatment of acute stress disorder: a comparison of cognitive-behavioral therapy and supportive counseling. Journal of consulting and clinical psychology.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9803707/",
+    "locator": "Abstract, six-month posttrauma result.",
+    "limitations": "Small treatment trial. This endpoint concerns a subsequent PTSD diagnosis after the acute stress period."
+  },
+  {
+    "id": "ellason-did-integrated",
+    "model_ids": [
+      "dissociative_identity_disorder_siibra_model.py"
+    ],
+    "title": "Dissociation · integration subgroup",
+    "phase": "recovery",
+    "population": "11 initially hospitalized patients with dissociative identity disorder classified as integrated at follow-up and with paired scale scores.",
+    "outcome": "Mean Dissociative Experiences Scale score, based on paired observations. Higher scores indicate more dissociative experiences.",
+    "time_origin": "Original inpatient assessment",
+    "time_unit": "years",
+    "value_unit": "DES points",
+    "points": [
+      {
+        "time": 0,
+        "value": 50.5
+      },
+      {
+        "time": 2,
+        "value": 15.4
+      }
+    ],
+    "citation": "Ellason JW et al. (1997). Two-year follow-up of inpatients with dissociative identity disorder. The American journal of psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9167512/",
+    "locator": "Results, comparison of integrated and nonintegrated patients (1993 and 1995 paired means).",
+    "limitations": "Groups were defined by follow-up status; only 54 of 135 initial patients were reassessed. There was no randomized comparison."
+  },
+  {
+    "id": "ellason-did-nonintegrated",
+    "model_ids": [
+      "dissociative_identity_disorder_siibra_model.py"
+    ],
+    "title": "Dissociation · nonintegration subgroup",
+    "phase": "recovery",
+    "population": "39 initially hospitalized patients with dissociative identity disorder classified as nonintegrated at follow-up and with paired scale scores.",
+    "outcome": "Mean Dissociative Experiences Scale score, based on paired observations. Higher scores indicate more dissociative experiences.",
+    "time_origin": "Original inpatient assessment",
+    "time_unit": "years",
+    "value_unit": "DES points",
+    "points": [
+      {
+        "time": 0,
+        "value": 52.9
+      },
+      {
+        "time": 2,
+        "value": 38.0
+      }
+    ],
+    "citation": "Ellason JW et al. (1997). Two-year follow-up of inpatients with dissociative identity disorder. The American journal of psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9167512/",
+    "locator": "Results, comparison of integrated and nonintegrated patients (1993 and 1995 paired means).",
+    "limitations": "Groups were defined by follow-up status; only 54 of 135 initial patients were reassessed. There was no randomized comparison."
+  },
+  {
+    "id": "zanarini-bpd-remission",
+    "model_ids": [
+      "Borderline-Personality-Disorder.py"
+    ],
+    "title": "McLean cohort · remission",
+    "phase": "recovery",
+    "population": "290 initially hospitalized adults aged 18–35 meeting borderline personality disorder criteria.",
+    "outcome": "Cumulative Kaplan–Meier estimate of first remission lasting at least two years.",
+    "time_origin": "Baseline hospitalization",
+    "time_unit": "years",
+    "value_unit": "% with remission",
+    "points": [
+      {
+        "time": 2,
+        "value": 35
+      },
+      {
+        "time": 4,
+        "value": 55
+      },
+      {
+        "time": 6,
+        "value": 76
+      },
+      {
+        "time": 8,
+        "value": 88
+      },
+      {
+        "time": 10,
+        "value": 91
+      },
+      {
+        "time": 12,
+        "value": 95
+      },
+      {
+        "time": 14,
+        "value": 97
+      },
+      {
+        "time": 16,
+        "value": 99
+      }
+    ],
+    "citation": "Zanarini MC et al. (2012). Attainment and stability of sustained symptomatic remission and recovery among patients with borderline personality disorder and axis II comparison subjects: a 16-year prospective follow-up study. The American journal of psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22737693/",
+    "locator": "Table 1, borderline group, two-year remission definition.",
+    "limitations": "Single-center inpatient cohort with biennial assessments. The event concerns diagnostic symptoms; functioning was assessed separately.",
+    "event_weight": "remaining"
+  },
+  {
+    "id": "zanarini-bpd-recurrence",
+    "model_ids": [
+      "Borderline-Personality-Disorder.py"
+    ],
+    "title": "McLean cohort · recurrence",
+    "phase": "recurrence",
+    "population": "290 initially hospitalized adults aged 18–35 meeting borderline personality disorder criteria. The recurrence risk set consists of those reaching two-year remission.",
+    "outcome": "Cumulative Kaplan–Meier estimate of diagnostic recurrence after a two-year remission.",
+    "time_origin": "First two-year remission",
+    "time_unit": "years",
+    "value_unit": "% with recurrence",
+    "points": [
+      {
+        "time": 2,
+        "value": 16
+      },
+      {
+        "time": 4,
+        "value": 21
+      },
+      {
+        "time": 6,
+        "value": 30
+      },
+      {
+        "time": 8,
+        "value": 33
+      },
+      {
+        "time": 10,
+        "value": 34
+      },
+      {
+        "time": 12,
+        "value": 36
+      },
+      {
+        "time": 14,
+        "value": 36
+      }
+    ],
+    "citation": "Zanarini MC et al. (2012). Attainment and stability of sustained symptomatic remission and recovery among patients with borderline personality disorder and axis II comparison subjects: a 16-year prospective follow-up study. The American journal of psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22737693/",
+    "locator": "Table 2, borderline group, two-year remission definition.",
+    "limitations": "Single-center inpatient cohort with biennial assessments. The event concerns diagnostic symptoms; functioning was assessed separately.",
+    "event_weight": "affected"
+  },
+  {
+    "id": "grilo-schizotypal-criteria",
+    "model_ids": [
+      "schizotypal_personality_disorder_siibra_scaffold.py"
+    ],
+    "title": "CLPS · diagnostic criteria over two years",
+    "phase": "recovery",
+    "population": "78 participants in the schizotypal personality disorder group with complete assessments through month 24.",
+    "outcome": "Mean proportion of this diagnosis’s DSM-IV criteria met across the group.",
+    "time_origin": "Baseline diagnostic interview",
+    "time_unit": "months",
+    "value_unit": "proportion of criteria met",
+    "points": [
+      {
+        "time": 0,
+        "value": 0.64
+      },
+      {
+        "time": 6,
+        "value": 0.53
+      },
+      {
+        "time": 12,
+        "value": 0.46
+      },
+      {
+        "time": 24,
+        "value": 0.39
+      }
+    ],
+    "citation": "Grilo CM et al. (2004). Two-year stability and change of schizotypal, borderline, avoidant, and obsessive-compulsive personality disorders. Journal of consulting and clinical psychology.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15482035/",
+    "locator": "Table 1, Proportion of Criteria Met by Personality Disorder Group and Time, mean columns.",
+    "limitations": "Baseline used the DIPD-IV; later visits rated the preceding month on the follow-along instrument. A mean proportion of criteria does not give a remission rate."
+  },
+  {
+    "id": "grilo-borderline-criteria",
+    "model_ids": [
+      "Borderline-Personality-Disorder.py"
+    ],
+    "title": "CLPS · diagnostic criteria over two years",
+    "phase": "recovery",
+    "population": "154 participants in the borderline personality disorder group with complete assessments through month 24.",
+    "outcome": "Mean proportion of this diagnosis’s DSM-IV criteria met across the group.",
+    "time_origin": "Baseline diagnostic interview",
+    "time_unit": "months",
+    "value_unit": "proportion of criteria met",
+    "points": [
+      {
+        "time": 0,
+        "value": 0.76
+      },
+      {
+        "time": 6,
+        "value": 0.54
+      },
+      {
+        "time": 12,
+        "value": 0.46
+      },
+      {
+        "time": 24,
+        "value": 0.43
+      }
+    ],
+    "citation": "Grilo CM et al. (2004). Two-year stability and change of schizotypal, borderline, avoidant, and obsessive-compulsive personality disorders. Journal of consulting and clinical psychology.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15482035/",
+    "locator": "Table 1, Proportion of Criteria Met by Personality Disorder Group and Time, mean columns.",
+    "limitations": "Baseline used the DIPD-IV; later visits rated the preceding month on the follow-along instrument. A mean proportion of criteria does not give a remission rate."
+  },
+  {
+    "id": "grilo-avoidant-criteria",
+    "model_ids": [
+      "Avoidant-Personality-Disorder.py"
+    ],
+    "title": "CLPS · diagnostic criteria over two years",
+    "phase": "recovery",
+    "population": "131 participants in the avoidant personality disorder group with complete assessments through month 24.",
+    "outcome": "Mean proportion of this diagnosis’s DSM-IV criteria met across the group.",
+    "time_origin": "Baseline diagnostic interview",
+    "time_unit": "months",
+    "value_unit": "proportion of criteria met",
+    "points": [
+      {
+        "time": 0,
+        "value": 0.77
+      },
+      {
+        "time": 6,
+        "value": 0.61
+      },
+      {
+        "time": 12,
+        "value": 0.58
+      },
+      {
+        "time": 24,
+        "value": 0.48
+      }
+    ],
+    "citation": "Grilo CM et al. (2004). Two-year stability and change of schizotypal, borderline, avoidant, and obsessive-compulsive personality disorders. Journal of consulting and clinical psychology.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15482035/",
+    "locator": "Table 1, Proportion of Criteria Met by Personality Disorder Group and Time, mean columns.",
+    "limitations": "Baseline used the DIPD-IV; later visits rated the preceding month on the follow-along instrument. A mean proportion of criteria does not give a remission rate."
+  },
+  {
+    "id": "grilo-ocpd-criteria",
+    "model_ids": [
+      "obsessive_compulsive_personality_disorder_model.py"
+    ],
+    "title": "CLPS · diagnostic criteria over two years",
+    "phase": "recovery",
+    "population": "136 participants in the obsessive-compulsive personality disorder group with complete assessments through month 24.",
+    "outcome": "Mean proportion of this diagnosis’s DSM-IV criteria met across the group.",
+    "time_origin": "Baseline diagnostic interview",
+    "time_unit": "months",
+    "value_unit": "proportion of criteria met",
+    "points": [
+      {
+        "time": 0,
+        "value": 0.65
+      },
+      {
+        "time": 6,
+        "value": 0.5
+      },
+      {
+        "time": 12,
+        "value": 0.43
+      },
+      {
+        "time": 24,
+        "value": 0.36
+      }
+    ],
+    "citation": "Grilo CM et al. (2004). Two-year stability and change of schizotypal, borderline, avoidant, and obsessive-compulsive personality disorders. Journal of consulting and clinical psychology.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15482035/",
+    "locator": "Table 1, Proportion of Criteria Met by Personality Disorder Group and Time, mean columns.",
+    "limitations": "Baseline used the DIPD-IV; later visits rated the preceding month on the follow-along instrument. A mean proportion of criteria does not give a remission rate."
+  },
+  {
+    "id": "vater-npd-followup",
+    "model_ids": [
+      "narcissistic_personality_disorder_siibra_model.py"
+    ],
+    "title": "Two-year diagnostic reassessment",
+    "phase": "recovery",
+    "population": "40 of 96 initially diagnosed patients with narcissistic personality disorder who completed two-year reassessment.",
+    "outcome": "Percentage of reassessed patients who no longer met the categorical diagnosis.",
+    "time_origin": "Initial diagnostic assessment",
+    "time_unit": "years",
+    "value_unit": "% in diagnostic remission",
+    "points": [
+      {
+        "time": 2,
+        "value": 53
+      }
+    ],
+    "citation": "Vater A et al. (2014). Stability of narcissistic personality disorder: tracking categorical and dimensional rating systems over a two-year period. Personality disorders.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24512458/",
+    "locator": "Abstract, two-year follow-up results.",
+    "limitations": "More than half of the original sample did not participate in follow-up. Dimensional trait scores were a separate outcome."
+  },
+  {
+    "id": "rauch-ptsd-sertraline",
+    "model_ids": [
+      "PosttraumaticStressDisorderModel.py"
+    ],
+    "title": "Combat PTSD · sertraline with enhanced medication management",
+    "phase": "recovery",
+    "population": "Service members and veterans with combat-related PTSD in the sertraline with enhanced medication management arm of the modified trial analysis (n = 71 at baseline).",
+    "outcome": "Unadjusted observed mean on the Clinician-Administered PTSD Scale for DSM-IV. Higher scores indicate more severe symptoms.",
+    "time_origin": "Trial baseline",
+    "time_unit": "weeks",
+    "value_unit": "CAPS-IV points",
+    "points": [
+      {
+        "time": 0,
+        "value": 75.5
+      },
+      {
+        "time": 6,
+        "value": 54.9
+      },
+      {
+        "time": 12,
+        "value": 47.4
+      },
+      {
+        "time": 24,
+        "value": 41.7
+      }
+    ],
+    "citation": "Rauch SAM et al. (2019). Efficacy of Prolonged Exposure Therapy, Sertraline Hydrochloride, and Their Combination Among Combat Veterans With Posttraumatic Stress Disorder: A Randomized Clinical Trial. JAMA psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30516797/",
+    "locator": "Table 2, Total CAPS score, weeks 0, 6, 12 and 24.",
+    "limitations": "Participants with available scores differed across visits. Between-arm comparisons require the trial’s adjusted analysis."
+  },
+  {
+    "id": "rauch-ptsd-pe-placebo",
+    "model_ids": [
+      "PosttraumaticStressDisorderModel.py"
+    ],
+    "title": "Combat PTSD · prolonged exposure plus placebo",
+    "phase": "recovery",
+    "population": "Service members and veterans with combat-related PTSD in the prolonged exposure plus placebo arm of the modified trial analysis (n = 67 at baseline).",
+    "outcome": "Unadjusted observed mean on the Clinician-Administered PTSD Scale for DSM-IV. Higher scores indicate more severe symptoms.",
+    "time_origin": "Trial baseline",
+    "time_unit": "weeks",
+    "value_unit": "CAPS-IV points",
+    "points": [
+      {
+        "time": 0,
+        "value": 80.9
+      },
+      {
+        "time": 6,
+        "value": 66.9
+      },
+      {
+        "time": 12,
+        "value": 52.9
+      },
+      {
+        "time": 24,
+        "value": 51.5
+      }
+    ],
+    "citation": "Rauch SAM et al. (2019). Efficacy of Prolonged Exposure Therapy, Sertraline Hydrochloride, and Their Combination Among Combat Veterans With Posttraumatic Stress Disorder: A Randomized Clinical Trial. JAMA psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30516797/",
+    "locator": "Table 2, Total CAPS score, weeks 0, 6, 12 and 24.",
+    "limitations": "Participants with available scores differed across visits. Between-arm comparisons require the trial’s adjusted analysis."
+  },
+  {
+    "id": "rauch-ptsd-pe-sertraline",
+    "model_ids": [
+      "PosttraumaticStressDisorderModel.py"
+    ],
+    "title": "Combat PTSD · prolonged exposure plus sertraline",
+    "phase": "recovery",
+    "population": "Service members and veterans with combat-related PTSD in the prolonged exposure plus sertraline arm of the modified trial analysis (n = 69 at baseline).",
+    "outcome": "Unadjusted observed mean on the Clinician-Administered PTSD Scale for DSM-IV. Higher scores indicate more severe symptoms.",
+    "time_origin": "Trial baseline",
+    "time_unit": "weeks",
+    "value_unit": "CAPS-IV points",
+    "points": [
+      {
+        "time": 0,
+        "value": 76
+      },
+      {
+        "time": 6,
+        "value": 60.6
+      },
+      {
+        "time": 12,
+        "value": 47.3
+      },
+      {
+        "time": 24,
+        "value": 43.3
+      }
+    ],
+    "citation": "Rauch SAM et al. (2019). Efficacy of Prolonged Exposure Therapy, Sertraline Hydrochloride, and Their Combination Among Combat Veterans With Posttraumatic Stress Disorder: A Randomized Clinical Trial. JAMA psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30516797/",
+    "locator": "Table 2, Total CAPS score, weeks 0, 6, 12 and 24.",
+    "limitations": "Participants with available scores differed across visits. Between-arm comparisons require the trial’s adjusted analysis."
+  },
+  {
+    "id": "rosner-grief-cbt",
+    "model_ids": [
+      "prolonged_grief_disorder_model.py"
+    ],
+    "title": "Grief severity · grief-focused cognitive behavioral therapy",
+    "phase": "recovery",
+    "population": "106 adults randomized to grief-focused cognitive behavioral therapy at German university outpatient clinics.",
+    "outcome": "Observed mean severity on the Prolonged Grief Disorder 13 interview. Higher values indicate more severe grief symptoms.",
+    "time_origin": "Randomization",
+    "time_unit": "months",
+    "value_unit": "PG-13 severity points",
+    "points": [
+      {
+        "time": 0,
+        "value": 43.21
+      },
+      {
+        "time": 6,
+        "value": 27.75
+      },
+      {
+        "time": 12,
+        "value": 27.78
+      }
+    ],
+    "citation": "Rosner R et al. (2025). Grief-Specific Cognitive Behavioral Therapy vs Present-Centered Therapy: A Randomized Clinical Trial. JAMA psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39535125/",
+    "locator": "Table 2, Primary outcome (PG-13 severity), unadjusted arm means; six-month posttreatment and twelve-month follow-up.",
+    "limitations": "Available observations vary by visit. Eligibility used the PG-13 research interview, which preceded current diagnostic criteria."
+  },
+  {
+    "id": "rosner-grief-pct",
+    "model_ids": [
+      "prolonged_grief_disorder_model.py"
+    ],
+    "title": "Grief severity · present-centered therapy",
+    "phase": "recovery",
+    "population": "106 adults randomized to present-centered therapy at German university outpatient clinics.",
+    "outcome": "Observed mean severity on the Prolonged Grief Disorder 13 interview. Higher values indicate more severe grief symptoms.",
+    "time_origin": "Randomization",
+    "time_unit": "months",
+    "value_unit": "PG-13 severity points",
+    "points": [
+      {
+        "time": 0,
+        "value": 43.6
+      },
+      {
+        "time": 6,
+        "value": 31.54
+      },
+      {
+        "time": 12,
+        "value": 31.32
+      }
+    ],
+    "citation": "Rosner R et al. (2025). Grief-Specific Cognitive Behavioral Therapy vs Present-Centered Therapy: A Randomized Clinical Trial. JAMA psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39535125/",
+    "locator": "Table 2, Primary outcome (PG-13 severity), unadjusted arm means; six-month posttreatment and twelve-month follow-up.",
+    "limitations": "Available observations vary by visit. Eligibility used the PG-13 research interview, which preceded current diagnostic criteria."
+  },
+  {
+    "id": "steketee-hoarding-cbt",
+    "model_ids": [
+      "HoardingDisorderModel.py"
+    ],
+    "title": "Hoarding severity · individual CBT",
+    "phase": "recovery",
+    "population": "23 adults with clinically significant primary hoarding assigned to individual CBT.",
+    "outcome": "Mean Saving Inventory–Revised (SI-R) total score. Higher scores indicate more severe hoarding.",
+    "time_origin": "Randomization",
+    "time_unit": "weeks",
+    "value_unit": "SI-R points",
+    "points": [
+      {
+        "time": 0,
+        "value": 63.42
+      },
+      {
+        "time": 12,
+        "value": 53.73
+      }
+    ],
+    "citation": "Steketee G et al. (2010). Waitlist-controlled trial of cognitive behavior therapy for hoarding disorder. Depression and anxiety.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20336804/",
+    "locator": "Table 2, SI-R Total, CBT and WL intent-to-treat rows.",
+    "limitations": "Participants were identified before the DSM-5 hoarding disorder diagnosis. Missing endpoint values were handled in the trial analysis."
+  },
+  {
+    "id": "steketee-hoarding-waitlist",
+    "model_ids": [
+      "HoardingDisorderModel.py"
+    ],
+    "title": "Hoarding severity · waitlist",
+    "phase": "recovery",
+    "population": "23 adults with clinically significant primary hoarding assigned to waitlist.",
+    "outcome": "Mean Saving Inventory–Revised (SI-R) total score. Higher scores indicate more severe hoarding.",
+    "time_origin": "Randomization",
+    "time_unit": "weeks",
+    "value_unit": "SI-R points",
+    "points": [
+      {
+        "time": 0,
+        "value": 62.39
+      },
+      {
+        "time": 12,
+        "value": 61.21
+      }
+    ],
+    "citation": "Steketee G et al. (2010). Waitlist-controlled trial of cognitive behavior therapy for hoarding disorder. Depression and anxiety.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20336804/",
+    "locator": "Table 2, SI-R Total, CBT and WL intent-to-treat rows.",
+    "limitations": "Participants were identified before the DSM-5 hoarding disorder diagnosis. Missing endpoint values were handled in the trial analysis."
+  },
+  {
+    "id": "schneider-separation-cbt",
+    "model_ids": [
+      "separation_anxiety_disorder_siibra_model.py"
+    ],
+    "title": "Child separation anxiety · separation anxiety family therapy",
+    "phase": "recovery",
+    "population": "Children aged 8–13 with separation anxiety disorder assigned to separation anxiety family therapy (n = 31).",
+    "outcome": "Intent-to-treat percentage free of a separation anxiety disorder diagnosis at the follow-up visit.",
+    "time_origin": "End of the treatment program",
+    "time_unit": "weeks",
+    "value_unit": "% free of diagnosis",
+    "points": [
+      {
+        "time": 4,
+        "value": 67.7
+      },
+      {
+        "time": 52,
+        "value": 64.5
+      }
+    ],
+    "citation": "Schneider S et al. (2013). The efficacy of a family-based cognitive-behavioral treatment for separation anxiety disorder in children aged 8-13: a randomized comparison with a general anxiety program. Journal of consulting and clinical psychology.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23607501/",
+    "locator": "Abstract, Results, intention-to-treat estimates at four weeks and one year.",
+    "limitations": "The one-year follow-up is shown at its nominal 52 weeks. Values describe visit status; diagnostic status could change between visits."
+  },
+  {
+    "id": "schneider-separation-coping-cat",
+    "model_ids": [
+      "separation_anxiety_disorder_siibra_model.py"
+    ],
+    "title": "Child separation anxiety · Coping Cat",
+    "phase": "recovery",
+    "population": "Children aged 8–13 with separation anxiety disorder assigned to Coping Cat (n = 33).",
+    "outcome": "Intent-to-treat percentage free of a separation anxiety disorder diagnosis at the follow-up visit.",
+    "time_origin": "End of the treatment program",
+    "time_unit": "weeks",
+    "value_unit": "% free of diagnosis",
+    "points": [
+      {
+        "time": 4,
+        "value": 69.7
+      },
+      {
+        "time": 52,
+        "value": 63.6
+      }
+    ],
+    "citation": "Schneider S et al. (2013). The efficacy of a family-based cognitive-behavioral treatment for separation anxiety disorder in children aged 8-13: a randomized comparison with a general anxiety program. Journal of consulting and clinical psychology.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23607501/",
+    "locator": "Abstract, Results, intention-to-treat estimates at four weeks and one year.",
+    "limitations": "The one-year follow-up is shown at its nominal 52 weeks. Values describe visit status; diagnostic status could change between visits."
+  },
+  {
+    "id": "oerbeck-selective-mutism",
+    "model_ids": [
+      "selective_mutism_model.py"
+    ],
+    "title": "School-based CBT · observed speech at school",
+    "phase": "recovery",
+    "population": "Norwegian children treated with school-based CBT for selective mutism, with 30 of 32 participating at long-term follow-up.",
+    "outcome": "Teacher-rated School Speech Questionnaire mean. Higher scores reflect more frequent speech at school.",
+    "time_origin": "Beginning of treatment (nominal visits)",
+    "time_unit": "months",
+    "value_unit": "SSQ mean item score",
+    "points": [
+      {
+        "time": 0,
+        "value": 0.54
+      },
+      {
+        "time": 3,
+        "value": 1.23
+      },
+      {
+        "time": 6,
+        "value": 1.53
+      },
+      {
+        "time": 18,
+        "value": 1.54
+      },
+      {
+        "time": 66,
+        "value": 1.86
+      }
+    ],
+    "citation": "Oerbeck B et al. (2018). Treatment of selective mutism: a 5-year follow-up study. European child & adolescent psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29357099/",
+    "locator": "Table 2, Teacher / SSQ, T1–T5.",
+    "limitations": "Month 6 is the nominal treatment endpoint; 18 and 66 denote one and five years later. Actual treatment duration varied. Long-term follow-up had no control group."
+  },
+  {
+    "id": "aspect-phobia-cbt",
+    "model_ids": [
+      "specific_phobia_model.py"
+    ],
+    "title": "ASPECT · multisession CBT",
+    "phase": "recovery",
+    "population": "Youth aged 7–16 with specific phobia randomized to multisession CBT (134 allocated, 76 assessed on the task).",
+    "outcome": "Mean final step achieved on the Behavioral Avoidance Task in the intention-to-treat analysis. More completed steps indicate greater approach.",
+    "time_origin": "Randomization",
+    "time_unit": "months",
+    "value_unit": "BAT steps",
+    "points": [
+      {
+        "time": 6,
+        "value": 7.1
+      }
+    ],
+    "citation": "Wright B et al. (2023). One session treatment (OST) is equivalent to multi-session cognitive behavioral therapy (CBT) in children with specific phobias (ASPECT): results from a national non-inferiority randomized controlled trial. Journal of child psychology and psychiatry, and allied disciplines.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35915056/",
+    "locator": "Abstract, Results, and Table 1, six-month intention-to-treat analysis.",
+    "limitations": "Substantial missing follow-up task data. Results reflect the specific phobias represented in this pediatric trial."
+  },
+  {
+    "id": "aspect-phobia-single",
+    "model_ids": [
+      "specific_phobia_model.py"
+    ],
+    "title": "ASPECT · one-session treatment",
+    "phase": "recovery",
+    "population": "Youth aged 7–16 with specific phobia randomized to one-session treatment (134 allocated, 73 assessed on the task).",
+    "outcome": "Mean final step achieved on the Behavioral Avoidance Task in the intention-to-treat analysis. More completed steps indicate greater approach.",
+    "time_origin": "Randomization",
+    "time_unit": "months",
+    "value_unit": "BAT steps",
+    "points": [
+      {
+        "time": 6,
+        "value": 7.4
+      }
+    ],
+    "citation": "Wright B et al. (2023). One session treatment (OST) is equivalent to multi-session cognitive behavioral therapy (CBT) in children with specific phobias (ASPECT): results from a national non-inferiority randomized controlled trial. Journal of child psychology and psychiatry, and allied disciplines.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35915056/",
+    "locator": "Abstract, Results, and Table 1, six-month intention-to-treat analysis.",
+    "limitations": "Substantial missing follow-up task data. Results reflect the specific phobias represented in this pediatric trial."
+  },
+  {
+    "id": "simeon-depersonalisation-fluoxetine",
+    "model_ids": [
+      "DepersonalizationDerealizationDisorderModel.py"
+    ],
+    "title": "Depersonalization severity · fluoxetine",
+    "phase": "recovery",
+    "population": "25 adults meeting DSM-IV depersonalization disorder criteria randomized to fluoxetine.",
+    "outcome": "Mean clinician-rated Depersonalization Severity Scale score; higher scores indicate greater severity.",
+    "time_origin": "Randomized trial baseline",
+    "time_unit": "weeks",
+    "value_unit": "DSS points",
+    "points": [
+      {
+        "time": 0,
+        "value": 6.9
+      },
+      {
+        "time": 10,
+        "value": 5.0
+      }
+    ],
+    "citation": "Simeon D et al. (2004). Fluoxetine therapy in depersonalisation disorder: randomised controlled trial. The British journal of psychiatry : the journal of mental science.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15231553/",
+    "locator": "Table 3, DSS row, baseline and endpoint.",
+    "limitations": "Small, ten-week trial. The DSS comparison did not detect a significant between-arm effect."
+  },
+  {
+    "id": "simeon-depersonalisation-placebo",
+    "model_ids": [
+      "DepersonalizationDerealizationDisorderModel.py"
+    ],
+    "title": "Depersonalization severity · placebo",
+    "phase": "recovery",
+    "population": "25 adults meeting DSM-IV depersonalization disorder criteria randomized to placebo.",
+    "outcome": "Mean clinician-rated Depersonalization Severity Scale score; higher scores indicate greater severity.",
+    "time_origin": "Randomized trial baseline",
+    "time_unit": "weeks",
+    "value_unit": "DSS points",
+    "points": [
+      {
+        "time": 0,
+        "value": 7.8
+      },
+      {
+        "time": 10,
+        "value": 6.4
+      }
+    ],
+    "citation": "Simeon D et al. (2004). Fluoxetine therapy in depersonalisation disorder: randomised controlled trial. The British journal of psychiatry : the journal of mental science.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15231553/",
+    "locator": "Table 3, DSS row, baseline and endpoint.",
+    "limitations": "Small, ten-week trial. The DSS comparison did not detect a significant between-arm effect."
+  },
+  {
+    "id": "perepletchikova-dmdd-dbt",
+    "model_ids": [
+      "disruptive_mood_dysregulation_disorder_model.py"
+    ],
+    "title": "Sustained remission · child-adapted dialectical behavior therapy",
+    "phase": "recovery",
+    "population": "21 children aged 7–12 with disruptive mood dysregulation disorder randomized to child-adapted dialectical behavior therapy.",
+    "outcome": "Percentage meeting the study remission criterion, a global CGI-S rating of 3 or less consecutively at weeks 16, 24 and 32.",
+    "time_origin": "Trial baseline",
+    "time_unit": "weeks",
+    "value_unit": "% in sustained remission",
+    "points": [
+      {
+        "time": 32,
+        "value": 52.4
+      }
+    ],
+    "citation": "Perepletchikova F et al. (2017). Randomized Clinical Trial of Dialectical Behavior Therapy for Preadolescent Children With Disruptive Mood Dysregulation Disorder: Feasibility and Outcomes. Journal of the American Academy of Child and Adolescent Psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28942805/",
+    "locator": "Abstract, Results; Methods, Preliminary Efficacy Measures (week 32 endpoint).",
+    "limitations": "Pilot trial with differential dropout and last-observation-carried-forward handling of missing ratings."
+  },
+  {
+    "id": "perepletchikova-dmdd-usual",
+    "model_ids": [
+      "disruptive_mood_dysregulation_disorder_model.py"
+    ],
+    "title": "Sustained remission · treatment as usual",
+    "phase": "recovery",
+    "population": "22 children aged 7–12 with disruptive mood dysregulation disorder randomized to treatment as usual.",
+    "outcome": "Percentage meeting the study remission criterion, a global CGI-S rating of 3 or less consecutively at weeks 16, 24 and 32.",
+    "time_origin": "Trial baseline",
+    "time_unit": "weeks",
+    "value_unit": "% in sustained remission",
+    "points": [
+      {
+        "time": 32,
+        "value": 27.3
+      }
+    ],
+    "citation": "Perepletchikova F et al. (2017). Randomized Clinical Trial of Dialectical Behavior Therapy for Preadolescent Children With Disruptive Mood Dysregulation Disorder: Feasibility and Outcomes. Journal of the American Academy of Child and Adolescent Psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28942805/",
+    "locator": "Abstract, Results; Methods, Preliminary Efficacy Measures (week 32 endpoint).",
+    "limitations": "Pilot trial with differential dropout and last-observation-carried-forward handling of missing ratings."
+  },
+  {
+    "id": "barba-rumination-episodes",
+    "model_ids": [
+      "rumination_disorder_model.py"
+    ],
+    "title": "Biofeedback cohort · daily regurgitations",
+    "phase": "recovery",
+    "population": "28 patients with manometry-confirmed Rome-criteria rumination and no organic cause in a prospective biofeedback study.",
+    "outcome": "Mean number of regurgitation episodes per day reported after biofeedback training.",
+    "time_origin": "Completion of the three biofeedback sessions",
+    "time_unit": "months",
+    "value_unit": "episodes/day",
+    "points": [
+      {
+        "time": 0,
+        "value": 8
+      },
+      {
+        "time": 6,
+        "value": 4
+      }
+    ],
+    "citation": "Barba E et al. (2015). Biofeedback-guided control of abdominothoracic muscular activity reduces regurgitation episodes in patients with rumination. Clinical gastroenterology and hepatology : the official clinical practice journal of the American Gastroenterological Association.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24768808/",
+    "locator": "Abstract, Methods and Results (immediately after training and six months later).",
+    "limitations": "This gastroenterology cohort used Rome criteria and self-reported counts. There was no randomized comparator."
+  },
+  {
+    "id": "barton-pica-resolution",
+    "model_ids": [
+      "PicaModel.py"
+    ],
+    "title": "Iron-deficiency cohort · pica resolution",
+    "phase": "recovery",
+    "population": "118 nonpregnant adult outpatients with iron deficiency or depletion who reported pica, mostly ice eating.",
+    "outcome": "All 118 patients reported resolution of their pica within three weeks of their first intravenous iron infusion.",
+    "time_origin": "First intravenous iron dextran infusion",
+    "time_unit": "weeks",
+    "value_unit": "% reporting resolution",
+    "points": [
+      {
+        "time": 3,
+        "value": 100
+      }
+    ],
+    "citation": "Barton JC et al. (2010). Pica associated with iron deficiency or depletion: clinical and laboratory correlates in 262 non-pregnant adult outpatients. BMC blood disorders.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21176208/",
+    "locator": "Results, Pica, final sentence on resolution after the first infusion.",
+    "limitations": "Retrospective clinical records; the operational definition included unusual foods. Applies only to this iron-deficient clinical subgroup."
+  },
+  {
+    "id": "steinberg-pmdd-response",
+    "model_ids": [
+      "premenstrual_dysphoric_disorder_model.py"
+    ],
+    "title": "PMDD · time to symptom response",
+    "phase": "recovery",
+    "population": "12 women with prospectively confirmed DSM-IV PMDD starting open-label luteal-phase fluoxetine.",
+    "outcome": "Time to a 50% decrease on the Premenstrual Tension Syndrome rating relative to symptomatic baseline.",
+    "time_origin": "Initiation of fluoxetine",
+    "time_unit": "days",
+    "value_unit": "time to response",
+    "points": [],
+    "citation": "Steinberg EM et al. (2012). Rapid response to fluoxetine in women with premenstrual dysphoric disorder. Depression and anxiety.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22565858/",
+    "locator": "Results, Change in Symptoms on the Daily PMTS Ratings, time to 50% reduction.",
+    "limitations": "Small open-label treated cohort; the comparison group did not complete daily PMTS ratings.",
+    "windows": [
+      {
+        "label": "Observed response-time range",
+        "start": 1,
+        "end": 6
+      },
+      {
+        "label": "Median time to response",
+        "start": 2,
+        "end": 2
+      }
+    ]
+  },
+  {
+    "id": "harrison-fugue-duration",
+    "model_ids": [
+      "Dissociative-Amnesia.py"
+    ],
+    "title": "Fugue subgroup · episode duration",
+    "phase": "recovery",
+    "population": "16 patients in the psychogenic fugue subgroup of a 53-case dissociative amnesia series.",
+    "outcome": "Duration of the initial fugue episode (reported range 2 hours to 21 days).",
+    "time_origin": "Onset of the initial fugue episode",
+    "time_unit": "hours",
+    "value_unit": "episode duration",
+    "points": [],
+    "citation": "Harrison NA et al. (2017). Psychogenic amnesia: syndromes, outcome, and patterns of retrograde amnesia. Brain : a journal of neurology.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29050391/",
+    "locator": "Table 1, Fugue row, Duration of fugue.",
+    "limitations": "Some residual memory gaps persisted. This range concerns fugue episodes in a specialist retrospective series.",
+    "windows": [
+      {
+        "label": "Recorded duration of fugue",
+        "start": 2,
+        "end": 504
+      }
+    ]
+  },
+  {
+    "id": "akiskal-cyclothymia-followup",
+    "model_ids": [
+      "Cyclothymic-Disorder.py"
+    ],
+    "title": "Cyclothymia · progression during follow-up",
+    "phase": "progression",
+    "population": "46 outpatient cyclothymic probands in a prospective study conducted before modern DSM criteria.",
+    "outcome": "35% developed a full hypomanic, manic or depressive episode during drug-free follow-up. The study gives a range of observation lengths.",
+    "time_origin": "Study entry",
+    "time_unit": "years",
+    "value_unit": "follow-up duration",
+    "points": [],
+    "citation": "Akiskal HS et al. (1977). Cyclothymic disorder: validating criteria for inclusion in the bipolar affective group. The American journal of psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/910973/",
+    "locator": "Abstract, first and third sentences.",
+    "limitations": "The 2–3 years describe how long participants were followed; the study does not place individual episode onsets inside that interval.",
+    "windows": [
+      {
+        "label": "Length of follow-up across participants",
+        "start": 2,
+        "end": 3
+      }
+    ]
+  },
+  {
+    "id": "black-aspd-followup",
+    "model_ids": [
+      "Antisocial-Personality-Disorder.py"
+    ],
+    "title": "Iowa cohort · long-term follow-up",
+    "phase": "recovery",
+    "population": "45 globally rated men from a historical cohort of 71 admitted for antisocial personality disorder.",
+    "outcome": "At follow-up 12 of 45 (26.6%) were rated remitted. The mean follow-up was 29 years, with a range of 16–45 years.",
+    "time_origin": "Hospital discharge",
+    "time_unit": "years",
+    "value_unit": "follow-up duration",
+    "points": [],
+    "citation": "Black DW et al. (1995). A 16- to 45-year follow-up of 71 men with antisocial personality disorder. Comprehensive psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7758299/",
+    "locator": "Abstract, follow-up period and global ratings.",
+    "limitations": "Selected male inpatients admitted in 1945–1970. Timing of individual remissions was not established.",
+    "windows": [
+      {
+        "label": "Observed follow-up interval to global outcome rating",
+        "start": 16,
+        "end": 45
+      }
+    ]
+  },
+  {
+    "id": "lorenz-adjustment-persistence",
+    "model_ids": [
+      "adjustment-disorder.py"
+    ],
+    "title": "Job loss cohort · persistent adjustment disorder",
+    "phase": "recovery",
+    "population": "23 adults meeting the full ICD-11 adjustment disorder definition at their first interview after job loss.",
+    "outcome": "Percentage of initially diagnosed participants who still met adjustment disorder criteria six months later (7 of 23).",
+    "time_origin": "First interview, on average 3.4 months after the last day at work",
+    "time_unit": "months",
+    "value_unit": "% still meeting criteria",
+    "points": [
+      {
+        "time": 6,
+        "value": 30
+      }
+    ],
+    "citation": "Lorenz L et al. (2020). The 12-Month Course of ICD-11 Adjustment Disorder in the Context of Involuntary Job Loss. Clinical psychology in Europe.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36398147/",
+    "locator": "Discussion, six-month persistence in 7 of the original 23 cases; Highlights.",
+    "limitations": "The selected job-loss cohort used ICD-11 interviews. Continued job loss and additional stressors could affect persistence."
+  },
+  {
+    "id": "gleason-rad-prevalence",
+    "model_ids": [
+      "reactive_attachment_disorder_model.py"
+    ],
+    "title": "Bucharest cohort · diagnostic prevalence by age",
+    "phase": "progression",
+    "population": "Previously institutionalized Romanian children in a foster-care trial, pooled across placements at each visit.",
+    "outcome": "Percentage meeting research diagnostic criteria for emotionally withdrawn/inhibited reactive attachment disorder at the indicated child age (4/123, 2/125 and 5/122, respectively).",
+    "time_origin": "Birth (attained age at each diagnostic evaluation)",
+    "time_unit": "months",
+    "value_unit": "% meeting diagnostic criteria",
+    "points": [
+      {
+        "time": 30,
+        "value": 3.3
+      },
+      {
+        "time": 42,
+        "value": 1.6
+      },
+      {
+        "time": 54,
+        "value": 4.1
+      }
+    ],
+    "citation": "Gleason MM et al. (2011). Validity of evidence-derived criteria for reactive attachment disorder: indiscriminately social/disinhibited and emotionally withdrawn/inhibited types. Journal of the American Academy of Child and Adolescent Psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21334562/",
+    "locator": "Abstract, Results, age-specific categorical diagnoses from caregiver interviews.",
+    "limitations": "Different numbers were assessed at each age. The points are prevalence among exposed children; rates of individual remission or new onset cannot be determined from them. Terms predate DSM-5."
+  },
+  {
+    "id": "gleason-dsed-prevalence",
+    "model_ids": [
+      "disinhibited_social_engagement_disorder_model.py"
+    ],
+    "title": "Bucharest cohort · diagnostic prevalence by age",
+    "phase": "progression",
+    "population": "Previously institutionalized Romanian children in a foster-care trial, pooled across placements at each visit.",
+    "outcome": "Percentage meeting research diagnostic criteria for indiscriminately social/disinhibited reactive attachment disorder at the indicated child age (22/122, 22/122 and 22/125, respectively).",
+    "time_origin": "Birth (attained age at each diagnostic evaluation)",
+    "time_unit": "months",
+    "value_unit": "% meeting diagnostic criteria",
+    "points": [
+      {
+        "time": 30,
+        "value": 17.9
+      },
+      {
+        "time": 42,
+        "value": 18.0
+      },
+      {
+        "time": 54,
+        "value": 17.6
+      }
+    ],
+    "citation": "Gleason MM et al. (2011). Validity of evidence-derived criteria for reactive attachment disorder: indiscriminately social/disinhibited and emotionally withdrawn/inhibited types. Journal of the American Academy of Child and Adolescent Psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21334562/",
+    "locator": "Abstract, Results, age-specific categorical diagnoses from caregiver interviews.",
+    "limitations": "Different numbers were assessed at each age. The points are prevalence among exposed children; rates of individual remission or new onset cannot be determined from them. Terms predate DSM-5."
+  },
+  {
+    "id": "dhuart-paranoid-stability",
+    "model_ids": [
+      "paranoid_personality_disorder_siibra_scaffold.py"
+    ],
+    "title": "Swiss diagnostic follow-up · 3 initial cases",
+    "phase": "recovery",
+    "population": "The 3 Swiss participants who met paranoid personality disorder criteria as adolescents, from a cohort with residential child-welfare or juvenile-justice placements.",
+    "outcome": "Number of these same 3 participants meeting the same SCID-II DSM-IV-TR categorical diagnosis as young adults.",
+    "time_origin": "Adolescent diagnostic interview; nominal ten-year follow-up",
+    "time_unit": "years",
+    "value_unit": "participants with diagnosis",
+    "points": [
+      {
+        "time": 0,
+        "value": 3
+      },
+      {
+        "time": 10,
+        "value": 0
+      }
+    ],
+    "citation": "d'Huart D et al. (2022). Prevalence and 10-Year Stability of Personality Disorders From Adolescence to Young Adulthood in a High-Risk Sample. Frontiers in psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35401274/",
+    "locator": "Table 3, baseline paranoid diagnosis; Table 4, paranoid row, present at both interviews (enduring cases).",
+    "limitations": "Very small diagnosed subgroup. Only two interviews were available and the counts cannot establish when or whether a sustained remission occurred."
+  },
+  {
+    "id": "dhuart-schizoid-stability",
+    "model_ids": [
+      "schizoid_personality_disorder_model.py"
+    ],
+    "title": "Swiss diagnostic follow-up · 3 initial cases",
+    "phase": "recovery",
+    "population": "The 3 Swiss participants who met schizoid personality disorder criteria as adolescents, from a cohort with residential child-welfare or juvenile-justice placements.",
+    "outcome": "Number of these same 3 participants meeting the same SCID-II DSM-IV-TR categorical diagnosis as young adults.",
+    "time_origin": "Adolescent diagnostic interview; nominal ten-year follow-up",
+    "time_unit": "years",
+    "value_unit": "participants with diagnosis",
+    "points": [
+      {
+        "time": 0,
+        "value": 3
+      },
+      {
+        "time": 10,
+        "value": 2
+      }
+    ],
+    "citation": "d'Huart D et al. (2022). Prevalence and 10-Year Stability of Personality Disorders From Adolescence to Young Adulthood in a High-Risk Sample. Frontiers in psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35401274/",
+    "locator": "Table 3, baseline schizoid diagnosis; Table 4, schizoid row, present at both interviews (enduring cases).",
+    "limitations": "Very small diagnosed subgroup. Only two interviews were available and the counts cannot establish when or whether a sustained remission occurred."
+  },
+  {
+    "id": "dhuart-histrionic-stability",
+    "model_ids": [
+      "histrionic_personality_disorder_model.py"
+    ],
+    "title": "Swiss diagnostic follow-up · 2 initial cases",
+    "phase": "recovery",
+    "population": "The 2 Swiss participants who met histrionic personality disorder criteria as adolescents, from a cohort with residential child-welfare or juvenile-justice placements.",
+    "outcome": "Number of these same 2 participants meeting the same SCID-II DSM-IV-TR categorical diagnosis as young adults.",
+    "time_origin": "Adolescent diagnostic interview; nominal ten-year follow-up",
+    "time_unit": "years",
+    "value_unit": "participants with diagnosis",
+    "points": [
+      {
+        "time": 0,
+        "value": 2
+      },
+      {
+        "time": 10,
+        "value": 0
+      }
+    ],
+    "citation": "d'Huart D et al. (2022). Prevalence and 10-Year Stability of Personality Disorders From Adolescence to Young Adulthood in a High-Risk Sample. Frontiers in psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35401274/",
+    "locator": "Table 3, baseline histrionic diagnosis; Table 4, histrionic row, present at both interviews (enduring cases).",
+    "limitations": "Very small diagnosed subgroup. Only two interviews were available and the counts cannot establish when or whether a sustained remission occurred."
+  },
+  {
+    "id": "ramirez-dpd-followup",
+    "model_ids": [
+      "dependent_personality_disorder_model.py"
+    ],
+    "title": "Five-person treatment study · remission at follow-up",
+    "phase": "recovery",
+    "population": "Five participants with a primary dependent personality disorder diagnosis treated with eight sessions of acceptance and commitment therapy focused on repetitive negative thinking.",
+    "outcome": "Number of the same five participants in diagnostic remission immediately after treatment and at two-month follow-up.",
+    "time_origin": "Completion of the treatment program",
+    "time_unit": "months",
+    "value_unit": "participants in remission",
+    "points": [
+      {
+        "time": 0,
+        "value": 5
+      },
+      {
+        "time": 2,
+        "value": 5
+      }
+    ],
+    "citation": "Ramírez-Núñez LM et al. (2026). Preliminary efficacy and processes of change of RNT-focused ACT intervention in dependent personality disorder. Journal of Contextual Behavioral Science.",
+    "url": "https://doi.org/10.1016/j.jcbs.2026.101039",
+    "locator": "Abstract, diagnostic status at posttreatment and two-month follow-up.",
+    "limitations": "Small multiple-baseline study. Individual follow-up trajectories and population remission rates cannot be inferred from these counts."
+  },
+  {
+    "id": "jorge-secondary-mania",
+    "model_ids": [
+      "Bipolar-and-Related-Disorder-Due-to-Another-Medical-Condition.py"
+    ],
+    "title": "After closed-head injury · secondary mania",
+    "phase": "progression",
+    "population": "66 consecutive patients evaluated after closed-head injury, with hospital, three-, six- and twelve-month psychiatric assessments.",
+    "outcome": "Percentage meeting diagnostic criteria for secondary mania at some point during the first post-injury year (6 of 66).",
+    "time_origin": "Traumatic brain injury",
+    "time_unit": "months",
+    "value_unit": "% with secondary mania",
+    "points": [
+      {
+        "time": 12,
+        "value": 9
+      }
+    ],
+    "citation": "Jorge RE et al. (1993). Secondary mania following traumatic brain injury. The American journal of psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8494069/",
+    "locator": "Abstract, Methods and Results.",
+    "limitations": "Only six cases occurred. This estimate applies to the brain-injury cohort and this particular form of secondary bipolar presentation.",
+    "event_weight": "affected"
+  },
+  {
+    "id": "jorge-secondary-depression",
+    "model_ids": [
+      "depressive_disorder_due_to_another_medical_condition_model.py"
+    ],
+    "title": "After brain injury · major depressive features",
+    "phase": "progression",
+    "population": "91 adults with a traumatic brain injury evaluated in a prospective study.",
+    "outcome": "Percentage diagnosed during the first year with DSM-IV mood disorder due to traumatic brain injury with major depressive features (30 of 91).",
+    "time_origin": "Traumatic brain injury",
+    "time_unit": "months",
+    "value_unit": "% with major depressive features",
+    "points": [
+      {
+        "time": 12,
+        "value": 33
+      }
+    ],
+    "citation": "Jorge RE et al. (2004). Major depression following traumatic brain injury. Archives of general psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14706943/",
+    "locator": "Results, Frequency and Clinical Correlates of Mood Disorders, DSM-IV subtype counts.",
+    "limitations": "The study specifically attributed the mood disorder to brain injury. Other medical causes and nonmajor depressive presentations were not part of this subgroup.",
+    "event_weight": "affected"
+  },
+  {
+    "id": "max-personality-change-injury",
+    "model_ids": [
+      "personality_change_due_to_another_medical_condition_model.py"
+    ],
+    "title": "Childhood brain injury · new personality change",
+    "phase": "progression",
+    "population": "177 children aged 5–14 enrolled consecutively across five trauma centers after traumatic brain injury.",
+    "outcome": "Percentage with personality change due to brain injury during the first six months as assessed by semistructured interviews.",
+    "time_origin": "Traumatic brain injury",
+    "time_unit": "months",
+    "value_unit": "% with personality change",
+    "points": [
+      {
+        "time": 6,
+        "value": 22
+      }
+    ],
+    "citation": "Max JE et al. (2005). Predictors of personality change due to traumatic brain injury in children and adolescents in the first six months after injury. Journal of the American Academy of Child and Adolescent Psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15843765/",
+    "locator": "Abstract, Methods and Results, six-month assessment.",
+    "limitations": "This diagnostic finding concerns pediatric traumatic brain injury and does not characterize personality changes of other medical causes.",
+    "event_weight": "affected"
+  },
+  {
+    "id": "asbahr-chorea-ocd",
+    "model_ids": [
+      "ObsessiveCompulsiveRelatedDisorderDueToAnotherMedicalConditionModel.py"
+    ],
+    "title": "Sydenham chorea · OCD diagnosis",
+    "phase": "progression",
+    "population": "30 children and adolescents with rheumatic fever and Sydenham chorea assessed three times over six months.",
+    "outcome": "Percentage diagnosed with obsessive-compulsive disorder during observation in the chorea subgroup (5 of 30).",
+    "time_origin": "Onset of rheumatic fever",
+    "time_unit": "months",
+    "value_unit": "% diagnosed with OCD",
+    "points": [
+      {
+        "time": 6,
+        "value": 16.7
+      }
+    ],
+    "citation": "Asbahr FR et al. (1998). Obsessive-compulsive and related symptoms in children and adolescents with rheumatic fever with and without chorea: a prospective 6-month study. The American journal of psychiatry.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9699708/",
+    "locator": "Abstract, Methods and Results, five diagnosed OCD cases among the 30 patients with chorea.",
+    "limitations": "The study showed an association with chorea. It did not establish individual causation or separate the timing of each OCD diagnosis. Seventy percent had symptoms, a broader endpoint."
+  },
+  {
+    "id": "wittchen-agoraphobia-followup",
+    "model_ids": [
+      "Agoraphobia.py"
+    ],
+    "title": "Agoraphobia without panic · repeat diagnosis",
+    "phase": "progression",
+    "population": "58 participants aged 14–24 with agoraphobia without panic attacks at baseline in a German community diagnostic study; 53 eligible for prospective analysis.",
+    "outcome": "Weighted percentage with an agoraphobia diagnosis at any of three follow-up assessments during the ten-year study.",
+    "time_origin": "Baseline diagnostic interview",
+    "time_unit": "years",
+    "value_unit": "% with follow-up diagnosis",
+    "points": [
+      {
+        "time": 10,
+        "value": 18.3
+      }
+    ],
+    "citation": "Wittchen HU et al. (2008). Agoraphobia and panic. Prospective-longitudinal relations suggest a rethinking of diagnostic concepts. Psychotherapy and psychosomatics.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18277061/",
+    "locator": "Table 2, AG without PA baseline row, follow-up status AG, weighted yes column.",
+    "limitations": "Baseline status and follow-up were assessed by structured interview. This is a period measure over available follow-ups; it includes neither a known date of onset nor a requirement for continuous illness."
+  },
+  {
+    "id": "vayisoglu-exhibitionistic-followup",
+    "model_ids": [
+      "exhibitionistic_disorder_model.py"
+    ],
+    "title": "Self-reported change in urges · single case",
+    "phase": "recovery",
+    "population": "One adult outpatient with a clinical diagnosis of exhibitionistic disorder.",
+    "outcome": "The patient reported a decrease in the frequency and intensity of disorder-related urges at month one.",
+    "time_origin": "Start of the new treatment course",
+    "time_unit": "months",
+    "value_unit": "reported observation window",
+    "points": [],
+    "windows": [
+      {
+        "label": "Patient reported a decrease in urges",
+        "start": 1,
+        "end": 1
+      }
+    ],
+    "citation": "Vayısoğlu S (2023). Symptoms of exhibitionism that regress with bupropion: A case report. Frontiers in Psychiatry.",
+    "url": "https://doi.org/10.3389/fpsyt.2022.1079863",
+    "locator": "Case presentation, one-month follow-up.",
+    "limitations": "One uncontrolled, self-reported observation. The paper gives no numeric symptom score at this visit."
+  },
+  {
+    "id": "arafat-voyeuristic-followup",
+    "model_ids": [
+      "voyeuristic_disorder_model.py"
+    ],
+    "title": "Patient-reported behavior at one month · single case",
+    "phase": "recovery",
+    "population": "One adult who sought treatment for voyeuristic disorder in Bangladesh.",
+    "outcome": "At one month the patient reported no voyeuristic behavior during the treatment period.",
+    "time_origin": "Start of outpatient treatment",
+    "time_unit": "months",
+    "value_unit": "reported observation window",
+    "points": [],
+    "windows": [
+      {
+        "label": "Interval covered by the one-month patient report",
+        "start": 0,
+        "end": 1
+      }
+    ],
+    "citation": "Arafat SMY, Hossain S (2026). Mental Help Seeking for Voyeuristic Disorder After 25 Years in Bangladesh: A Case Report. Journal of Psychosexual Health.",
+    "url": "https://doi.org/10.1177/26318318261422808",
+    "locator": "Case description, one-month follow-up.",
+    "limitations": "Self-report from one person over a single month. The study provides no estimate of sustained remission or treatment efficacy."
+  },
+  {
+    "id": "wongsarver-fetishism-followup",
+    "model_ids": [
+      "fetishistic_disorder_model.py"
+    ],
+    "title": "Diagnostic status after treatment · single case",
+    "phase": "recovery",
+    "population": "One adult veteran treated for diagnosed fetishism with associated functional impairment.",
+    "outcome": "The patient no longer met the authors’ diagnostic criteria at treatment completion and at the one-month follow-up.",
+    "time_origin": "Completion of treatment",
+    "time_unit": "months",
+    "value_unit": "reported observation window",
+    "points": [],
+    "windows": [
+      {
+        "label": "Diagnostic criteria no longer met at treatment completion",
+        "start": 0,
+        "end": 0
+      },
+      {
+        "label": "Diagnostic criteria still unmet at follow-up",
+        "start": 1,
+        "end": 1
+      }
+    ],
+    "citation": "Wong Sarver N, Gros DF (2014, first published 2013). A Modern Behavioral Treatment to Address Fetishism and Associated Functional Impairment. Clinical Case Studies.",
+    "url": "https://doi.org/10.1177/1534650113512020",
+    "locator": "Abstract, diagnostic outcome at post-treatment and one-month follow-up.",
+    "limitations": "A single historical clinical case with functional impairment. Diagnostic status was assessed at two visits."
+  },
+  {
+    "id": "hill-factitious-outpatient",
+    "model_ids": [
+      "factitious_disorder_siibra_scaffold.py"
+    ],
+    "title": "Emergency-care records during follow-up · single case",
+    "phase": "recovery",
+    "population": "One adult diagnosed with factitious disorder imposed on self and followed in primary care.",
+    "outcome": "The report describes no documented concern for factitious disorder during subsequent emergency visits across 20 months of outpatient follow-up.",
+    "time_origin": "Start of outpatient follow-up after discharge",
+    "time_unit": "months",
+    "value_unit": "reported observation window",
+    "points": [],
+    "windows": [
+      {
+        "label": "Outpatient follow-up with no documented concern for factitious disorder at emergency visits",
+        "start": 0,
+        "end": 20
+      }
+    ],
+    "citation": "Hill G et al. (2026). When the Labs Don’t Add Up: Factitious Disorder and Successful Treatment. Primary Care Companion for CNS Disorders.",
+    "url": "https://www.psychiatrist.com/pcc/factitious-disorder-successful-treatment/",
+    "locator": "Case Report, final two paragraphs.",
+    "limitations": "This is a medical-record observation in one individual. The report includes no structured reassessment of diagnostic remission or observations from other health systems."
+  },
+  {
+    "id": "bools-factitious-by-proxy-followup",
+    "model_ids": [
+      "factitious_disorder_imposed_on_another_model.py"
+    ],
+    "title": "Repeat illness fabrication by caregivers · family follow-up",
+    "phase": "recurrence",
+    "population": "54 children from families with identified caregiver-fabricated illness. At follow-up, 30 lived in families with their biological mothers.",
+    "outcome": "Investigators identified further caregiver fabrication for 10 children who had been living with their mothers.",
+    "time_origin": "Initial identification of caregiver-fabricated illness",
+    "time_unit": "years",
+    "value_unit": "reported observation window",
+    "points": [],
+    "windows": [
+      {
+        "label": "Range of follow-up assessments across the 54 children",
+        "start": 1,
+        "end": 14
+      }
+    ],
+    "citation": "Bools CN, Neale BA, Meadow SR (1993). Follow up of victims of fabricated illness (Munchausen syndrome by proxy). Archives of Disease in Childhood.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8285772/",
+    "locator": "Abstract, follow-up interval and further fabrications.",
+    "limitations": "The range describes assessments across all families. Individual recurrence dates and a uniform time-specific risk were unavailable. Families were identified through the affected child, without a structured caregiver psychiatric interview."
+  }
+]

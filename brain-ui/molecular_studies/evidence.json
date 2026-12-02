@@ -1,0 +1,679 @@
+{
+  "pairs": {
+    "escitalopram-sert": {
+      "studies": [
+        {
+          "id": "arakawa-2016-escitalopram-10",
+          "title": "Escitalopram · single 10 mg study arm (PET)",
+          "pmid": "27082864",
+          "population": "Four healthy adult volunteers in this arm of a 16-person, four-arm Japanese study.",
+          "outcome": "Thalamic serotonin transporter occupancy estimated with [¹¹C]DASB PET relative to each participant’s drug-free baseline scan.",
+          "time_origin": "Administration of the single study dose",
+          "time_unit": "hours",
+          "value_unit": "% SERT occupancy",
+          "points": [
+            {
+              "time": 4,
+              "value": 69.1,
+              "sd": 6.7
+            },
+            {
+              "time": 24,
+              "value": 65.7,
+              "sd": 6
+            },
+            {
+              "time": 48,
+              "value": 52.8,
+              "sd": 10.8
+            }
+          ],
+          "sources": [
+            {
+              "title": "Arakawa et al. (2016). Time-course of serotonin transporter occupancy by single dose of three SSRIs in human brain.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/27082864/",
+              "locator": "Original PET study, Table 1 (post-dose thalamic measurements).",
+              "pmid": "27082864"
+            },
+            {
+              "title": "Sørensen, Ruhé & Munkholm. Published occupancy data extraction workbook (2021).",
+              "url": "https://osf.io/uf387/",
+              "locator": "Data_sert_occupancy.xlsx, Ark1 rows 2–4. Lag_hours, Occ_M and Occ_SD, corresponding to original Table 1."
+            }
+          ],
+          "limitations": "Means and between-person standard deviations come from four healthy volunteers. The workbook transcribes the published study. The pre-dose scan provides the binding reference. This experiment measured occupancy; clinical symptom change was outside its scope."
+        },
+        {
+          "id": "arakawa-2016-escitalopram-20",
+          "title": "Escitalopram · single 20 mg study arm (PET)",
+          "pmid": "27082864",
+          "population": "Four healthy adult volunteers in this arm of a 16-person, four-arm Japanese study.",
+          "outcome": "Thalamic serotonin transporter occupancy estimated with [¹¹C]DASB PET relative to each participant’s drug-free baseline scan.",
+          "time_origin": "Administration of the single study dose",
+          "time_unit": "hours",
+          "value_unit": "% SERT occupancy",
+          "points": [
+            {
+              "time": 4,
+              "value": 77.9,
+              "sd": 3.4
+            },
+            {
+              "time": 24,
+              "value": 71.5,
+              "sd": 5
+            },
+            {
+              "time": 48,
+              "value": 57.8,
+              "sd": 11.8
+            }
+          ],
+          "sources": [
+            {
+              "title": "Arakawa et al. (2016). Time-course of serotonin transporter occupancy by single dose of three SSRIs in human brain.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/27082864/",
+              "locator": "Original PET study, Table 1 (post-dose thalamic measurements).",
+              "pmid": "27082864"
+            },
+            {
+              "title": "Sørensen, Ruhé & Munkholm. Published occupancy data extraction workbook (2021).",
+              "url": "https://osf.io/uf387/",
+              "locator": "Data_sert_occupancy.xlsx, Ark1 rows 5–7. Lag_hours, Occ_M and Occ_SD, corresponding to original Table 1."
+            }
+          ],
+          "limitations": "Means and between-person standard deviations come from four healthy volunteers. The workbook transcribes the published study. The pre-dose scan provides the binding reference. This experiment measured occupancy; clinical symptom change was outside its scope."
+        },
+        {
+          "id": "klein-2007-escitalopram-repeat",
+          "title": "Escitalopram · ten-day study arm (SPECT)",
+          "pmid": "17235610",
+          "population": "Six healthy volunteers in the escitalopram arm of a 15-person study comparing two drugs.",
+          "outcome": "Mean midbrain SERT occupancy estimated using [¹²³I]ADAM SPECT, relative to a drug-free baseline scan.",
+          "time_origin": "Last dose after ten study days of escitalopram (10 mg/day)",
+          "time_unit": "hours",
+          "value_unit": "% SERT occupancy",
+          "points": [
+            {
+              "time": 6,
+              "value": 81.5,
+              "sd": 5.4
+            },
+            {
+              "time": 54,
+              "value": 63.3,
+              "sd": 12.1
+            }
+          ],
+          "sources": [
+            {
+              "title": "Klein et al. (2007). Higher serotonin transporter occupancy after multiple dose administration of escitalopram compared to citalopram.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/17235610/",
+              "locator": "Abstract, Methods and Results: escitalopram arm, mean and standard deviation at 6 and 54 hours.",
+              "pmid": "17235610"
+            }
+          ],
+          "limitations": "Six healthy volunteers contributed to this arm. The study used repeated administration, a midbrain SPECT measurement and a different tracer from the single-dose thalamic PET study. The plotted error statistic is the between-person standard deviation."
+        }
+      ]
+    },
+    "sertraline-sert": {
+      "studies": [
+        {
+          "id": "arakawa-2016-sertraline-50",
+          "title": "Sertraline · single 50 mg study arm (PET)",
+          "pmid": "27082864",
+          "population": "Four healthy adult volunteers in this arm of a 16-person, four-arm Japanese study.",
+          "outcome": "Thalamic serotonin transporter occupancy estimated with [¹¹C]DASB PET relative to each participant’s drug-free baseline scan.",
+          "time_origin": "Administration of the single study dose",
+          "time_unit": "hours",
+          "value_unit": "% SERT occupancy",
+          "points": [
+            {
+              "time": 4,
+              "value": 74.3,
+              "sd": 5.6
+            },
+            {
+              "time": 24,
+              "value": 69.3,
+              "sd": 4.5
+            },
+            {
+              "time": 48,
+              "value": 56.6,
+              "sd": 6.6
+            }
+          ],
+          "sources": [
+            {
+              "title": "Arakawa et al. (2016). Time-course of serotonin transporter occupancy by single dose of three SSRIs in human brain.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/27082864/",
+              "locator": "Original PET study, Table 1 (post-dose thalamic measurements).",
+              "pmid": "27082864"
+            },
+            {
+              "title": "Sørensen, Ruhé & Munkholm. Published occupancy data extraction workbook (2021).",
+              "url": "https://osf.io/uf387/",
+              "locator": "Data_sert_occupancy.xlsx, Ark1 rows 8–10. Lag_hours, Occ_M and Occ_SD, corresponding to original Table 1."
+            }
+          ],
+          "limitations": "Means and between-person standard deviations come from four healthy volunteers. The workbook transcribes the published study. The pre-dose scan provides the binding reference. This experiment measured occupancy; clinical symptom change was outside its scope."
+        }
+      ]
+    },
+    "paroxetine-sert": {
+      "studies": [
+        {
+          "id": "arakawa-2016-paroxetine-20",
+          "title": "Paroxetine · single 20 mg study arm (PET)",
+          "pmid": "27082864",
+          "population": "Four healthy adult volunteers in this arm of a 16-person, four-arm Japanese study.",
+          "outcome": "Thalamic serotonin transporter occupancy estimated with [¹¹C]DASB PET relative to each participant’s drug-free baseline scan.",
+          "time_origin": "Administration of the single study dose",
+          "time_unit": "hours",
+          "value_unit": "% SERT occupancy",
+          "points": [
+            {
+              "time": 4,
+              "value": 44.6,
+              "sd": 21.1
+            },
+            {
+              "time": 24,
+              "value": 31.7,
+              "sd": 28.1
+            },
+            {
+              "time": 48,
+              "value": 10.3,
+              "sd": 20.6
+            }
+          ],
+          "sources": [
+            {
+              "title": "Arakawa et al. (2016). Time-course of serotonin transporter occupancy by single dose of three SSRIs in human brain.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/27082864/",
+              "locator": "Original PET study, Table 1 (post-dose thalamic measurements).",
+              "pmid": "27082864"
+            },
+            {
+              "title": "Sørensen, Ruhé & Munkholm. Published occupancy data extraction workbook (2021).",
+              "url": "https://osf.io/uf387/",
+              "locator": "Data_sert_occupancy.xlsx, Ark1 rows 11–13. Lag_hours, Occ_M and Occ_SD, corresponding to original Table 1."
+            }
+          ],
+          "limitations": "Means and between-person standard deviations come from four healthy volunteers. The workbook transcribes the published study. The pre-dose scan provides the binding reference. This experiment measured occupancy; clinical symptom change was outside its scope."
+        }
+      ]
+    }
+  },
+  "models": {
+    "major_depressive_disorder_model.py": {
+      "pairs": [
+        "escitalopram-sert",
+        "sertraline-sert",
+        "paroxetine-sert"
+      ],
+      "node": "serotonergic_dysregulation",
+      "rationale": "The source models serotonin dysregulation. Its broad treatment input also alters noradrenergic outputs. The cited depression trials provide clinical context for these compounds; the molecular sensitivity experiment varies the serotonin pathway alone.",
+      "sources": [
+        {
+          "title": "Ventura et al. (2007). Escitalopram versus sertraline in the treatment of major depressive disorder: a randomized clinical trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17288677/",
+          "locator": "Methods: randomized head-to-head study in adults with major depressive disorder.",
+          "pmid": "17288677",
+          "pairs": [
+            "escitalopram-sert",
+            "sertraline-sert"
+          ]
+        },
+        {
+          "title": "Kishi et al. (2017). Escitalopram versus paroxetine controlled release in major depressive disorder: a randomized trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28123299/",
+          "locator": "Methods: head-to-head trial in patients with major depressive disorder.",
+          "pmid": "28123299",
+          "pairs": [
+            "escitalopram-sert",
+            "paroxetine-sert"
+          ]
+        }
+      ]
+    },
+    "obsessive_compulsive_disorder_model.py": {
+      "pairs": [
+        "escitalopram-sert",
+        "paroxetine-sert",
+        "sertraline-sert"
+      ],
+      "node": "serotonergic_dysregulation",
+      "rationale": "The model reports serotonin dysregulation upstream of its circuit outputs. These controlled trials tested the selected compounds in OCD. They assessed symptoms rather than the model’s assigned pathway coefficients.",
+      "sources": [
+        {
+          "title": "Stein et al. (2007). Escitalopram in obsessive-compulsive disorder: a randomized, placebo-controlled, paroxetine-referenced, fixed-dose, 24-week study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17407626/",
+          "locator": "Methods: 24-week OCD trial with escitalopram, paroxetine and placebo arms.",
+          "pmid": "17407626",
+          "pairs": [
+            "escitalopram-sert",
+            "paroxetine-sert"
+          ]
+        },
+        {
+          "title": "Kronig et al. (1999). Placebo-controlled, multicenter study of sertraline treatment for obsessive-compulsive disorder.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10211919/",
+          "locator": "Methods: controlled trial in OCD outpatients.",
+          "pmid": "10211919",
+          "pairs": [
+            "sertraline-sert"
+          ]
+        }
+      ]
+    },
+    "social_anxiety_disorder_model.py": {
+      "pairs": [
+        "escitalopram-sert",
+        "sertraline-sert",
+        "paroxetine-sert"
+      ],
+      "node": "serotonergic_dysregulation",
+      "rationale": "The social anxiety model explicitly represents serotonin dysregulation. The disorder-specific trials tested each selected compound in generalized social anxiety (historically termed social phobia).",
+      "sources": [
+        {
+          "title": "Kasper et al. (2005). Escitalopram in the treatment of social anxiety disorder: randomised, placebo-controlled, flexible-dosage study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15738503/",
+          "locator": "Methods: randomized 12-week placebo-controlled study of generalized social anxiety.",
+          "pmid": "15738503",
+          "pairs": [
+            "escitalopram-sert"
+          ]
+        },
+        {
+          "title": "Van Ameringen et al. (2001). Sertraline treatment of generalized social phobia: a 20-week, double-blind, placebo-controlled study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11156811/",
+          "locator": "Methods: 20-week controlled social phobia trial.",
+          "pmid": "11156811",
+          "pairs": [
+            "sertraline-sert"
+          ]
+        },
+        {
+          "title": "Stein et al. (1998). Paroxetine treatment of generalized social phobia (social anxiety disorder): a randomized controlled trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9728642/",
+          "locator": "Methods: randomized placebo-controlled social anxiety disorder trial.",
+          "pmid": "9728642",
+          "pairs": [
+            "paroxetine-sert"
+          ]
+        }
+      ]
+    },
+    "premenstrual_dysphoric_disorder_model.py": {
+      "pairs": [
+        "escitalopram-sert",
+        "sertraline-sert",
+        "paroxetine-sert"
+      ],
+      "node": "serotonergic_destabilization",
+      "rationale": "The model reports a serotonin destabilization signal. These clinical studies assessed symptoms in people with PMDD across menstrual cycles. The imaging observations use separate healthy-volunteer cohorts.",
+      "sources": [
+        {
+          "title": "Eriksson et al. (2008). Escitalopram administered in the luteal phase exerts a marked and dose-dependent effect in premenstrual dysphoric disorder.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18344730/",
+          "locator": "Methods: randomized luteal-phase trial for PMDD.",
+          "pmid": "18344730",
+          "pairs": [
+            "escitalopram-sert"
+          ]
+        },
+        {
+          "title": "Yonkers et al. (1997). Symptomatic improvement of premenstrual dysphoric disorder with sertraline treatment. A randomized controlled trial. Sertraline Premenstrual Dysphoric Collaborative Study Group.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9307345/",
+          "locator": "Methods: randomized controlled PMDD trial.",
+          "pmid": "9307345",
+          "pairs": [
+            "sertraline-sert"
+          ]
+        },
+        {
+          "title": "Cohen et al. (2004). Paroxetine controlled release for premenstrual dysphoric disorder: a double-blind, placebo-controlled trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15385695/",
+          "locator": "Methods: randomized double-blind PMDD trial.",
+          "pmid": "15385695",
+          "pairs": [
+            "paroxetine-sert"
+          ]
+        }
+      ]
+    },
+    "Binge-Eating-Disorder.py": {
+      "pairs": [
+        "escitalopram-sert",
+        "sertraline-sert"
+      ],
+      "node": "serotonin_satiety_impulse_dysregulation",
+      "rationale": "The modeled node combines serotonin-related satiety and impulse dysregulation. The escitalopram trial in people with binge-eating disorder and obesity found similar reductions in binge frequency in its primary comparison with placebo. A separate sertraline trial reported a greater reduction. These results do not establish a common effect size.",
+      "sources": [
+        {
+          "title": "Guerdjikova et al. (2008). High-dose escitalopram in the treatment of binge-eating disorder with obesity: a placebo-controlled monotherapy trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18058852/",
+          "locator": "Abstract, primary analysis and limitations.",
+          "pmid": "18058852",
+          "pairs": [
+            "escitalopram-sert"
+          ]
+        },
+        {
+          "title": "McElroy et al. (2000). Placebo-controlled trial of sertraline in the treatment of binge eating disorder.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10831483/",
+          "locator": "Abstract, Methods and Results.",
+          "pmid": "10831483",
+          "pairs": [
+            "sertraline-sert"
+          ]
+        }
+      ]
+    },
+    "Bulimia-Nervosa.py": {
+      "pairs": [
+        "sertraline-sert"
+      ],
+      "node": "serotonin_satiety_impulse_dysregulation",
+      "rationale": "The model links serotonin-related satiety and impulse dysregulation to other outputs. A small randomized trial studied sertraline in bulimia nervosa.",
+      "sources": [
+        {
+          "title": "Milano et al. (2004). Treatment of bulimia nervosa with sertraline: a randomized controlled trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15605617/",
+          "locator": "Methods and Results: a placebo-controlled bulimia nervosa trial.",
+          "pmid": "15605617",
+          "pairs": [
+            "sertraline-sert"
+          ]
+        }
+      ]
+    },
+    "trichotillomania_siibra_scaffold.py": {
+      "pairs": [
+        "escitalopram-sert"
+      ],
+      "node": "serotonergic_dysregulation",
+      "rationale": "The model contains a serotonin dysregulation term. An uncontrolled 12-week study of 20 women with trichotillomania examined escitalopram. Its design limits inference about causal efficacy.",
+      "sources": [
+        {
+          "title": "Gadde et al. (2007). Escitalopram treatment of trichotillomania.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17159458/",
+          "locator": "Methods and Results: open-label study in people meeting DSM-IV-TR criteria.",
+          "pmid": "17159458",
+          "pairs": [
+            "escitalopram-sert"
+          ]
+        }
+      ]
+    },
+    "ExcoriationSkinPickingDisorderModel.py": {
+      "pairs": [
+        "escitalopram-sert"
+      ],
+      "node": "serotonergic_regulatory_imbalance",
+      "rationale": "The model reports an imbalance in serotonin regulation. A small open-label escitalopram study followed people with pathological skin picking, using historical diagnostic terminology. This evidence has no placebo comparison.",
+      "sources": [
+        {
+          "title": "Keuthen et al. (2007). Open-label escitalopram treatment for pathological skin picking.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17690595/",
+          "locator": "Methods: 18-week, 29-participant open-label trial.",
+          "pmid": "17690595",
+          "pairs": [
+            "escitalopram-sert"
+          ]
+        }
+      ]
+    },
+    "PrematureEjaculationModel.py": {
+      "pairs": [
+        "sertraline-sert",
+        "paroxetine-sert"
+      ],
+      "node": "reduced_serotonergic_inhibition",
+      "rationale": "The model treats reduced serotonergic inhibition as a burden. A controlled trial studied both selected drugs in men with premature ejaculation, measuring ejaculatory latency. The occupancy study measured a separate molecular endpoint.",
+      "sources": [
+        {
+          "title": "Waldinger et al. (1998). Effect of SSRI antidepressants on ejaculation: a double-blind, randomized, placebo-controlled study with fluoxetine, fluvoxamine, paroxetine, and sertraline.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9690692/",
+          "locator": "Methods: randomized placebo-controlled comparison including paroxetine and sertraline.",
+          "pmid": "9690692",
+          "pairs": [
+            "sertraline-sert",
+            "paroxetine-sert"
+          ]
+        }
+      ]
+    },
+    "HoardingDisorderModel.py": {
+      "pairs": [
+        "paroxetine-sert"
+      ],
+      "node": "serotonergic_emotional_dysregulation",
+      "rationale": "The model marks serotonin-related emotional dysregulation as a secondary hypothesis. The open paroxetine study enrolled people with OCD, including a historical compulsive-hoarding subgroup. Generalization to standalone DSM-5-TR hoarding disorder is uncertain.",
+      "sources": [
+        {
+          "title": "Saxena et al. (2007). Paroxetine treatment of compulsive hoarding.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16790250/",
+          "locator": "Methods: open treatment of 32 people with OCD and compulsive hoarding and 47 with OCD without prominent hoarding.",
+          "pmid": "16790250",
+          "pairs": [
+            "paroxetine-sert"
+          ]
+        }
+      ]
+    },
+    "prolonged_grief_disorder_model.py": {
+      "pairs": [
+        "escitalopram-sert"
+      ],
+      "node": "serotonergic_affective_dysregulation",
+      "rationale": "The model includes serotonin-related affective dysregulation. The escitalopram evidence here is a small case series using the historical complicated grief diagnosis. Its criteria are not identical to DSM-5-TR prolonged grief disorder.",
+      "sources": [
+        {
+          "title": "Simon et al. (2007). Complicated grief: a case series using escitalopram.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17974946/",
+          "locator": "Original clinical case series, published using the term complicated grief.",
+          "pmid": "17974946",
+          "pairs": [
+            "escitalopram-sert"
+          ]
+        }
+      ]
+    },
+    "illness_anxiety_disorder_model.py": {
+      "pairs": [
+        "paroxetine-sert"
+      ],
+      "node": "serotonergic_dysregulation",
+      "rationale": "The model reports serotonin dysregulation. The paroxetine trial used the older diagnosis of hypochondriasis, which overlaps with both illness anxiety disorder and somatic symptom disorder. The treatment cohort is therefore only a partial match. The paroxetine response comparison with placebo differed between completer and intention-to-treat analyses.",
+      "sources": [
+        {
+          "title": "Greeven et al. (2007). Cognitive behavior therapy and paroxetine in the treatment of hypochondriasis: a randomized controlled trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17202549/",
+          "locator": "Methods: randomized trial using historical hypochondriasis criteria.",
+          "pmid": "17202549",
+          "pairs": [
+            "paroxetine-sert"
+          ]
+        }
+      ]
+    },
+    "selective_mutism_model.py": {
+      "pairs": [
+        "sertraline-sert"
+      ],
+      "node": "serotonergic_anxiety_vulnerability",
+      "rationale": "The model includes a serotonin-related anxiety vulnerability. A replicated single-case study examined sertraline in five children with selective mutism. Adult occupancy measurements cannot establish pediatric drug exposure or a child’s response. The study found no group-level improvement on mutism measures.",
+      "sources": [
+        {
+          "title": "Carlson et al. (1999). Sertraline treatment of 5 children diagnosed with selective mutism: a single-case research trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10630460/",
+          "locator": "Methods: five-participant multiple-baseline single-case research trial.",
+          "pmid": "10630460",
+          "pairs": [
+            "sertraline-sert"
+          ]
+        }
+      ]
+    },
+    "intermittent_explosive_disorder_model.py": {
+      "pairs": [
+        "sertraline-sert"
+      ],
+      "node": "serotonergic_hypofunction",
+      "rationale": "The model reports serotonin hypofunction. The direct disorder-specific evidence here is a three-person sertraline case report with no control group.",
+      "sources": [
+        {
+          "title": "Feder et al. (1999). Treatment of intermittent explosive disorder with sertraline in 3 patients.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10192598/",
+          "locator": "Three clinical cases; case report.",
+          "pmid": "10192598",
+          "pairs": [
+            "sertraline-sert"
+          ]
+        }
+      ]
+    },
+    "specific_phobia_model.py": {
+      "pairs": [
+        "escitalopram-sert",
+        "paroxetine-sert"
+      ],
+      "node": "serotonergic_dysregulation",
+      "rationale": "The model reports serotonin dysregulation. In a small escitalopram pilot the differences on the primary measures were statistically inconclusive. A separate 11-person paroxetine pilot found a difference on phobia measures. Both studies had limited precision.",
+      "sources": [
+        {
+          "title": "Alamy et al. (2008). Escitalopram in specific phobia: results of a placebo-controlled pilot trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18208904/",
+          "locator": "Abstract, primary outcome and limitations.",
+          "pmid": "18208904",
+          "pairs": [
+            "escitalopram-sert"
+          ]
+        },
+        {
+          "title": "Benjamin et al. (2000). Double-blind placebo-controlled pilot study of paroxetine for specific phobia.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10805616/",
+          "locator": "Methods and Results: small four-week randomized trial.",
+          "pmid": "10805616",
+          "pairs": [
+            "paroxetine-sert"
+          ]
+        }
+      ]
+    },
+    "Acute-Stress-Disorder.py": {
+      "pairs": [
+        "escitalopram-sert"
+      ],
+      "node": "serotonergic_regulation_disturbance",
+      "rationale": "The model includes a serotonin regulation signal. This pilot enrolled adults with full or partial acute stress disorder following trauma. Both groups improved on later PTSD symptoms; the reduction was greater with placebo. Baseline differences and the small sample limit interpretation.",
+      "sources": [
+        {
+          "title": "Suliman et al. (2015). Escitalopram in the prevention of posttraumatic stress disorder: a pilot randomized controlled trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25885650/",
+          "locator": "Methods: acute stress inclusion criteria. Results: CAPS trajectory in the randomized groups.",
+          "pmid": "25885650",
+          "pairs": [
+            "escitalopram-sert"
+          ]
+        }
+      ]
+    },
+    "adjustment-disorder.py": {
+      "pairs": [
+        "escitalopram-sert"
+      ],
+      "node": "serotonergic_affective_dysregulation",
+      "rationale": "The model reports serotonin-related affective dysregulation. A small placebo-controlled trial studied escitalopram in 41 women with adjustment disorder undergoing IVF. This specific population and stressor limit generalization.",
+      "sources": [
+        {
+          "title": "Aisenberg Romano et al. (2019). Prophylactic SSRI treatment for women suffering from mood and anxiety symptoms undergoing in vitro fertilization-a prospective placebo-controlled study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30225529/",
+          "locator": "Methods: adjustment disorder diagnosis, randomized escitalopram and placebo groups; symptoms during the IVF cycle.",
+          "pmid": "30225529",
+          "pairs": [
+            "escitalopram-sert"
+          ]
+        }
+      ],
+      "variable": "serotonin"
+    },
+    "separation_anxiety_disorder_siibra_model.py": {
+      "pairs": [
+        "sertraline-sert"
+      ],
+      "node": "serotonergic_dysregulation",
+      "rationale": "The model reports serotonin dysregulation. The child anxiety trial included diagnosed separation anxiety, social phobia and generalized anxiety. A follow-up analysis examined principal diagnosis as a moderator. Healthy adult PET data cannot establish drug exposure or response in children.",
+      "sources": [
+        {
+          "title": "Compton et al. (2014). Predictors and moderators of treatment response in childhood anxiety disorders: results from the CAMS trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24417601/",
+          "locator": "Methods and Results: diagnostic subgroups in the original CAMS participants assigned to treatment arms including sertraline.",
+          "pmid": "24417601",
+          "pairs": [
+            "sertraline-sert"
+          ]
+        }
+      ]
+    },
+    "depressive_disorder_due_to_another_medical_condition_model.py": {
+      "pairs": [
+        "sertraline-sert"
+      ],
+      "node": "serotonergic_loss",
+      "rationale": "The modeled serotonin-loss term can be inspected alongside a sertraline trial of minor or less severe major depression after stroke. Depression ratings improved similarly with sertraline and placebo. A post-stroke cohort is one specific clinical context; temporal association alone does not establish the cause of every depressive episode.",
+      "sources": [
+        {
+          "title": "Murray et al. (2005). Double-blind comparison of sertraline and placebo in stroke patients with minor depression and less severe major depression.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15960563/",
+          "locator": "Abstract, Methods and Results: 26-week trial, primary depression comparisons.",
+          "pmid": "15960563",
+          "pairs": [
+            "sertraline-sert"
+          ]
+        }
+      ]
+    },
+    "tobacco_use_disorder_model.py": {
+      "pairs": [
+        "sertraline-sert"
+      ],
+      "node": "serotonergic_withdrawal_dysregulation",
+      "rationale": "The model has a serotonin-related withdrawal signal. In a cessation trial enrolling smokers with prior major depression, sertraline reduced some withdrawal symptoms. Abstinence rates were statistically similar to placebo at study end and follow-up. This was a selected group of smokers rather than a DSM-5-TR tobacco use disorder cohort.",
+      "sources": [
+        {
+          "title": "Covey et al. (2002). A randomized trial of sertraline as a cessation aid for smokers with a history of major depression.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12359680/",
+          "locator": "Methods and Results: counseling in both arms, withdrawal and abstinence endpoints.",
+          "pmid": "12359680",
+          "pairs": [
+            "sertraline-sert"
+          ]
+        }
+      ]
+    },
+    "voyeuristic_disorder_model.py": {
+      "pairs": [
+        "paroxetine-sert"
+      ],
+      "node": "serotonergic_control_deficit",
+      "rationale": "The model includes a serotonin-related control deficit. The paroxetine publication used historical clinical terminology. It described one person with compulsive voyeurism; a separate case in the same paper concerned another condition. A case report cannot quantify an expected treatment effect.",
+      "sources": [
+        {
+          "title": "Abouesh et al. (1999). Compulsive voyeurism and exhibitionism: a clinical response to paroxetine.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10097802/",
+          "locator": "Clinical case report, first of the two cases.",
+          "pmid": "10097802",
+          "pairs": [
+            "paroxetine-sert"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://digitallabrat.com/#website",
+      "url": "https://digitallabrat.com/",
+      "name": "Digital Lab Rat",
+      "description": "Explore computational mental health models in Digital Lab Rat, with biological chapters, cited research, interactive simulations, and downloadable reports.",
+      "inLanguage": "en",
+      "creator": {
+        "@id": "https://digitallabrat.com/#author"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Computational neuroscience"
+        },
+        {
+          "@type": "Thing",
+          "name": "Mental health research"
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://digitallabrat.com/#application",
+      "name": "Digital Lab Rat",
+      "url": "https://digitallabrat.com/",
+      "description": "Explore computational mental health models in Digital Lab Rat, with biological chapters, cited research, interactive simulations, and downloadable reports.",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web browser",
+      "browserRequirements": "Requires JavaScript and a modern web browser.",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@id": "https://digitallabrat.com/#author"
+      },
+      "image": "https://digitallabrat.com/static/social-preview.png",
+      "featureList": [
+        "Computational disorder models grouped by DSM-5-TR chapter",
+        "Interactive normalized model inputs and results",
+        "Biological chapters and cited bibliographies",
+        "Source metadata search and provenance",
+        "Term definitions and downloadable simulation reports",
+        "Plain-text Python source code and reports containing full chapters and source snapshots"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://digitallabrat.com/#author",
+      "name": "Daniel Broz",
+      "url": "https://digitallabrat.com/",
+      "sameAs": [
+        "https://x.com/dan_broz",
+        "https://www.facebook.com/DanielBroz",
+        "https://www.instagram.com/danbroz",
+        "https://www.linkedin.com/in/DanielBroz",
+        "https://www.amazon.com/stores/Daniel-Broz/author/B0GWV24XLF/allbooks"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://digitallabrat.com/#questions",
+      "url": "https://digitallabrat.com/",
+      "isPartOf": {
+        "@id": "https://digitallabrat.com/#website"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Digital Lab Rat?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Digital Lab Rat is a research workspace for exploring computational models of mental health disorders alongside biological chapters and cited scientific sources."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do simulation scores mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Simulation scores are dimensionless outputs of the selected model's mathematical relationships. They have no established conversion to clinical measurements, diagnosis, or treatment decisions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are chapters and sources connected?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each chapter has a cited bibliography. Added disorder chapters also have a searchable collection of retrieved source metadata, with relevance labels and provenance. Retrieval collections and chapter citations are separate."
+          }
+        }
+      ]
+    }
+  ]
+}

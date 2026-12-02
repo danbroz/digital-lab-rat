@@ -1,0 +1,653 @@
+{
+  "id": "sertraline-sert",
+  "compound": "Sertraline",
+  "target": "Human serotonin transporter (SERT)",
+  "pdb_id": "6AWO",
+  "method": "Rigid-protein, flexible-ligand redocking within the experimentally identified binding site.",
+  "structure": {
+    "chain": "A",
+    "ligand_id": "SRE",
+    "residue": 701,
+    "resolution_angstrom": 3.53,
+    "atoms": [
+      {
+        "name": "CL19",
+        "element": "Cl",
+        "xyz": [
+          28.07,
+          181.956,
+          143.458
+        ]
+      },
+      {
+        "name": "C16",
+        "element": "C",
+        "xyz": [
+          29.718,
+          182.631,
+          143.617
+        ]
+      },
+      {
+        "name": "C15",
+        "element": "C",
+        "xyz": [
+          30.067,
+          183.361,
+          144.744
+        ]
+      },
+      {
+        "name": "CL20",
+        "element": "Cl",
+        "xyz": [
+          28.873,
+          183.629,
+          146.044
+        ]
+      },
+      {
+        "name": "C17",
+        "element": "C",
+        "xyz": [
+          30.654,
+          182.428,
+          142.613
+        ]
+      },
+      {
+        "name": "C18",
+        "element": "C",
+        "xyz": [
+          31.932,
+          182.95,
+          142.741
+        ]
+      },
+      {
+        "name": "C13",
+        "element": "C",
+        "xyz": [
+          32.278,
+          183.676,
+          143.87
+        ]
+      },
+      {
+        "name": "C14",
+        "element": "C",
+        "xyz": [
+          31.344,
+          183.884,
+          144.87
+        ]
+      },
+      {
+        "name": "C4",
+        "element": "C",
+        "xyz": [
+          33.715,
+          184.274,
+          144.026
+        ]
+      },
+      {
+        "name": "C5",
+        "element": "C",
+        "xyz": [
+          34.798,
+          183.214,
+          143.486
+        ]
+      },
+      {
+        "name": "C6",
+        "element": "C",
+        "xyz": [
+          35.065,
+          182.039,
+          144.184
+        ]
+      },
+      {
+        "name": "C7",
+        "element": "C",
+        "xyz": [
+          36.012,
+          181.14,
+          143.695
+        ]
+      },
+      {
+        "name": "C8",
+        "element": "C",
+        "xyz": [
+          36.7,
+          181.419,
+          142.503
+        ]
+      },
+      {
+        "name": "C9",
+        "element": "C",
+        "xyz": [
+          36.438,
+          182.595,
+          141.805
+        ]
+      },
+      {
+        "name": "C10",
+        "element": "C",
+        "xyz": [
+          35.491,
+          183.494,
+          142.289
+        ]
+      },
+      {
+        "name": "C1",
+        "element": "C",
+        "xyz": [
+          35.183,
+          184.839,
+          141.498
+        ]
+      },
+      {
+        "name": "N11",
+        "element": "N",
+        "xyz": [
+          35.011,
+          184.482,
+          140.062
+        ]
+      },
+      {
+        "name": "C12",
+        "element": "C",
+        "xyz": [
+          33.779,
+          183.734,
+          139.883
+        ]
+      },
+      {
+        "name": "C2",
+        "element": "C",
+        "xyz": [
+          33.996,
+          185.678,
+          141.918
+        ]
+      },
+      {
+        "name": "C3",
+        "element": "C",
+        "xyz": [
+          33.699,
+          185.635,
+          143.405
+        ]
+      }
+    ],
+    "bonds": [
+      [
+        0,
+        1,
+        1.0
+      ],
+      [
+        1,
+        4,
+        1.5
+      ],
+      [
+        2,
+        1,
+        1.5
+      ],
+      [
+        2,
+        7,
+        1.5
+      ],
+      [
+        3,
+        2,
+        1.0
+      ],
+      [
+        4,
+        5,
+        1.5
+      ],
+      [
+        6,
+        5,
+        1.5
+      ],
+      [
+        6,
+        8,
+        1.0
+      ],
+      [
+        7,
+        6,
+        1.5
+      ],
+      [
+        8,
+        19,
+        1.0
+      ],
+      [
+        8,
+        9,
+        1.0
+      ],
+      [
+        9,
+        14,
+        1.5
+      ],
+      [
+        10,
+        9,
+        1.5
+      ],
+      [
+        10,
+        11,
+        1.5
+      ],
+      [
+        11,
+        12,
+        1.5
+      ],
+      [
+        12,
+        13,
+        1.5
+      ],
+      [
+        14,
+        13,
+        1.5
+      ],
+      [
+        14,
+        15,
+        1.0
+      ],
+      [
+        15,
+        16,
+        1.0
+      ],
+      [
+        16,
+        17,
+        1.0
+      ],
+      [
+        18,
+        15,
+        1.0
+      ],
+      [
+        19,
+        18,
+        1.0
+      ]
+    ],
+    "pocket": [
+      {
+        "name": "PHE 335",
+        "atom": "O",
+        "xyz": [
+          36.889,
+          183.763,
+          137.865
+        ],
+        "distance_angstrom": 2.978
+      },
+      {
+        "name": "ASP 98",
+        "atom": "OD2",
+        "xyz": [
+          37.109,
+          186.125,
+          143.576
+        ],
+        "distance_angstrom": 3.111
+      },
+      {
+        "name": "TYR 95",
+        "atom": "OH",
+        "xyz": [
+          31.408,
+          184.791,
+          137.928
+        ],
+        "distance_angstrom": 3.25
+      },
+      {
+        "name": "SER 438",
+        "atom": "CB",
+        "xyz": [
+          32.661,
+          188.634,
+          144.552
+        ],
+        "distance_angstrom": 3.374
+      },
+      {
+        "name": "ILE 172",
+        "atom": "CG2",
+        "xyz": [
+          31.539,
+          180.833,
+          146.505
+        ],
+        "distance_angstrom": 3.414
+      },
+      {
+        "name": "GLY 442",
+        "atom": "CA",
+        "xyz": [
+          27.008,
+          185.229,
+          143.585
+        ],
+        "distance_angstrom": 3.443
+      },
+      {
+        "name": "GLY 338",
+        "atom": "CA",
+        "xyz": [
+          34.218,
+          183.651,
+          136.378
+        ],
+        "distance_angstrom": 3.533
+      },
+      {
+        "name": "PHE 341",
+        "atom": "CD1",
+        "xyz": [
+          30.803,
+          180.522,
+          139.603
+        ],
+        "distance_angstrom": 3.566
+      },
+      {
+        "name": "ALA 169",
+        "atom": "CB",
+        "xyz": [
+          25.524,
+          179.533,
+          144.417
+        ],
+        "distance_angstrom": 3.643
+      },
+      {
+        "name": "TYR 176",
+        "atom": "CE2",
+        "xyz": [
+          35.419,
+          185.237,
+          147.459
+        ],
+        "distance_angstrom": 3.952
+      },
+      {
+        "name": "SER 439",
+        "atom": "CA",
+        "xyz": [
+          28.851,
+          187.682,
+          146.863
+        ],
+        "distance_angstrom": 4.135
+      },
+      {
+        "name": "SER 336",
+        "atom": "O",
+        "xyz": [
+          37.355,
+          186.79,
+          137.524
+        ],
+        "distance_angstrom": 4.155
+      },
+      {
+        "name": "TYR 175",
+        "atom": "OH",
+        "xyz": [
+          35.389,
+          178.463,
+          147.287
+        ],
+        "distance_angstrom": 4.523
+      },
+      {
+        "name": "LEU 443",
+        "atom": "N",
+        "xyz": [
+          24.944,
+          185.642,
+          144.764
+        ],
+        "distance_angstrom": 4.596
+      },
+      {
+        "name": "ALA 173",
+        "atom": "N",
+        "xyz": [
+          29.082,
+          180.075,
+          148.98
+        ],
+        "distance_angstrom": 4.615
+      },
+      {
+        "name": "LEU 337",
+        "atom": "C",
+        "xyz": [
+          35.582,
+          185.392,
+          135.361
+        ],
+        "distance_angstrom": 4.822
+      },
+      {
+        "name": "ALA 96",
+        "atom": "O",
+        "xyz": [
+          37.045,
+          188.962,
+          139.678
+        ],
+        "distance_angstrom": 4.876
+      }
+    ]
+  },
+  "docking": {
+    "engine": "AutoDock Vina v1.2.7",
+    "score_kcal_mol": -9.204,
+    "rmsd_angstrom": 6.439,
+    "predicted_xyz": [
+      [
+        36.138,
+        185.159,
+        140.505
+      ],
+      [
+        34.817,
+        184.902,
+        141.586
+      ],
+      [
+        34.636,
+        183.704,
+        142.28
+      ],
+      [
+        35.713,
+        182.363,
+        142.118
+      ],
+      [
+        33.903,
+        185.944,
+        141.757
+      ],
+      [
+        32.813,
+        185.795,
+        142.62
+      ],
+      [
+        32.619,
+        184.6,
+        143.332
+      ],
+      [
+        33.543,
+        183.556,
+        143.145
+      ],
+      [
+        31.423,
+        184.46,
+        144.264
+      ],
+      [
+        30.398,
+        183.383,
+        143.905
+      ],
+      [
+        30.403,
+        182.712,
+        142.672
+      ],
+      [
+        29.448,
+        181.739,
+        142.387
+      ],
+      [
+        28.465,
+        181.434,
+        143.321
+      ],
+      [
+        28.42,
+        182.11,
+        144.54
+      ],
+      [
+        29.378,
+        183.092,
+        144.848
+      ],
+      [
+        29.343,
+        183.932,
+        146.115
+      ],
+      [
+        28.383,
+        183.428,
+        147.157
+      ],
+      [
+        27.085,
+        184.143,
+        147.278
+      ],
+      [
+        30.745,
+        184.05,
+        146.732
+      ],
+      [
+        31.885,
+        184.245,
+        145.721
+      ]
+    ],
+    "settings": {
+      "seed": 42107,
+      "cpu": 1,
+      "exhaustiveness": 12,
+      "num_modes": 9,
+      "box_size_angstrom": [
+        22,
+        22,
+        22
+      ],
+      "box_center_angstrom": [
+        33.141,
+        183.353,
+        143.036
+      ],
+      "energy_range_kcal_mol": 4,
+      "scoring": "vina",
+      "rank": 1,
+      "ligand_formal_charge": 1,
+      "ligand_start": "RDKit ETKDGv3, MMFF94 relaxation",
+      "rdkit": "2025.09.4",
+      "meeko": "0.8.0"
+    },
+    "pose_count": 9,
+    "limitations": "The comparison uses the top-scoring pose and the minimum heavy-atom RMSD over stereochemistry-preserving atom symmetries in the fixed experimental frame. Poses are never fitted onto each other. The known site fixes the search box. The score ranks calculated poses within this protocol and has no calibration to clinical response or measured affinity."
+  },
+  "sources": [
+    {
+      "title": "RCSB PDB 6AWO · experimental sertraline–SERT complex",
+      "url": "https://www.rcsb.org/structure/6AWO",
+      "locator": "X-ray coordinates, author chain A, ligand SRE at residue 701."
+    },
+    {
+      "title": "Coleman & Gouaux (2018). Structural basis for recognition of diverse antidepressants by the human serotonin transporter. Nature Structural & Molecular Biology.",
+      "url": "https://doi.org/10.1038/s41594-018-0026-8",
+      "locator": "Primary structural study and experimental methods."
+    },
+    {
+      "title": "wwPDB Chemical Component Dictionary · SRE",
+      "url": "https://www.rcsb.org/ligand/SRE",
+      "locator": "Heavy atom names, bond orders, ideal geometry and deposited stereochemistry."
+    },
+    {
+      "title": "Eberhardt et al. (2021). AutoDock Vina 1.2.0: New Docking Methods, Expanded Force Field, and Python Bindings.",
+      "url": "https://doi.org/10.1021/acs.jcim.1c00203",
+      "locator": "Docking algorithm and empirical scoring function."
+    }
+  ],
+  "limitations": "The receptor is the engineered ts3 structure. Only chain A protein coordinates were retained. The protein was held fixed. Water, ions, lipids and other nonprotein components were omitted. Incomplete protein residues that Meeko could not prepare were omitted; every observed residue within 5 Å of the ligand was retained. The ligand was prepared with a protonated basic amine. The experiment tests recovery of a deposited binding pose in a known pocket.",
+  "replay_files": [
+    "prepare.py",
+    "replay.py",
+    "inputs/6AWO-atoms.json",
+    "inputs/6AWO-config.txt",
+    "inputs/6AWO-receptor.pdbqt",
+    "inputs/6AWO-ligand.pdbqt"
+  ],
+  "input_sha256": {
+    "inputs/6AWO-atoms.json": "2cdfcf5f545a071d8d03098c27bcf969858c64b3311cb76819ea9576ef5f4f07",
+    "inputs/6AWO-config.txt": "50e9ecb1b43cb848bd9221d433ba2b513dd33c741600ed86a43d356154c1889b",
+    "inputs/6AWO-receptor.pdbqt": "cb310c5b4b4bbe5c90e2dd9eb813aaa3fdd07c6970462fd6f77ff925df0d3370",
+    "inputs/6AWO-ligand.pdbqt": "5f063e243826e2b845d1db29795f71737c42a4dd71fd2359d55c7087ecb0e5fd"
+  },
+  "deposition_sha256": {
+    "6AWO.pdb": "13ac390f753a5db1a8e63a235d7eeb0b75c2e6684fddfaa331bff8c75247e169",
+    "SRE.cif": "e7d349f2aeb6e3893c23dc057c7e241362ae0d88b0a7cc942b9939c8df7a013b"
+  },
+  "replay_command": "python replay.py 6AWO --output result.json"
+}

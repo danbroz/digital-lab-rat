@@ -1,0 +1,1566 @@
+{
+  "schema": "neuroworkbench-dsm-chapters-v1",
+  "metadata": {
+    "edition": "DSM-5-TR",
+    "edition_year": 2022,
+    "verified_on": "2026-10-12",
+    "scope": "Section II named diagnostic families and residual specified/unspecified diagnoses; chapter 21 medication-induced movement/adverse-effect entities separately identified; chapter 22 non-disorder focus-of-attention conditions excluded from missing-disorder totals.",
+    "latest_verification": "APA still identifies DSM-5-TR as current. APA states no ICD-10-CM DSM code changes are planned in 2026 and consolidated criteria/text changes will be posted in early 2027. The current proposed-change page documents May 2026 eating-disorder severity revisions as incorporated, and a September 29\u2013October 29, 2026 correction still open for comment; neither adds a diagnostic family.",
+    "normalization_policy": "Parenthesized synonyms, apostrophe variants, severity/remission/course specifiers, behavioral-disturbance codes, encounter codes, and probable/possible distinctions do not create separately missing diagnostic families. Umbrella coverage is recorded separately and is not evidence of diagnostic validation."
+  },
+  "sources": [
+    {
+      "id": "provided_dsm",
+      "title": "DSM-5-TR (2022), user-provided text: Classification and chapter contents",
+      "type": "local",
+      "sha256": "7c1ed48f7f0ae5e275ec2c3d87cefa4bd29331b807592249a950fc4f38670443",
+      "line_start": 1455,
+      "line_end": 3320
+    },
+    {
+      "id": "apa_current",
+      "title": "APA DSM current edition and updates",
+      "url": "https://www.psychiatry.org/psychiatrists/practice/dsm"
+    },
+    {
+      "id": "apa_updates",
+      "title": "APA DSM criteria, text, and code updates",
+      "url": "https://www.psychiatry.org/psychiatrists/practice/dsm/updates-to-dsm"
+    },
+    {
+      "id": "apa_2025",
+      "title": "DSM-5-TR September 2025 update",
+      "url": "https://www.psychiatry.org/getmedia/b68a5776-f88c-45c7-9535-fd219d7aa5cb/APA-DSM5TR-Update-September-2025.pdf"
+    },
+    {
+      "id": "apa_proposals",
+      "title": "APA current proposed changes",
+      "url": "https://www.psychiatry.org/psychiatrists/practice/dsm/proposed-changes"
+    }
+  ],
+  "categories": [
+    {
+      "id": "neurodevelopmental",
+      "name": "Neurodevelopmental Disorders",
+      "order": 1
+    },
+    {
+      "id": "psychotic",
+      "name": "Schizophrenia Spectrum and Other Psychotic Disorders",
+      "order": 2
+    },
+    {
+      "id": "bipolar",
+      "name": "Bipolar and Related Disorders",
+      "order": 3
+    },
+    {
+      "id": "depressive",
+      "name": "Depressive Disorders",
+      "order": 4
+    },
+    {
+      "id": "anxiety",
+      "name": "Anxiety Disorders",
+      "order": 5
+    },
+    {
+      "id": "obsessive_compulsive",
+      "name": "Obsessive-Compulsive and Related Disorders",
+      "order": 6
+    },
+    {
+      "id": "trauma_stressor",
+      "name": "Trauma- and Stressor-Related Disorders",
+      "order": 7
+    },
+    {
+      "id": "dissociative",
+      "name": "Dissociative Disorders",
+      "order": 8
+    },
+    {
+      "id": "somatic",
+      "name": "Somatic Symptom and Related Disorders",
+      "order": 9
+    },
+    {
+      "id": "feeding_eating",
+      "name": "Feeding and Eating Disorders",
+      "order": 10
+    },
+    {
+      "id": "elimination",
+      "name": "Elimination Disorders",
+      "order": 11
+    },
+    {
+      "id": "sleep_wake",
+      "name": "Sleep-Wake Disorders",
+      "order": 12
+    },
+    {
+      "id": "sexual_dysfunctions",
+      "name": "Sexual Dysfunctions",
+      "order": 13
+    },
+    {
+      "id": "gender_dysphoria",
+      "name": "Gender Dysphoria",
+      "order": 14
+    },
+    {
+      "id": "disruptive_impulse_conduct",
+      "name": "Disruptive, Impulse-Control, and Conduct Disorders",
+      "order": 15
+    },
+    {
+      "id": "substance_addictive",
+      "name": "Substance-Related and Addictive Disorders",
+      "order": 16
+    },
+    {
+      "id": "neurocognitive",
+      "name": "Neurocognitive Disorders",
+      "order": 17
+    },
+    {
+      "id": "personality",
+      "name": "Personality Disorders",
+      "order": 18
+    },
+    {
+      "id": "paraphilic",
+      "name": "Paraphilic Disorders",
+      "order": 19
+    },
+    {
+      "id": "other_mental",
+      "name": "Other Mental Disorders and Additional Codes",
+      "order": 20
+    },
+    {
+      "id": "medication_adverse",
+      "name": "Medication-Induced Movement Disorders and Other Adverse Effects of Medication",
+      "order": 21
+    },
+    {
+      "id": "clinical_attention",
+      "name": "Other Conditions That May Be a Focus of Clinical Attention",
+      "order": 22
+    }
+  ],
+  "models": {
+    "Acute-Stress-Disorder.py": {
+      "category_id": "trauma_stressor",
+      "dsm_labels": [
+        "Acute Stress Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 4
+    },
+    "Agoraphobia.py": {
+      "category_id": "anxiety",
+      "dsm_labels": [
+        "Agoraphobia"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 6
+    },
+    "Alcohol-Withdrawal.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Alcohol Withdrawal"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 3
+    },
+    "AlcoholUseDisorderModel.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Alcohol Use Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Dedicated source-grounded research scaffold for this named DSM diagnostic family; presence does not establish clinical validity or implement diagnostic criteria.",
+      "disorder_order": 1
+    },
+    "Anorexia-Nervosa.py": {
+      "category_id": "feeding_eating",
+      "dsm_labels": [
+        "Anorexia Nervosa"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 4
+    },
+    "Antisocial-Personality-Disorder.py": {
+      "category_id": "personality",
+      "dsm_labels": [
+        "Antisocial Personality Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized. DSM lists this diagnosis in the disruptive/conduct classification as well; primary sidebar placement is Personality Disorders.",
+      "cross_reference_categories": [
+        "disruptive_impulse_conduct"
+      ],
+      "disorder_order": 4
+    },
+    "Anxiety-Disorder-Due-to-Another-Medical-Condition.py": {
+      "category_id": "anxiety",
+      "dsm_labels": [
+        "Anxiety Disorder Due To Another Medical Condition"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 9
+    },
+    "AttentionDeficitHyperactivityDisorderModel.py": {
+      "category_id": "neurodevelopmental",
+      "dsm_labels": [
+        "Attention-Deficit/Hyperactivity Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Dedicated source-grounded research scaffold for this named DSM diagnostic family; presence does not establish clinical validity or implement diagnostic criteria.",
+      "disorder_order": 10
+    },
+    "Autism-Spectrum-Disorder.py": {
+      "category_id": "neurodevelopmental",
+      "dsm_labels": [
+        "Autism Spectrum Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 9
+    },
+    "Avoidant-Personality-Disorder.py": {
+      "category_id": "personality",
+      "dsm_labels": [
+        "Avoidant Personality Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 8
+    },
+    "AvoidantRestrictiveFoodIntakeDisorderModel.py": {
+      "category_id": "feeding_eating",
+      "dsm_labels": [
+        "Avoidant/Restrictive Food Intake Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Dedicated source-grounded research scaffold for this named DSM diagnostic family; presence does not establish clinical validity or implement diagnostic criteria.",
+      "disorder_order": 3
+    },
+    "Binge-Eating-Disorder.py": {
+      "category_id": "feeding_eating",
+      "dsm_labels": [
+        "Binge Eating Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 6
+    },
+    "Bipolar-I-Disorder.py": {
+      "category_id": "bipolar",
+      "dsm_labels": [
+        "Bipolar I Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 1
+    },
+    "Bipolar-II-Disorder.py": {
+      "category_id": "bipolar",
+      "dsm_labels": [
+        "Bipolar II Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 2
+    },
+    "Bipolar-and-Related-Disorder-Due-to-Another-Medical-Condition.py": {
+      "category_id": "bipolar",
+      "dsm_labels": [
+        "Bipolar And Related Disorder Due To Another Medical Condition"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 5
+    },
+    "Body-Dysmorphic-Disorder.py": {
+      "category_id": "obsessive_compulsive",
+      "dsm_labels": [
+        "Body Dysmorphic Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 2
+    },
+    "Borderline-Personality-Disorder.py": {
+      "category_id": "personality",
+      "dsm_labels": [
+        "Borderline Personality Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 5
+    },
+    "Brief-Psychotic-Disorder.py": {
+      "category_id": "psychotic",
+      "dsm_labels": [
+        "Brief Psychotic Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 2
+    },
+    "Bulimia-Nervosa.py": {
+      "category_id": "feeding_eating",
+      "dsm_labels": [
+        "Bulimia Nervosa"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 5
+    },
+    "CaffeineIntoxicationModel.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Caffeine Intoxication"
+      ],
+      "mapping_status": "exact",
+      "notes": "Dedicated source-grounded research scaffold for this named DSM diagnostic family; presence does not establish clinical validity or implement diagnostic criteria.",
+      "disorder_order": 5
+    },
+    "CaffeineWithdrawalModel.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Caffeine Withdrawal"
+      ],
+      "mapping_status": "exact",
+      "notes": "Dedicated source-grounded research scaffold for this named DSM diagnostic family; presence does not establish clinical validity or implement diagnostic criteria.",
+      "disorder_order": 6
+    },
+    "Cannabis-Intoxication.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Cannabis Intoxication"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 9
+    },
+    "Cannabis-Use-Disorder.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Cannabis Use Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 8
+    },
+    "Cannabis-Withdrawal.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Cannabis Withdrawal"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 10
+    },
+    "Catatonic-Disorder-Due-to-Another-Medical-Condition.py": {
+      "category_id": "psychotic",
+      "dsm_labels": [
+        "Catatonic Disorder Due To Another Medical Condition"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 8
+    },
+    "Central-Sleep-Apnea.py": {
+      "category_id": "sleep_wake",
+      "dsm_labels": [
+        "Central Sleep Apnea"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 5
+    },
+    "Childhood-Onset-Fluency-Disorder-Stuttering.py": {
+      "category_id": "neurodevelopmental",
+      "dsm_labels": [
+        "Childhood-Onset Fluency Disorder (Stuttering)"
+      ],
+      "mapping_status": "alias",
+      "notes": "Parenthesized alternative term and hyphenation normalized; one disorder, not two.",
+      "disorder_order": 6
+    },
+    "Circadian-Rhythm-Sleep-Wake-Disorder.py": {
+      "category_id": "sleep_wake",
+      "dsm_labels": [
+        "Circadian Rhythm Sleep-Wake Disorders"
+      ],
+      "mapping_status": "umbrella",
+      "notes": "Single model represents rhythm misalignment; individual rhythm types are specialization gaps, not counted as absent diagnostic families.",
+      "disorder_order": 7
+    },
+    "Compulsive-and-Related-Disorder.py": {
+      "category_id": "obsessive_compulsive",
+      "dsm_labels": [
+        "Obsessive-Compulsive and Related Disorders"
+      ],
+      "mapping_status": "chapter_scaffold",
+      "notes": "Generic compulsivity scaffold, not a DSM diagnosis; it does not substitute for other specified or unspecified disorders.",
+      "disorder_order": 999
+    },
+    "Conduct-Disorder.py": {
+      "category_id": "disruptive_impulse_conduct",
+      "dsm_labels": [
+        "Conduct Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 3
+    },
+    "Cyclothymic-Disorder.py": {
+      "category_id": "bipolar",
+      "dsm_labels": [
+        "Cyclothymic Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 3
+    },
+    "DelayedEjaculationModel.py": {
+      "category_id": "sexual_dysfunctions",
+      "dsm_labels": [
+        "Delayed Ejaculation"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 1
+    },
+    "DepersonalizationDerealizationDisorderModel.py": {
+      "category_id": "dissociative",
+      "dsm_labels": [
+        "Depersonalization/Derealization Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Dedicated source-grounded research scaffold for this named DSM diagnostic family; presence does not establish clinical validity or implement diagnostic criteria.",
+      "disorder_order": 3
+    },
+    "Dissociative-Amnesia.py": {
+      "category_id": "dissociative",
+      "dsm_labels": [
+        "Dissociative Amnesia"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 2
+    },
+    "ErectileDisorderModel.py": {
+      "category_id": "sexual_dysfunctions",
+      "dsm_labels": [
+        "Erectile Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 2
+    },
+    "ExcoriationSkinPickingDisorderModel.py": {
+      "category_id": "obsessive_compulsive",
+      "dsm_labels": [
+        "Excoriation (Skin-Picking) Disorder"
+      ],
+      "mapping_status": "alias",
+      "notes": "Skin-picking is a parenthesized alternative term, not a second disorder.",
+      "disorder_order": 5
+    },
+    "FemaleSexualInterestArousalDisorderModel.py": {
+      "category_id": "sexual_dysfunctions",
+      "dsm_labels": [
+        "Female Sexual Interest/Arousal Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Dedicated source-grounded research scaffold for this named DSM diagnostic family; presence does not establish clinical validity or implement diagnostic criteria.",
+      "disorder_order": 4
+    },
+    "GamblingDisorderModel.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Gambling Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Dedicated source-grounded research scaffold for this named DSM diagnostic family; presence does not establish clinical validity or implement diagnostic criteria.",
+      "disorder_order": 41
+    },
+    "GenitoPelvicPainPenetrationDisorderModel.py": {
+      "category_id": "sexual_dysfunctions",
+      "dsm_labels": [
+        "Genito-Pelvic Pain/Penetration Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Dedicated source-grounded research scaffold for this named DSM diagnostic family; presence does not establish clinical validity or implement diagnostic criteria.",
+      "disorder_order": 5
+    },
+    "GlobalDevelopmentalDelayModel.py": {
+      "category_id": "neurodevelopmental",
+      "dsm_labels": [
+        "Global Developmental Delay"
+      ],
+      "mapping_status": "exact",
+      "notes": "Dedicated source-grounded research scaffold for this named DSM diagnostic family; presence does not establish clinical validity or implement diagnostic criteria.",
+      "disorder_order": 2
+    },
+    "HallucinogenPersistingPerceptionDisorderModel.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Hallucinogen Persisting Perception Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Dedicated source-grounded research scaffold for this named DSM diagnostic family; presence does not establish clinical validity or implement diagnostic criteria.",
+      "disorder_order": 16
+    },
+    "HoardingDisorderModel.py": {
+      "category_id": "obsessive_compulsive",
+      "dsm_labels": [
+        "Hoarding Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 3
+    },
+    "HoardingDisorderModel.py.py": {
+      "category_id": "obsessive_compulsive",
+      "dsm_labels": [
+        "Hoarding Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized. Exact source duplicate; counted once in coverage.",
+      "duplicate_of": "HoardingDisorderModel.py",
+      "disorder_order": 3
+    },
+    "LanguageDisorderModel.py": {
+      "category_id": "neurodevelopmental",
+      "dsm_labels": [
+        "Language Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 4
+    },
+    "LewyBodyDiseaseModel.py": {
+      "category_id": "neurocognitive",
+      "dsm_labels": [
+        "Major or Mild Neurocognitive Disorder With Lewy Bodies"
+      ],
+      "mapping_status": "umbrella",
+      "notes": "Disease-focused source model represents the DSM neurocognitive family; it is not a separate DSM diagnosis named Lewy Body Disease.",
+      "disorder_order": 6
+    },
+    "NonRapidEyeMovementSleepArousalDisordersModel.py": {
+      "category_id": "sleep_wake",
+      "dsm_labels": [
+        "Non\u2013Rapid Eye Movement Sleep Arousal Disorders"
+      ],
+      "mapping_status": "umbrella",
+      "notes": "One model includes sleepwalking, sleep terror, and confusional-arousal profiles rather than separate type models.",
+      "disorder_order": 8
+    },
+    "ObsessiveCompulsiveRelatedDisorderDueToAnotherMedicalConditionModel.py": {
+      "category_id": "obsessive_compulsive",
+      "dsm_labels": [
+        "Obsessive-Compulsive and Related Disorder Due to Another Medical Condition"
+      ],
+      "mapping_status": "alias",
+      "notes": "Filename omits the conjunction; source model matches this named diagnosis.",
+      "disorder_order": 7
+    },
+    "PhencyclidineUseDisorderModel.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Phencyclidine Use Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Dedicated source-grounded research scaffold for this named DSM diagnostic family; presence does not establish clinical validity or implement diagnostic criteria.",
+      "disorder_order": 12
+    },
+    "PicaModel.py": {
+      "category_id": "feeding_eating",
+      "dsm_labels": [
+        "Pica"
+      ],
+      "mapping_status": "exact",
+      "notes": "Dedicated source-grounded research scaffold for this named DSM diagnostic family; presence does not establish clinical validity or implement diagnostic criteria.",
+      "disorder_order": 1
+    },
+    "PosttraumaticStressDisorderModel.py": {
+      "category_id": "trauma_stressor",
+      "dsm_labels": [
+        "Posttraumatic Stress Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 3
+    },
+    "PrematureEjaculationModel.py": {
+      "category_id": "sexual_dysfunctions",
+      "dsm_labels": [
+        "Premature (Early) Ejaculation"
+      ],
+      "mapping_status": "alias",
+      "notes": "Early ejaculation is the DSM alternative term.",
+      "disorder_order": 7
+    },
+    "SedativeHypnoticAnxiolyticWithdrawalModel.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Sedative, Hypnotic, or Anxiolytic Withdrawal"
+      ],
+      "mapping_status": "exact",
+      "notes": "Dedicated source-grounded research scaffold for this named DSM diagnostic family; presence does not establish clinical validity or implement diagnostic criteria.",
+      "disorder_order": 28
+    },
+    "SexualMasochismDisorderModel.py": {
+      "category_id": "paraphilic",
+      "dsm_labels": [
+        "Sexual Masochism Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 4
+    },
+    "SleepRelatedHypoventilationModel.py": {
+      "category_id": "sleep_wake",
+      "dsm_labels": [
+        "Sleep Related Hypoventilation"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 6
+    },
+    "SocialPragmaticCommunicationDisorderModel.py": {
+      "category_id": "neurodevelopmental",
+      "dsm_labels": [
+        "Social (Pragmatic) Communication Disorder"
+      ],
+      "mapping_status": "alias",
+      "notes": "Filename omits DSM punctuation.",
+      "disorder_order": 7
+    },
+    "SpecificLearningDisorderModel.py": {
+      "category_id": "neurodevelopmental",
+      "dsm_labels": [
+        "Specific Learning Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Dedicated source-grounded research scaffold for this named DSM diagnostic family; presence does not establish clinical validity or implement diagnostic criteria.",
+      "disorder_order": 13
+    },
+    "TobaccoWithdrawalModel.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Tobacco Withdrawal"
+      ],
+      "mapping_status": "exact",
+      "notes": "Dedicated source-grounded research scaffold for this named DSM diagnostic family; presence does not establish clinical validity or implement diagnostic criteria.",
+      "disorder_order": 35
+    },
+    "adjustment-disorder.py": {
+      "category_id": "trauma_stressor",
+      "dsm_labels": [
+        "Adjustment Disorders"
+      ],
+      "mapping_status": "umbrella",
+      "notes": "A shared model contains anxious/depressive/conduct-related profiles; diagnostic subtypes are not counted as wholly absent disorders.",
+      "disorder_order": 5
+    },
+    "alcohol_intoxication_siibra_model.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Alcohol Intoxication"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 2
+    },
+    "alzheimers_disease_neurocognitive_disorder_model.py": {
+      "category_id": "neurocognitive",
+      "dsm_labels": [
+        "Major or Mild Neurocognitive Disorder Due to Alzheimer\u2019s Disease"
+      ],
+      "mapping_status": "umbrella",
+      "notes": "Module docstring explicitly names the major-or-mild family; major/mild/probable/possible presentations are not separate files.",
+      "disorder_order": 4
+    },
+    "delirium_model.py": {
+      "category_id": "neurocognitive",
+      "dsm_labels": [
+        "Delirium"
+      ],
+      "mapping_status": "umbrella",
+      "notes": "Generic delirium model includes medical, medication, inflammatory, and metabolic burdens; separate etiologic branches are not individually implemented.",
+      "disorder_order": 1
+    },
+    "delusional_disorder_siibra_scaffold.py": {
+      "category_id": "psychotic",
+      "dsm_labels": [
+        "Delusional Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 1
+    },
+    "dependent_personality_disorder_model.py": {
+      "category_id": "personality",
+      "dsm_labels": [
+        "Dependent Personality Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 9
+    },
+    "depressive_disorder_due_to_another_medical_condition_model.py": {
+      "category_id": "depressive",
+      "dsm_labels": [
+        "Depressive Disorder Due To Another Medical Condition"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 6
+    },
+    "developmental_coordination_disorder_model.py": {
+      "category_id": "neurodevelopmental",
+      "dsm_labels": [
+        "Developmental Coordination Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 14
+    },
+    "disinhibited_social_engagement_disorder_model.py": {
+      "category_id": "trauma_stressor",
+      "dsm_labels": [
+        "Disinhibited Social Engagement Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 2
+    },
+    "disruptive_mood_dysregulation_disorder_model.py": {
+      "category_id": "depressive",
+      "dsm_labels": [
+        "Disruptive Mood Dysregulation Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 1
+    },
+    "dissociative_identity_disorder_siibra_model.py": {
+      "category_id": "dissociative",
+      "dsm_labels": [
+        "Dissociative Identity Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 1
+    },
+    "encopresis_model.py": {
+      "category_id": "elimination",
+      "dsm_labels": [
+        "Encopresis"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 2
+    },
+    "enuresis_model.py": {
+      "category_id": "elimination",
+      "dsm_labels": [
+        "Enuresis"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 1
+    },
+    "exhibitionistic_disorder_model.py": {
+      "category_id": "paraphilic",
+      "dsm_labels": [
+        "Exhibitionistic Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 2
+    },
+    "factitious_disorder_imposed_on_another_model.py": {
+      "category_id": "somatic",
+      "dsm_labels": [
+        "Factitious Disorder Imposed On Another"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 6
+    },
+    "factitious_disorder_siibra_scaffold.py": {
+      "category_id": "somatic",
+      "dsm_labels": [
+        "Factitious Disorder Imposed on Self"
+      ],
+      "mapping_status": "alias",
+      "notes": "Source symptoms concern the person\u2019s own feigning or induction of illness; separate imposed-on-another model exists.",
+      "disorder_order": 5
+    },
+    "female_orgasmic_disorder_model.py": {
+      "category_id": "sexual_dysfunctions",
+      "dsm_labels": [
+        "Female Orgasmic Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 3
+    },
+    "fetishistic_disorder_model.py": {
+      "category_id": "paraphilic",
+      "dsm_labels": [
+        "Fetishistic Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 7
+    },
+    "frotteuristic_disorder_model.py": {
+      "category_id": "paraphilic",
+      "dsm_labels": [
+        "Frotteuristic Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 3
+    },
+    "functional_neurological_symptom_disorder_siibra_model.py": {
+      "category_id": "somatic",
+      "dsm_labels": [
+        "Functional Neurological Symptom Disorder (Conversion Disorder)"
+      ],
+      "mapping_status": "umbrella",
+      "notes": "One shared model includes motor, sensory, and seizure-like profiles rather than separate symptom-type models.",
+      "disorder_order": 3
+    },
+    "gender_dysphoria_siibra_scaffold.py": {
+      "category_id": "gender_dysphoria",
+      "dsm_labels": [
+        "Gender Dysphoria"
+      ],
+      "mapping_status": "umbrella",
+      "notes": "Generic scaffold does not operationalize the separate childhood and adolescent/adult criteria; age-group models remain specialization gaps.",
+      "disorder_order": 1
+    },
+    "generalized_anxiety_disorder_siibra_model.py": {
+      "category_id": "anxiety",
+      "dsm_labels": [
+        "Generalized Anxiety Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 7
+    },
+    "histrionic_personality_disorder_model.py": {
+      "category_id": "personality",
+      "dsm_labels": [
+        "Histrionic Personality Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 6
+    },
+    "hypersomnolence_disorder_model.py": {
+      "category_id": "sleep_wake",
+      "dsm_labels": [
+        "Hypersomnolence Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 2
+    },
+    "illness_anxiety_disorder_model.py": {
+      "category_id": "somatic",
+      "dsm_labels": [
+        "Illness Anxiety Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 2
+    },
+    "inhalant_intoxication_siibra_scaffold.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Inhalant Intoxication"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 20
+    },
+    "inhalant_use_disorder_model.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Inhalant Use Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 19
+    },
+    "insomnia_disorder_siibra_model.py": {
+      "category_id": "sleep_wake",
+      "dsm_labels": [
+        "Insomnia Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 1
+    },
+    "intellectual_developmental_disorder_model.py": {
+      "category_id": "neurodevelopmental",
+      "dsm_labels": [
+        "Intellectual Developmental Disorder (Intellectual Disability)"
+      ],
+      "mapping_status": "alias",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 1
+    },
+    "intermittent_explosive_disorder_model.py": {
+      "category_id": "disruptive_impulse_conduct",
+      "dsm_labels": [
+        "Intermittent Explosive Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 2
+    },
+    "kleptomania_siibra_model.py": {
+      "category_id": "disruptive_impulse_conduct",
+      "dsm_labels": [
+        "Kleptomania"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 5
+    },
+    "major_depressive_disorder_model.py": {
+      "category_id": "depressive",
+      "dsm_labels": [
+        "Major Depressive Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 2
+    },
+    "major_neurocognitive_disorder_siibra_scaffold.py": {
+      "category_id": "neurocognitive",
+      "dsm_labels": [
+        "Major Neurocognitive Disorder"
+      ],
+      "mapping_status": "umbrella",
+      "notes": "Generic major-NCD scaffold; not a substitute for missing substance/medication-induced or unspecified diagnoses.",
+      "disorder_order": 999
+    },
+    "major_or_mild_frontotemporal_neurocognitive_disorder_model.py": {
+      "category_id": "neurocognitive",
+      "dsm_labels": [
+        "Major or Mild Frontotemporal Neurocognitive Disorder"
+      ],
+      "mapping_status": "umbrella",
+      "notes": "Combined major/mild family model.",
+      "disorder_order": 5
+    },
+    "major_or_mild_neurocognitive_disorder_due_to_hiv_infection_model.py": {
+      "category_id": "neurocognitive",
+      "dsm_labels": [
+        "Major or Mild Neurocognitive Disorder Due to HIV Infection"
+      ],
+      "mapping_status": "umbrella",
+      "notes": "Combined major/mild family model.",
+      "disorder_order": 10
+    },
+    "major_or_mild_neurocognitive_disorder_due_to_huntingtons_disease_siibra_model.py": {
+      "category_id": "neurocognitive",
+      "dsm_labels": [
+        "Major or Mild Neurocognitive Disorder Due to Huntington\u2019s Disease"
+      ],
+      "mapping_status": "umbrella",
+      "notes": "Combined major/mild family model.",
+      "disorder_order": 13
+    },
+    "male_hypoactive_sexual_desire_disorder_siibra_scaffold.py": {
+      "category_id": "sexual_dysfunctions",
+      "dsm_labels": [
+        "Male Hypoactive Sexual Desire Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 6
+    },
+    "mild_neurocognitive_disorder_model.py": {
+      "category_id": "neurocognitive",
+      "dsm_labels": [
+        "Mild Neurocognitive Disorder"
+      ],
+      "mapping_status": "umbrella",
+      "notes": "Generic mild-NCD scaffold; not a substitute for missing substance/medication-induced or unspecified diagnoses.",
+      "disorder_order": 999
+    },
+    "multiple_etiologies_neurocognitive_disorder_siibra_scaffold.py": {
+      "category_id": "neurocognitive",
+      "dsm_labels": [
+        "Major or Mild Neurocognitive Disorder Due to Multiple Etiologies"
+      ],
+      "mapping_status": "umbrella",
+      "notes": "Combined-etiology model represents this DSM family without separate major/mild files.",
+      "disorder_order": 15
+    },
+    "narcissistic_personality_disorder_siibra_model.py": {
+      "category_id": "personality",
+      "dsm_labels": [
+        "Narcissistic Personality Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 7
+    },
+    "narcolepsy_model.py": {
+      "category_id": "sleep_wake",
+      "dsm_labels": [
+        "Narcolepsy"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 3
+    },
+    "neurocognitive_disorder_due_to_another_medical_condition_model.py": {
+      "category_id": "neurocognitive",
+      "dsm_labels": [
+        "Major or Mild Neurocognitive Disorder Due to Another Medical Condition"
+      ],
+      "mapping_status": "umbrella",
+      "notes": "Medical-etiology model represents this DSM family without separate major/mild files.",
+      "disorder_order": 14
+    },
+    "nightmare_disorder_siibra_model.py": {
+      "category_id": "sleep_wake",
+      "dsm_labels": [
+        "Nightmare Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 9
+    },
+    "obsessive_compulsive_disorder_model.py": {
+      "category_id": "obsessive_compulsive",
+      "dsm_labels": [
+        "Obsessive Compulsive Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 1
+    },
+    "obsessive_compulsive_personality_disorder_model.py": {
+      "category_id": "personality",
+      "dsm_labels": [
+        "Obsessive Compulsive Personality Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 10
+    },
+    "obstructive_sleep_apnea_hypopnea_model.py": {
+      "category_id": "sleep_wake",
+      "dsm_labels": [
+        "Obstructive Sleep Apnea Hypopnea"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 4
+    },
+    "opioid_intoxication_model.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Opioid Intoxication"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 23
+    },
+    "opioid_use_disorder_siibra_model.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Opioid Use Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 22
+    },
+    "opioid_withdrawal_model.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Opioid Withdrawal"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 24
+    },
+    "oppositional_defiant_disorder_siibra_model.py": {
+      "category_id": "disruptive_impulse_conduct",
+      "dsm_labels": [
+        "Oppositional Defiant Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 1
+    },
+    "other_hallucinogen_intoxication_model.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Other Hallucinogen Intoxication"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 15
+    },
+    "other_hallucinogen_use_disorder_model.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Other Hallucinogen Use Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 13
+    },
+    "other_or_unknown_substance_use_disorder_siibra_scaffold.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Other (or Unknown) Substance Use Disorder"
+      ],
+      "mapping_status": "alias",
+      "notes": "Parentheses and conjunction normalized.",
+      "disorder_order": 37
+    },
+    "other_or_unknown_substance_withdrawal_model.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Other (or Unknown) Substance Withdrawal"
+      ],
+      "mapping_status": "alias",
+      "notes": "Parentheses and conjunction normalized.",
+      "disorder_order": 39
+    },
+    "other_unknown_substance_intoxication_model.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Other (or Unknown) Substance Intoxication"
+      ],
+      "mapping_status": "alias",
+      "notes": "Parentheses and conjunction normalized.",
+      "disorder_order": 38
+    },
+    "panic_disorder_model.py": {
+      "category_id": "anxiety",
+      "dsm_labels": [
+        "Panic Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 5
+    },
+    "paranoid_personality_disorder_siibra_scaffold.py": {
+      "category_id": "personality",
+      "dsm_labels": [
+        "Paranoid Personality Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 1
+    },
+    "parkinsons_disease_neurocognitive_disorder_siibra_model.py": {
+      "category_id": "neurocognitive",
+      "dsm_labels": [
+        "Major or Mild Neurocognitive Disorder Due to Parkinson\u2019s Disease"
+      ],
+      "mapping_status": "umbrella",
+      "notes": "Disease-focused source model represents the major-or-mild family.",
+      "disorder_order": 12
+    },
+    "pedophilic_disorder_siibra_model.py": {
+      "category_id": "paraphilic",
+      "dsm_labels": [
+        "Pedophilic Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 6
+    },
+    "persistent_depressive_disorder_siibra_model.py": {
+      "category_id": "depressive",
+      "dsm_labels": [
+        "Persistent Depressive Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 3
+    },
+    "persistent_tic_disorder_model.py": {
+      "category_id": "neurodevelopmental",
+      "dsm_labels": [
+        "Persistent (Chronic) Motor or Vocal Tic Disorder"
+      ],
+      "mapping_status": "umbrella",
+      "notes": "Model covers the persistent tic family rather than providing separate motor-only and vocal-only models.",
+      "disorder_order": 17
+    },
+    "personality_change_due_to_another_medical_condition_model.py": {
+      "category_id": "personality",
+      "dsm_labels": [
+        "Personality Change Due To Another Medical Condition"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 11
+    },
+    "phencyclidine_intoxication_model.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Phencyclidine Intoxication"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 14
+    },
+    "premenstrual_dysphoric_disorder_model.py": {
+      "category_id": "depressive",
+      "dsm_labels": [
+        "Premenstrual Dysphoric Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 4
+    },
+    "prion_disease_neurocognitive_disorder_model.py": {
+      "category_id": "neurocognitive",
+      "dsm_labels": [
+        "Major or Mild Neurocognitive Disorder Due to Prion Disease"
+      ],
+      "mapping_status": "umbrella",
+      "notes": "Module docstring explicitly names the major-or-mild family.",
+      "disorder_order": 11
+    },
+    "prolonged_grief_disorder_model.py": {
+      "category_id": "trauma_stressor",
+      "dsm_labels": [
+        "Prolonged Grief Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 6
+    },
+    "provisional_tic_disorder_model.py": {
+      "category_id": "neurodevelopmental",
+      "dsm_labels": [
+        "Provisional Tic Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 18
+    },
+    "psychological_factors_affecting_other_medical_conditions_model.py": {
+      "category_id": "somatic",
+      "dsm_labels": [
+        "Psychological Factors Affecting Other Medical Conditions"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 4
+    },
+    "psychotic_disorder_due_to_another_medical_condition_model.py": {
+      "category_id": "psychotic",
+      "dsm_labels": [
+        "Psychotic Disorder Due To Another Medical Condition"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 7
+    },
+    "pyromania_model.py": {
+      "category_id": "disruptive_impulse_conduct",
+      "dsm_labels": [
+        "Pyromania"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 4
+    },
+    "rapid_eye_movement_sleep_behavior_disorder_siibra_model.py": {
+      "category_id": "sleep_wake",
+      "dsm_labels": [
+        "Rapid Eye Movement Sleep Behavior Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 10
+    },
+    "reactive_attachment_disorder_model.py": {
+      "category_id": "trauma_stressor",
+      "dsm_labels": [
+        "Reactive Attachment Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 1
+    },
+    "restless_legs_syndrome_siibra_model.py": {
+      "category_id": "sleep_wake",
+      "dsm_labels": [
+        "Restless Legs Syndrome"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 11
+    },
+    "rumination_disorder_model.py": {
+      "category_id": "feeding_eating",
+      "dsm_labels": [
+        "Rumination Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 2
+    },
+    "schizoaffective_disorder_siibra_scaffold.py": {
+      "category_id": "psychotic",
+      "dsm_labels": [
+        "Schizoaffective Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 5
+    },
+    "schizoid_personality_disorder_model.py": {
+      "category_id": "personality",
+      "dsm_labels": [
+        "Schizoid Personality Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 2
+    },
+    "schizophrenia_siibra_scaffold.py": {
+      "category_id": "psychotic",
+      "dsm_labels": [
+        "Schizophrenia"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 4
+    },
+    "schizophreniform_disorder_model.py": {
+      "category_id": "psychotic",
+      "dsm_labels": [
+        "Schizophreniform Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 3
+    },
+    "schizotypal_personality_disorder_siibra_scaffold.py": {
+      "category_id": "personality",
+      "dsm_labels": [
+        "Schizotypal Personality Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized. DSM also lists schizotypal (personality) disorder in the schizophrenia-spectrum classification; primary sidebar placement is Personality Disorders.",
+      "cross_reference_categories": [
+        "psychotic"
+      ],
+      "disorder_order": 3
+    },
+    "sedative_hypnotic_or_anxiolytic_intoxication_siibra_model.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Sedative Hypnotic Or Anxiolytic Intoxication"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 27
+    },
+    "sedative_hypnotic_or_anxiolytic_use_disorder_model.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Sedative Hypnotic Or Anxiolytic Use Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 26
+    },
+    "selective_mutism_model.py": {
+      "category_id": "anxiety",
+      "dsm_labels": [
+        "Selective Mutism"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 2
+    },
+    "separation_anxiety_disorder_siibra_model.py": {
+      "category_id": "anxiety",
+      "dsm_labels": [
+        "Separation Anxiety Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 1
+    },
+    "sexual_sadism_disorder_model.py": {
+      "category_id": "paraphilic",
+      "dsm_labels": [
+        "Sexual Sadism Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 5
+    },
+    "social_anxiety_disorder_model.py": {
+      "category_id": "anxiety",
+      "dsm_labels": [
+        "Social Anxiety Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 4
+    },
+    "somatic_symptom_disorder_model.py": {
+      "category_id": "somatic",
+      "dsm_labels": [
+        "Somatic Symptom Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 1
+    },
+    "specific_phobia_model.py": {
+      "category_id": "anxiety",
+      "dsm_labels": [
+        "Specific Phobia"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 3
+    },
+    "speech_sound_disorder_model.py": {
+      "category_id": "neurodevelopmental",
+      "dsm_labels": [
+        "Speech Sound Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 5
+    },
+    "stereotypic_movement_disorder_model.py": {
+      "category_id": "neurodevelopmental",
+      "dsm_labels": [
+        "Stereotypic Movement Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 15
+    },
+    "stimulant_intoxication_model.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Stimulant Intoxication"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 31
+    },
+    "stimulant_use_disorder_siibra_model.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Stimulant Use Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 30
+    },
+    "stimulant_withdrawal_siibra_model.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Stimulant Withdrawal"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 32
+    },
+    "tobacco_use_disorder_model.py": {
+      "category_id": "substance_addictive",
+      "dsm_labels": [
+        "Tobacco Use Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 34
+    },
+    "tourette_disorder_model.py": {
+      "category_id": "neurodevelopmental",
+      "dsm_labels": [
+        "Tourette\u2019s Disorder"
+      ],
+      "mapping_status": "alias",
+      "notes": "Filename uses Tourette rather than DSM possessive name.",
+      "disorder_order": 16
+    },
+    "transvestic_disorder_model.py": {
+      "category_id": "paraphilic",
+      "dsm_labels": [
+        "Transvestic Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 8
+    },
+    "traumatic_brain_injury_neurocognitive_disorder_model.py": {
+      "category_id": "neurocognitive",
+      "dsm_labels": [
+        "Major or Mild Neurocognitive Disorder Due to Traumatic Brain Injury"
+      ],
+      "mapping_status": "umbrella",
+      "notes": "Injury-focused source model represents the major-or-mild family.",
+      "disorder_order": 8
+    },
+    "trichotillomania_siibra_scaffold.py": {
+      "category_id": "obsessive_compulsive",
+      "dsm_labels": [
+        "Trichotillomania (Hair-Pulling Disorder)"
+      ],
+      "mapping_status": "alias",
+      "notes": "Hair-pulling is a parenthesized alternative term, not a separate missing model.",
+      "disorder_order": 4
+    },
+    "vascular_neurocognitive_disorder_model.py": {
+      "category_id": "neurocognitive",
+      "dsm_labels": [
+        "Major or Mild Vascular Neurocognitive Disorder"
+      ],
+      "mapping_status": "umbrella",
+      "notes": "Module docstring explicitly names the major-or-mild vascular family.",
+      "disorder_order": 7
+    },
+    "voyeuristic_disorder_model.py": {
+      "category_id": "paraphilic",
+      "dsm_labels": [
+        "Voyeuristic Disorder"
+      ],
+      "mapping_status": "exact",
+      "notes": "Named model corresponds to this DSM diagnostic family; filename capitalization and punctuation are normalized.",
+      "disorder_order": 1
+    }
+  }
+}

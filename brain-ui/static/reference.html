@@ -1,0 +1,213 @@
+<!doctype html>
+<!-- Contact dan@danbroz.com to arrange sharing under a different license.
+     SPDX-License-Identifier: GPL-3.0-only -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#133f3b">
+  <meta name="description" content="Explore a hypothetical neurotypical reference using the inputs and equations from Digital Lab Rat's DSM-5-TR model library.">
+  <title>Neurotypical reference brain · Digital Lab Rat</title>
+  <link rel="canonical" href="https://digitallabrat.com/reference-brain">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/reference.css">
+  <link rel="stylesheet" href="/static/reference-circuit.css">
+  <link rel="stylesheet" href="/static/comparison-time.css">
+  <link rel="stylesheet" href="/static/comparison-study.css">
+  <link rel="stylesheet" href="/static/home-time.css">
+  <script src="/static/course-figures.js" defer></script>
+  <script src="/static/home-time.js" defer></script>
+  <script src="/static/term-help.js" defer></script>
+  <script src="/static/parameter-help.js" defer></script>
+  <script src="/static/reference-circuit.js" defer></script>
+  <script src="/static/reference-import.js" defer></script>
+  <link rel="stylesheet" href="/static/molecular.css">
+  <script src="/static/molecular.js" defer></script>
+  <script src="/static/reference.js" defer></script>
+</head>
+<body class="ref-page">
+  <a class="skip-link" href="#main-content">Skip to simulation</a>
+  <svg class="ref-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-search" viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4 4"/></symbol>
+    <symbol id="i-book" viewBox="0 0 20 20"><path d="M2.5 4h4.8L10 5.7 12.7 4h4.8v12h-4.8L10 17.5 7.3 16H2.5zM10 5.7v11"/></symbol>
+    <symbol id="i-source" viewBox="0 0 20 20"><path d="m6 5-4 5 4 5m8-10 4 5-4 5m-3-12L9 17"/></symbol>
+    <symbol id="i-download" viewBox="0 0 20 20"><path d="M10 2.5v10m-3.5-3.5 3.5 3.5 3.5-3.5M3.5 12.5v4.5h13v-4.5"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 20 20"><path d="M4 2v6m0 4v6m6-16v10m0 4v2m6-16v2m0 4v10M1.5 9.5h5M7.5 13.5h5M13.5 6h5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 20 20"><path d="M3 10h13m-5-5 5 5-5 5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 20 20"><path d="m6 3.5 10 6.5L6 16.5z"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 20 20"><rect x="2.5" y="2.5" width="6" height="6" rx="1"/><rect x="11.5" y="2.5" width="6" height="6" rx="1"/><rect x="2.5" y="11.5" width="6" height="6" rx="1"/><rect x="11.5" y="11.5" width="6" height="6" rx="1"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 20 20"><path d="m3 13 9.8-9.8a2.3 2.3 0 0 1 3.3 3.3L6.3 16.3 2 17zM11.7 4.3l3.3 3.3"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 20 20"><path d="m6 8 4 4 4-4"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 20 20"><path d="M3.6 8a6.6 6.6 0 1 1 .3 4.8M3.5 3.8v4.5H8"/></symbol>
+  </svg>
+  <div class="app-shell">
+    <aside class="sidebar ref-sidebar" aria-label="Parameter library">
+      <a class="brand" href="/" aria-label="Digital Lab Rat home">
+        <img class="ref-brand-mark" src="/favicon.svg" width="44" height="44" alt="">
+        <span class="brand-name">Digital Lab Rat<span class="brand-subtitle">Computational neuroscience</span></span>
+      </a>
+      <button id="browse-toggle" class="browse-toggle" type="button" aria-controls="ref-browse" aria-expanded="false">Browse parameters <svg class="ref-icon" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+      <div id="ref-browse" class="ref-browse">
+        <div class="ref-sidebar-heading">Parameter library</div>
+        <nav class="scope-list" aria-label="Parameter views">
+          <button type="button" id="all-scope" class="scope-button" aria-current="true"><svg class="ref-icon" aria-hidden="true"><use href="#i-grid"/></svg><span>All parameters</span><small id="all-count">…</small></button>
+          <button type="button" id="edit-scope" class="scope-button"><svg class="ref-icon" aria-hidden="true"><use href="#i-edit"/></svg><span>Edited parameters</span><small id="edit-count">0</small></button>
+        </nav>
+        <div class="ref-sidebar-heading chapter-nav-title">DSM-5-TR chapters</div>
+        <nav id="ref-chapters" class="ref-chapters" aria-label="Filter parameters by DSM-5-TR chapter"></nav>
+      </div>
+      <a class="library-return" href="/"><span aria-hidden="true">←</span> Disorder model library</a>
+    </aside>
+    <main id="main-content" class="workspace ref-main">
+      <div class="ref-content">
+        <div class="ref-crumb"><a href="/">Digital Lab Rat</a><span aria-hidden="true">/</span><span>Reference workbench</span></div>
+        <header class="ref-intro">
+          <div class="ref-intro-text">
+            <h1>Neurotypical<br class="title-break"> reference brain</h1>
+            <p>Apply a brief stimulus to a model cortical circuit, then compare the same input profile across the disorder library against a hypothetical neurotypical baseline.</p>
+          </div>
+          <figure class="anatomy-figure"><img src="/static/gray726.png" alt="Historical anatomical drawing of the brain in lateral view" width="700" height="405"><figcaption>Gray’s Anatomy <span>·</span> Lateral view</figcaption></figure>
+        </header>
+        <div class="ref-metrics" aria-label="Library coverage">
+          <div><strong id="metric-parameters">—</strong><span>Distinct parameters</span></div>
+          <div><strong id="metric-models">—</strong><span>Source models</span></div>
+          <div><strong id="metric-chapters">—</strong><span>DSM chapters</span></div>
+        </div>
+        <div class="ref-toolbar">
+          <div class="tabs ref-tabs" role="tablist" aria-label="Reference workspace">
+            <button class="tab active" id="sim-tab" role="tab" aria-selected="true" aria-controls="sim-panel" type="button"><svg class="ref-icon" aria-hidden="true"><use href="#i-sliders"/></svg>Simulation</button>
+            <button id="molecular-tab" class="tab" role="tab" aria-selected="false" aria-controls="molecular-panel" type="button" tabindex="-1"><svg viewBox="0 0 20 20" aria-hidden="true" fill="none"><g stroke="currentColor" stroke-width="1.4"><circle cx="4" cy="11" r="2.2"/><circle cx="12" cy="4" r="2.2"/><circle cx="16" cy="14" r="2.2"/><path d="m6 9.4 4.2-3.8m3 0.5 2 5.6M6.2 11.6l7.5 1.8"/></g></svg>Molecular targets</button>
+            <button class="tab" id="method-tab" role="tab" aria-selected="false" aria-controls="method-panel" tabindex="-1" type="button"><svg class="ref-icon" aria-hidden="true"><use href="#i-book"/></svg>Methods &amp; sources</button>
+            <button class="tab" id="source-tab" role="tab" aria-selected="false" aria-controls="source-panel" tabindex="-1" type="button"><svg class="ref-icon" aria-hidden="true"><use href="#i-source"/></svg>Source Code</button>
+          </div>
+          <div id="run-actions" class="run-actions">
+            <input type="file" id="saved-run-file" accept="application/json,.json" hidden>
+            <button type="button" id="open-saved-run" class="saved-run-open" title="Open a downloaded reference-brain JSON report">Open saved run</button>
+            <button id="run" class="primary-button ref-run" type="button" disabled><svg class="ref-icon" aria-hidden="true"><use href="#i-play"/></svg><span id="run-label">Run simulation</span><svg class="ref-icon run-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </div>
+        </div>
+        <noscript><p class="error-message">Enable JavaScript to load the parameter library and run simulations.</p></noscript>
+        <div id="load-error" class="error-message" role="alert" hidden><span id="load-error-text"></span> <button id="retry" type="button" class="inline-action">Retry</button></div>
+        <section id="sim-panel" role="tabpanel" aria-labelledby="sim-tab">
+          <nav class="section-jumps" aria-label="Simulation sections">
+            <a href="#home-time-title">Time course</a><a href="#editor-title">Inputs</a>
+            <a class="pulse-jump" href="#circuit-panel">Pulse</a>
+            <a href="#results-title">Results</a>
+            <a class="downloads-jump" href="#download-heading">Downloads</a>
+          </nav>
+          <p id="saved-run-progress" class="saved-run-message" role="status" hidden></p>
+          <p id="saved-run-error" class="error-message" role="alert" hidden></p>
+          <div id="reopened-notice" class="saved-run-message" hidden>
+            <strong id="reopened-heading"></strong>
+            <span id="reopened-description"></span>
+            <details id="reopened-compatibility" hidden><summary>Input and model differences</summary><div></div></details>
+          </div>
+          <div id="run-feedback">
+            <p id="run-note" class="sr-only">Loading the reference model…</p>
+            <div id="run-error" class="error-message" role="alert" hidden></div>
+          </div>
+          <section id="home-time" class="panel home-time" aria-labelledby="home-time-title"><h2 id="home-time-title" tabindex="-1">Time course</h2><p>Loading the model trajectory…</p></section>
+          <div class="ref-workbench">
+            <section id="editor" class="panel ref-editor" aria-labelledby="editor-title">
+              <div class="card-top"><h2 id="editor-title" tabindex="-1">Parameter editor</h2><button id="clear-edits" class="text-button reset-all" type="button" disabled><svg class="ref-icon" aria-hidden="true"><use href="#i-reset"/></svg>Reset all</button></div>
+              <div class="editor-search">
+                <svg class="ref-icon" aria-hidden="true"><use href="#i-search"/></svg>
+                <input type="search" aria-label="Search parameters by name, key, or text from their information bubbles" id="parameter-search" placeholder="Search parameters and definitions" disabled>
+              </div>
+              <label class="model-filter" for="source-filter">Source model<select id="source-filter" disabled><option>All source models</option></select></label>
+              <a id="source-default-comparison" class="model-links" target="_blank" rel="noopener" hidden>Compare these model defaults with the reference ↗</a>
+              <details class="distribution-disclosure">
+                <summary><span>Input distribution</span><span class="profile-status" id="profile-status">Reference</span></summary>
+                <p class="card-caption">Parameter counts across five ranges. Bar labels show your scenario.</p>
+                <div class="profile-chart" id="profile-chart" role="img" aria-label="Loading input distribution"></div>
+                <div class="chart-legend"><span><i class="legend-reference"></i>Reference</span><span><i class="legend-scenario"></i>Scenario</span></div>
+              </details>
+              <div class="filter-caption"><span id="params-context">Loading parameters…</span></div>
+              <div id="parameter-rows" class="parameter-rows"></div>
+              <div class="pager" id="pager" hidden>
+                <button type="button" aria-label="Previous parameter page" id="previous">←</button>
+                <span id="page-count"></span>
+                <button type="button" aria-label="Next parameter page" id="next">→</button>
+              </div>
+              <button id="run-from-editor" class="primary-button editor-run" type="button" disabled><span id="editor-run-label">Run simulation</span> <svg class="ref-icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            </section>
+            <div class="scenario-column">
+              <section class="panel" id="circuit-panel" tabindex="-1" aria-label="Cortical pulse response" hidden></section>
+              <section class="panel ref-results" aria-labelledby="results-title">
+                <div class="card-top"><h2 id="results-title" tabindex="-1">Simulation results</h2><span class="result-status" id="result-status">Ready to run</span></div>
+                <div id="result-empty"><p>Run the simulation to inspect source model outputs and their changes from reference.</p></div>
+                <div id="result-data" hidden>
+                  <p id="run-summary" class="run-summary"><span id="run-summary-text"></span><button class="changed-model-count" id="changed-models" type="button" aria-pressed="false" aria-controls="result-model"></button><span id="run-summary-tail"></span></p>
+                  <div class="model-filter">
+                    <div class="result-filter-line"><label for="result-model" id="result-model-label">Inspect model outputs</label><button id="all-result-models" type="button" class="text-button" hidden>Show all models</button></div>
+                    <select id="result-model"></select>
+                  </div>
+                  <section class="download-bar ref-downloads" aria-labelledby="download-heading">
+                    <h3 id="download-heading" class="download-label" tabindex="-1">Download comparison</h3>
+                    <p id="download-description" class="download-description"></p>
+                    <p id="download-source-note" class="download-description">All formats include the simulation source. Open the PDF’s attachments panel for the complete source ZIP and the inputs for this run.</p>
+                    <div id="download-actions" class="download-actions" role="group" aria-label="Report formats" aria-describedby="download-source-note">
+                      <button id="download-pdf" class="download-button" type="button" data-format="pdf" aria-label="Download PDF report" disabled>PDF <svg class="ref-icon" aria-hidden="true"><use href="#i-download"/></svg></button>
+                      <button id="download-txt" class="download-button" type="button" data-format="txt" aria-label="Download plain text report" disabled>TXT <svg class="ref-icon" aria-hidden="true"><use href="#i-download"/></svg></button>
+                      <button id="download-md" class="download-button" type="button" data-format="md" aria-label="Download Markdown report" disabled>MD <svg class="ref-icon" aria-hidden="true"><use href="#i-download"/></svg></button>
+                      <button id="export" class="download-button" type="button" data-format="json" aria-label="Download JSON comparison" disabled>JSON <svg class="ref-icon" aria-hidden="true"><use href="#i-download"/></svg></button>
+                    </div>
+                    <p id="download-status" role="status" aria-live="polite"></p>
+                    <div id="download-error" class="error-message" role="alert" hidden><span id="download-error-text"></span> <button id="download-retry" class="inline-action" type="button">Retry download</button></div>
+                  </section>
+                  <label id="output-filter-label" class="output-filter"><input id="changed-outputs" type="checkbox" aria-controls="result-detail"> Show changed outputs only</label>
+                  <div id="result-detail"></div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </section>
+        <section id="molecular-panel" class="molecular-panel panel" role="tabpanel" aria-labelledby="molecular-tab" hidden>
+          <h2>Molecular targets</h2>
+          <p>Loading molecular target evidence…</p>
+        </section>
+        <section id="method-panel" class="panel ref-method" role="tabpanel" aria-labelledby="method-tab" hidden>
+          <h2>Methods &amp; sources</h2>
+          <h3>The cortical pulse experiment</h3>
+          <p>Two coupled populations represent local excitatory and inhibitory activity during a 50 ms stimulus. The experiment uses an illustrative rate model inspired by Wilson and Cowan. Three library controls change its dynamics. The remaining controls act through the disorder models. The circuit coefficients and input mappings are assumptions for this experiment. <a href="https://pubmed.ncbi.nlm.nih.gov/4332108/">Wilson &amp; Cowan, 1972</a>.</p>
+          <details><summary>Circuit equations and timing</summary>
+            <p>With excitatory rate E, inhibitory rate I and logistic function σ(x) = 1/(1 + exp(−x)), the equations are</p>
+            <p><code>12 dE/dt = −E + σ(−1.65 + (3.4 + 0.65 H) E − (2.8 − 0.8 G) I + P)</code><br>
+               <code>21 dI/dt = −I + σ(−1.8 + 4.2 E − 0.8 I)</code>.</p>
+            <p>H is neuronal hyperexcitability load and G is glutamate/GABA disruption. P equals 1.6 plus 0.7 times chronic stress load from 75 to 125 ms and zero otherwise. Both populations start at 0.2 and settle for 400 ms before recording. The simulation advances in 0.5 ms Euler steps and reports normalized activity every 5 ms.</p>
+          </details>
+          <h3>Disorder models over time</h3><p>The time-course panel follows a daily input schedule with a fixed neurotypical reference or shows clinical visits and intervals from a published cohort in its original units. The cortical pulse shown here follows excitatory and inhibitory activity over 300 milliseconds.</p>
+          <h3>How the reference is set</h3><p id="method-text">Loading reference assumptions…</p>
+          <h3>How a run works</h3><p>Each distinct input has one value across the workspace. Editing a shared input changes it in every source model that uses that key. A shared name can refer to different biology across disorders. For example, each source equation gives genetic vulnerability its own meaning. Each model keeps its own equations, output scales and section names.</p>
+          <h3>Reading a comparison</h3><p>The change column subtracts the reference output from the scenario output. A positive change means that particular numerical output increased. The models have no clinical calibration for estimating an individual’s neurotype, symptoms or treatment response.</p>
+          <h3>Model provenance</h3><p>Open a parameter’s details to see its definition, reference assignment, source models and starting values. The Source Code tab contains the equations. The original library includes the companion chapters and citations.</p>
+          <p>The header plate shows the lateral surface of the cerebral hemisphere. <a href="https://commons.wikimedia.org/wiki/File:Gray726.png" target="_blank" rel="noreferrer">Gray’s Anatomy, figure 726</a>.</p>
+          <a class="method-link" href="/">Open disorder model library <span aria-hidden="true">→</span></a>
+        </section>
+        <section id="source-panel" class="panel source-code-panel ref-source" role="tabpanel" aria-labelledby="source-tab" hidden>
+          <h2>Source Code</h2>
+          <p class="software-notice">Contact <a href="mailto:dan@danbroz.com">dan@danbroz.com</a> to arrange sharing under a different license. Digital Lab Rat software is licensed under <a href="/license">GPL-3.0-only</a>.</p>
+          <p id="reopened-source-note" class="source-note" hidden>This tab shows the current library revision. Archived source, when included, is in the original JSON report.</p>
+          <label for="source-file">Python source file</label>
+          <select id="source-file">
+            <optgroup id="workbench-files" label="Reference workbench">
+              <option value="file:reference_circuit.py">Cortical pulse equations · reference_circuit.py</option>
+              <option value="file:reference.py">Reference profile and comparisons · reference.py</option>
+              <option value="file:engine.py">Numerical engine · engine.py</option>
+            </optgroup>
+            <optgroup id="model-files" label="Disorder models"></optgroup>
+          </select>
+          <p id="source-status" class="source-note" role="status"></p>
+          <div id="source-error" class="error-message" role="alert" hidden><span id="source-error-text"></span> <button id="source-retry" class="inline-action" type="button">Retry</button></div>
+          <pre id="source-code-scroll" class="source-code-scroll" tabindex="0" aria-label="Python source code" hidden><code id="source-code"></code></pre>
+        </section>
+        <footer class="ref-footer"><span>Digital Lab Rat</span><span>Computational neuroscience · Research workspace</span>
+          <p class="software-notice">Contact <a href="mailto:dan@danbroz.com">dan@danbroz.com</a> to arrange sharing under a different license. Digital Lab Rat software is licensed under <a href="/license">GPL-3.0-only</a>. <a href="https://github.com/danbroz/digital-lab-rat">Source repository</a>.</p>
+        </footer>
+      </div>
+    </main>
+  </div>
+  <div id="announcement" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
